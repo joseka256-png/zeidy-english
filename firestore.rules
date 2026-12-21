@@ -19,8 +19,10 @@ service cloud.firestore {
         exists(/databases/$(database)/documents/admins/$(request.auth.token.email.lower()));
     }
 
+    // Cada administrador puede ver solo su propio documento (para activar el modo creador).
     match /admins/{email} {
-      allow read, write: if false;
+      allow read: if signedIn() && email == request.auth.token.email.lower();
+      allow write: if false;
     }
 
     // Cada persona puede ver únicamente su propia invitación. Las invitaciones se crean desde la consola.

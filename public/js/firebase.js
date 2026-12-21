@@ -60,6 +60,17 @@ export async function isInvited(user) {
   }
 }
 
+// ¿Es una cuenta del equipo (colección "admins")? Las reglas solo dejan leer el documento propio.
+export async function isCreator(user) {
+  const { store, db } = await init();
+  try {
+    const snap = await store.getDoc(store.doc(db, 'admins', user.email.toLowerCase()));
+    return snap.exists();
+  } catch {
+    return false;
+  }
+}
+
 let saveTimer = null;
 let activeUser = null;
 

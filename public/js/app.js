@@ -6,9 +6,11 @@ import { createChoice } from './games/choice.js';
 import { createBuild } from './games/build.js';
 import { createError } from './games/error.js';
 import { createMatch } from './games/match.js';
-import { firebaseEnabled, loginRequired, currentUser, signInWithGoogle, signOut, isInvited, startSync, sendFeedback } from './firebase.js';
+import { firebaseEnabled, loginRequired, currentUser, signInWithGoogle, signOut, isInvited, isCreator, startSync, sendFeedback } from './firebase.js';
 
 let world = null;
+// Modo creador: las cuentas en la colección "admins" ven todas las zonas y lecciones desbloqueadas.
+let creatorMode = false;
 const zoneCache = new Map();
 
 async function loadJSON(path) {
@@ -83,7 +85,7 @@ function showWelcome() {
 // Las zonas se desbloquean en orden: cada zona disponible pide el sello de la anterior.
 // Devuelve la zona que falta completar, o null si ya se puede jugar.
 function zoneGate(zone) {
-  if (zone.special) return null;
+  if (creatorMode || zone.special) return null;
   const playable = allZones().filter(z => z.available && !z.special);
   const index = playable.findIndex(z => z.id === zone.id);
   if (index <= 0) return null;
@@ -129,6 +131,7 @@ function privacyNote() {
 function accountFooter() {
   if (!firebaseEnabled()) return h('p', { class: 'muted small', style: { textAlign: 'center', marginTop: '16px' } }, 'Modo local: tu progreso se guarda en este dispositivo.');
   return h('p', { class: 'muted small', style: { textAlign: 'center', marginTop: '16px' } },
+    creatorMode ? h('b', {}, '🛠️ Modo creador: todo desbloqueado · ') : null,
     'Progreso respaldado en la nube · ',
     h('button', { class: 'icon-btn small', onclick: async () => { await signOut(); location.reload(); } }, 'Cerrar sesión'));
 }
@@ -140,7 +143,7 @@ async function showZone(zoneMeta) {
   let unlocked = true;
   const items = zone.lessons.map((lesson, i) => {
     const done = S.isLessonDone(lesson.id);
-    const open = unlocked;
+    const open = creatorMode || unlocked;
     if (!done) unlocked = false;
     return h('button', {
       class: `lesson-item ${done ? 'done' : ''} ${open ? '' : 'locked'}`,
@@ -152,7 +155,7 @@ async function showZone(zoneMeta) {
       h('span', {}, open ? '›' : '🔒')
     );
   });
-  const bossOpen = unlocked;
+  const bossOpen = creatorMode || unlocked;
   items.push(h('button', {
     class: `lesson-item boss ${S.hasStamp(zone.id) ? 'done' : ''} ${bossOpen ? '' : 'locked'}`,
     disabled: !bossOpen,
@@ -513,6 +516,7 @@ async function enter(user) {
     showLogin(`La cuenta ${user.email} todavía no está invitada al piloto. Escribinos para agregarte.`);
     return;
   }
+  creatorMode = await isCreator(user);
   await startSync(user);
   if (!S.getState().name) S.setName((user.displayName || '').split(' ')[0] || 'Viajero');
   showMap();
