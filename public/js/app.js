@@ -422,8 +422,16 @@ async function boot() {
     return;
   }
   if (loginRequired()) {
-    const user = await currentUser();
-    return user ? enter(user) : showLogin();
+    try {
+      const user = await currentUser();
+      return user ? enter(user) : showLogin();
+    } catch (err) {
+      console.error(err);
+      mount(h('div', { class: 'card stack' },
+        h('p', {}, 'No se pudo conectar con el servidor del juego. Revisá tu conexión a internet.'),
+        h('button', { class: 'btn', onclick: () => location.reload() }, 'Reintentar')));
+      return;
+    }
   }
   if (!S.getState().name) showWelcome();
   else showMap();
