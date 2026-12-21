@@ -124,7 +124,9 @@ def main():
             pg.wait_for_selector('text=Tu opinión')
             pg.click('text=😍')
             pg.locator('.card', has_text='recomiendes').get_by_text('9', exact=True).click()
-            pg.locator('.card', has_text='Pagarías').get_by_text('Sí', exact=True).click()
+            pg.get_by_text('Plus (con tutor IA)', exact=True).click()
+            assert pg.is_disabled('text=Enviar mi opinión'), 'Debe pedir el periodo'
+            pg.get_by_text('6 meses', exact=True).click()
             pg.fill('#fb-comment', 'Muy bonito')
             pg.screenshot(path=f'{SHOTS}/encuesta.png', full_page=True)
             pg.click('text=Enviar mi opinión')
@@ -144,6 +146,7 @@ def main():
             pg.click('text=Sí, salir')
             pg.wait_for_selector('.lesson-item')
             st = pg.evaluate("JSON.parse(localStorage.getItem('zeidy-english-v1'))")
+            fb = st['feedback'][-1]; assert fb['plan'] == 'plus' and fb['period'] == '6' and fb['pay'] == 'si', fb
             print('XP', st['xp'], '· monedas', st['coins'], '· sellos', list(st['zones']), '· eventos', len(st['events']), '· opiniones', len(st['feedback']))
             pg.goto(f'http://localhost:{PORT}/privacidad.html')
             pg.wait_for_selector('text=Política de privacidad')

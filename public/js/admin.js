@@ -1,7 +1,7 @@
 // Panel del piloto: solo para correos que estén en la colección "admins" de Firestore.
 import { h, mount } from './ui.js';
 import { firebaseEnabled, currentUser, signInWithGoogle, signOut, loadPilotData } from './firebase.js';
-import { computeMetrics, topMistakes, GOALS, PRICE_PER_MTOK } from './metrics.js';
+import { computeMetrics, topMistakes, planSummary, GOALS, PRICE_PER_MTOK } from './metrics.js';
 
 const CONTENT_KEY = 'zeidy-admin-content-ok';
 
@@ -58,6 +58,7 @@ function render(data, prompts, user) {
   contentBox.addEventListener('change', () => { writeContentOk(contentBox.checked); render(data, prompts, user); });
 
   const mistakes = topMistakes(data.users);
+  const plans = planSummary(m.answers);
   const comments = m.answers.filter(a => a.comment);
 
   mount(
@@ -93,6 +94,14 @@ function render(data, prompts, user) {
         }))))),
 
     h('section', {},
+      h('h2', {}, 'Qué plan escogerían'),
+      h('div', { class: 'kpis' },
+        h('div', { class: 'card' }, h('b', {}, String(plans.viajero)), 'Viajero'),
+        h('div', { class: 'card' }, h('b', {}, String(plans.plus)), 'Plus (con tutor IA)'),
+        h('div', { class: 'card' }, h('b', {}, String(plans.ninguno)), 'ninguno')),
+      h('p', { class: 'muted small', style: { marginTop: '8px' } }, `Periodo preferido: 3 meses (${plans.p3}) · 6 meses (${plans.p6}) · 1 año (${plans.p12})`)),
+
+    h('section', {},
       h('h2', {}, 'Jugadores'),
       h('div', { class: 'scroll' }, h('table', {},
         h('thead', {}, h('tr', {}, ['Nombre', 'Correo', 'Empezó', 'Días activo', 'Lecciones', 'Sellos', 'Volvió al día 2', 'Semana 3'].map(t => h('th', {}, t)))),
@@ -116,7 +125,7 @@ function render(data, prompts, user) {
       comments.length
         ? h('div', { class: 'stack' }, comments.map(a => h('div', { class: 'card' },
           h('p', {}, a.comment),
-          h('p', { class: 'muted small' }, `${a.email || ''} · nota ${a.rating ?? '—'}/5 · recomienda ${a.recommend ?? '—'}/10 · pagaría: ${({ si: 'sí', 'tal-vez': 'tal vez', no: 'no' })[a.pay] ?? '—'}`))))
+          h('p', { class: 'muted small' }, `${a.email || ''} · nota ${a.rating ?? '—'}/5 · recomienda ${a.recommend ?? '—'}/10 · plan: ${({ viajero: 'Viajero', plus: 'Plus', ninguno: 'ninguno' })[a.plan] ?? ({ si: 'sí', 'tal-vez': 'tal vez', no: 'no' })[a.pay] ?? '—'}${a.period ? ` · ${a.period} meses` : ''}`))))
         : h('p', { class: 'muted' }, 'Todavía no hay comentarios.')),
 
     h('p', { class: 'muted small', style: { marginTop: '24px' } },

@@ -8,7 +8,7 @@ export const GOALS = {
   completion: 70,   // % que completa la primera zona
   nextDay: 60,      // % que vuelve al día siguiente
   week3: 40,        // % activo 3+ días en la semana 3
-  pay: 40,          // % que pagaría ₡3.500 al mes
+  pay: 40,          // % que escoge un plan de pago (Viajero o Plus)
   recommend: 8,     // promedio de recomendación 0–10
   aiCost: 1         // USD al mes por usuario activo
 };
@@ -88,7 +88,7 @@ export function computeMetrics({ users = [], feedback = [], usage = [] }, today 
     { key: 'completion', label: 'Completan la primera zona', goal: `${GOALS.completion} % o más`, value: pct(rows.filter(r => r.completedFirst).length, rows.length), unit: '%', n: rows.length, min: GOALS.completion },
     { key: 'nextDay', label: 'Vuelven al día siguiente', goal: `${GOALS.nextDay} % o más`, value: pct(evalNext.filter(r => r.nextDay).length, evalNext.length), unit: '%', n: evalNext.length, min: GOALS.nextDay },
     { key: 'week3', label: 'Activos la semana 3 (3+ días)', goal: `${GOALS.week3} % o más · obligatorio`, value: pct(evalWeek3.filter(r => r.week3).length, evalWeek3.length), unit: '%', n: evalWeek3.length, min: GOALS.week3, required: true },
-    { key: 'pay', label: 'Pagarían ₡3.500 al mes', goal: `${GOALS.pay} % o más dice que sí`, value: pct(answers.filter(a => a.pay === 'si').length, answers.length), unit: '%', n: answers.length, min: GOALS.pay },
+    { key: 'pay', label: 'Escogen un plan de pago', goal: `${GOALS.pay} % o más (Viajero o Plus)`, value: pct(answers.filter(a => a.pay === 'si').length, answers.length), unit: '%', n: answers.length, min: GOALS.pay },
     { key: 'recommend', label: 'Lo recomendarían (0 a 10)', goal: `Promedio ${GOALS.recommend} o más`, value: recommendVals.length ? Math.round((recommendVals.reduce((a, b) => a + b, 0) / recommendVals.length) * 10) / 10 : null, unit: '', n: recommendVals.length, min: GOALS.recommend },
     { key: 'content', label: 'Errores graves de contenido', goal: '0 abiertos · revisión manual', value: contentOk ? 0 : null, unit: '', n: null, manual: true },
     { key: 'aiCost', label: 'Costo de IA por usuario activo', goal: `$${GOALS.aiCost} al mes o menos`, value: activeLast30 ? Math.round((aiTotal / activeLast30) * 100) / 100 : null, unit: 'USD', n: activeLast30, max: GOALS.aiCost }
@@ -113,6 +113,19 @@ export function computeMetrics({ users = [], feedback = [], usage = [] }, today 
 }
 
 // Ejercicios más fallados por todo el grupo.
+// Cuántas personas escogieron cada plan y cada periodo.
+export function planSummary(answers) {
+  const count = (key, value) => answers.filter(a => a[key] === value).length;
+  return {
+    viajero: count('plan', 'viajero'),
+    plus: count('plan', 'plus'),
+    ninguno: answers.filter(a => a.plan === 'ninguno' || (!a.plan && a.pay === 'no')).length,
+    p3: count('period', '3'),
+    p6: count('period', '6'),
+    p12: count('period', '12')
+  };
+}
+
 export function topMistakes(users, limit = 10) {
   const total = new Map();
   for (const u of users) {

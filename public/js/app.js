@@ -412,9 +412,12 @@ function showPassport() {
 
 // ---------- Opinión del piloto ----------
 function showFeedbackForm(context) {
-  const answers = { rating: null, recommend: null, pay: null };
+  const answers = { rating: null, recommend: null, plan: null, period: null };
   const send = h('button', { class: 'btn sun', disabled: true }, 'Enviar mi opinión');
   const comment = h('textarea', { class: 'input', id: 'fb-comment', rows: '4', maxlength: '1000', placeholder: 'Lo que te gustó, lo que te costó, lo que cambiarías…' });
+  const periodCard = h('div', { class: 'card stack', hidden: true },
+    h('h3', {}, '¿Por cuánto tiempo lo pagarías?'),
+    h('p', { class: 'muted small' }, 'Se paga por adelantado; mientras más largo, más barato sale cada mes.'));
 
   function group(key, values, labels) {
     const buttons = values.map((v, i) => {
@@ -423,7 +426,9 @@ function showFeedbackForm(context) {
         onclick: () => {
           answers[key] = v;
           buttons.forEach(x => { x.classList.toggle('picked', x === b); x.setAttribute('aria-pressed', String(x === b)); });
-          send.disabled = answers.rating === null || answers.recommend === null || answers.pay === null;
+          const needsPeriod = answers.plan && answers.plan !== 'ninguno';
+          periodCard.hidden = !needsPeriod;
+          send.disabled = answers.rating === null || answers.recommend === null || answers.plan === null || (needsPeriod && answers.period === null);
         }
       }, labels ? labels[i] : String(v));
       return b;
@@ -431,10 +436,18 @@ function showFeedbackForm(context) {
     return h('div', { class: 'bank', style: { justifyContent: 'flex-start' } }, buttons);
   }
 
+  periodCard.append(group('period', ['3', '6', '12'], ['3 meses', '6 meses', '1 año']));
+
   send.addEventListener('click', async () => {
     send.disabled = true;
     send.textContent = 'Enviando…';
-    const entry = { ...answers, comment: comment.value.trim().slice(0, 1000), context };
+    const entry = {
+      ...answers,
+      period: answers.plan === 'ninguno' ? null : answers.period,
+      pay: answers.plan && answers.plan !== 'ninguno' ? 'si' : 'no',
+      comment: comment.value.trim().slice(0, 1000),
+      context
+    };
     S.addFeedback(entry);
     try { await sendFeedback(entry); } catch (err) { console.warn('No se pudo enviar el comentario', err); }
     mount(topbar(), h('section', { class: 'result' },
@@ -456,8 +469,10 @@ function showFeedbackForm(context) {
         h('h3', {}, 'Del 0 al 10, ¿qué tan probable es que se lo recomiendes a un amigo?'),
         group('recommend', [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10])),
       h('div', { class: 'card stack' },
-        h('h3', {}, '¿Pagarías ₡3.500 al mes por la versión completa?'),
-        group('pay', ['si', 'tal-vez', 'no'], ['Sí', 'Tal vez', 'No'])),
+        h('h3', {}, 'Si el juego completo fuera de pago, ¿cuál plan escogerías?'),
+        h('p', { class: 'muted small' }, 'Viajero: todas las zonas, la Pulpería y las temporadas. Plus: todo eso más el tutor con IA para conversar libremente.'),
+        group('plan', ['viajero', 'plus', 'ninguno'], ['Viajero', 'Plus (con tutor IA)', 'Ninguno'])),
+      periodCard,
       h('div', { class: 'card stack' },
         h('h3', {}, '¿Qué mejorarías o qué te gustó? (opcional)'),
         comment),

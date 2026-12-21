@@ -102,6 +102,8 @@ export async function sendFeedback(data) {
     rating: data.rating,
     recommend: data.recommend,
     pay: data.pay,
+    plan: data.plan ?? null,
+    period: data.period ?? null,
     comment: data.comment,
     context: data.context,
     createdAt: store.serverTimestamp()

@@ -131,7 +131,7 @@ export function hasStamp(zoneId) {
 
 export function addFeedback(entry) {
   state.feedback = [...(state.feedback || []), { ...entry, at: new Date().toISOString() }].slice(-20);
-  logEvent('feedback', { rating: entry.rating, recommend: entry.recommend, pay: entry.pay });
+  logEvent('feedback', { rating: entry.rating, recommend: entry.recommend, pay: entry.pay, plan: entry.plan, period: entry.period });
   persist();
 }
 
