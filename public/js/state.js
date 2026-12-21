@@ -23,6 +23,7 @@ function fresh() {
     lessons: {},      // lessonId -> { done, bestScore, completedAt }
     zones: {},        // zoneId -> { stampAt }
     mistakes: {},     // exerciseId -> veces fallado
+    feedback: [],     // respuestas a la encuesta del piloto
     events: []        // métricas del piloto (últimos 300)
   };
 }
@@ -126,6 +127,12 @@ export function isLessonDone(id) {
 
 export function hasStamp(zoneId) {
   return Boolean(state.zones[zoneId]);
+}
+
+export function addFeedback(entry) {
+  state.feedback = [...(state.feedback || []), { ...entry, at: new Date().toISOString() }].slice(-20);
+  logEvent('feedback', { rating: entry.rating, recommend: entry.recommend, pay: entry.pay });
+  persist();
 }
 
 export function resetProgress() {

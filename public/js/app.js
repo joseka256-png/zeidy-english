@@ -6,7 +6,7 @@ import { createChoice } from './games/choice.js';
 import { createBuild } from './games/build.js';
 import { createError } from './games/error.js';
 import { createMatch } from './games/match.js';
-import { firebaseEnabled, loginRequired, currentUser, signInWithGoogle, signOut, isInvited, startSync } from './firebase.js';
+import { firebaseEnabled, loginRequired, currentUser, signInWithGoogle, signOut, isInvited, startSync, sendFeedback } from './firebase.js';
 
 let world = null;
 const zoneCache = new Map();
@@ -47,7 +47,8 @@ function topbar({ back } = {}) {
 function tabbar(active) {
   return h('nav', { class: 'tabbar' },
     h('button', { class: `btn ${active === 'map' ? '' : 'ghost'}`, onclick: showMap }, '🗺️ Mapa'),
-    h('button', { class: `btn ${active === 'passport' ? '' : 'ghost'}`, onclick: showPassport }, '🛂 Pasaporte')
+    h('button', { class: `btn ${active === 'passport' ? '' : 'ghost'}`, onclick: showPassport }, '🛂 Pasaporte'),
+    h('button', { class: `btn ${active === 'feedback' ? '' : 'ghost'}`, onclick: () => showFeedbackForm('menu') }, '💬 Opinar')
   );
 }
 
@@ -68,6 +69,7 @@ function showWelcome() {
       h('h1', {}, 'Zeidy English'),
       h('p', { class: 'muted' }, 'Aprendé inglés viajando: primero Costa Rica, después el mundo.')
     ),
+    privacyNote(),
     h('div', { class: 'stack', style: { marginTop: '20px' } },
       zeidySays('¡Pura vida! Soy Zeidy y voy a ser tu guía. ¿Cómo te llamás?'),
       input,
@@ -117,6 +119,11 @@ function showMap() {
     ? `¡Hola, ${st.name}! Tu primer trabajo es en el aeropuerto. Tocá «Aeropuerto SJO» para empezar.`
     : `¡Hola de nuevo, ${st.name}! Little by little se llega lejos.`;
   mount(topbar(), zeidySays(greet), ...acts, tabbar('map'), accountFooter());
+}
+
+function privacyNote() {
+  return h('p', { class: 'muted small', style: { textAlign: 'center', marginTop: '12px' } },
+    'Al jugar aceptás nuestra ', h('a', { href: 'privacidad.html', target: '_blank', rel: 'noopener' }, 'política de privacidad'), '.');
 }
 
 function accountFooter() {
@@ -375,6 +382,9 @@ function zoneComplete(zone, mistakes) {
       first ? h('div', { class: 'stats' }, h('span', { class: 'pill' }, '⭐ +50'), h('span', { class: 'pill' }, '🪙 +20')) : null,
       zeidySays(zone.stamp.zeidy),
       h('button', { class: 'btn sun', onclick: showPassport }, 'Ver mi pasaporte'),
+      first && !(S.getState().feedback || []).length
+        ? h('button', { class: 'btn ghost', onclick: () => showFeedbackForm(`zona:${zone.id}`) }, '💬 Contanos qué te pareció')
+        : null,
       h('button', { class: 'btn ghost', onclick: showMap }, 'Volver al mapa')
     )
   );
@@ -400,6 +410,62 @@ function showPassport() {
   );
 }
 
+// ---------- Opinión del piloto ----------
+function showFeedbackForm(context) {
+  const answers = { rating: null, recommend: null, pay: null };
+  const send = h('button', { class: 'btn sun', disabled: true }, 'Enviar mi opinión');
+  const comment = h('textarea', { class: 'input', id: 'fb-comment', rows: '4', maxlength: '1000', placeholder: 'Lo que te gustó, lo que te costó, lo que cambiarías…' });
+
+  function group(key, values, labels) {
+    const buttons = values.map((v, i) => {
+      const b = h('button', {
+        class: 'chip', type: 'button', 'aria-pressed': 'false',
+        onclick: () => {
+          answers[key] = v;
+          buttons.forEach(x => { x.classList.toggle('picked', x === b); x.setAttribute('aria-pressed', String(x === b)); });
+          send.disabled = answers.rating === null || answers.recommend === null || answers.pay === null;
+        }
+      }, labels ? labels[i] : String(v));
+      return b;
+    });
+    return h('div', { class: 'bank', style: { justifyContent: 'flex-start' } }, buttons);
+  }
+
+  send.addEventListener('click', async () => {
+    send.disabled = true;
+    send.textContent = 'Enviando…';
+    const entry = { ...answers, comment: comment.value.trim().slice(0, 1000), context };
+    S.addFeedback(entry);
+    try { await sendFeedback(entry); } catch (err) { console.warn('No se pudo enviar el comentario', err); }
+    mount(topbar(), h('section', { class: 'result' },
+      h('div', { class: 'big' }, '💛'),
+      h('h1', {}, '¡Gracias!'),
+      zeidySays('Tu opinión nos ayuda muchísimo a mejorar el juego. Little by little lo vamos haciendo mejor.'),
+      h('button', { class: 'btn', onclick: showMap }, 'Volver al mapa')));
+  });
+
+  mount(
+    topbar({ back: showMap }),
+    h('div', { class: 'stack' },
+      h('h2', {}, 'Tu opinión'),
+      zeidySays('Estás en el grupo de prueba de Zeidy English. Contanos con toda sinceridad qué te parece.'),
+      h('div', { class: 'card stack' },
+        h('h3', {}, '¿Qué te parece el juego hasta ahora?'),
+        group('rating', [1, 2, 3, 4, 5], ['😞', '😕', '😐', '🙂', '😍'])),
+      h('div', { class: 'card stack' },
+        h('h3', {}, 'Del 0 al 10, ¿qué tan probable es que se lo recomiendes a un amigo?'),
+        group('recommend', [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10])),
+      h('div', { class: 'card stack' },
+        h('h3', {}, '¿Pagarías ₡3.500 al mes por la versión completa?'),
+        group('pay', ['si', 'tal-vez', 'no'], ['Sí', 'Tal vez', 'No'])),
+      h('div', { class: 'card stack' },
+        h('h3', {}, '¿Qué mejorarías o qué te gustó? (opcional)'),
+        comment),
+      send
+    )
+  );
+}
+
 // ---------- Inicio de sesión del piloto ----------
 function showLogin(message) {
   mount(
@@ -420,7 +486,8 @@ function showLogin(message) {
             showLogin('No se pudo iniciar sesión. Intentá de nuevo.');
           }
         }
-      }, 'Entrar con Google')
+      }, 'Entrar con Google'),
+      privacyNote()
     )
   );
 }

@@ -249,3 +249,4 @@ p { margin: 0; line-height: 1.5; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+.bank .chip.picked { background: var(--teal-soft); }

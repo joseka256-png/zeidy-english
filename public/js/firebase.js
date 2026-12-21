@@ -61,9 +61,15 @@ export async function isInvited(user) {
 }
 
 let saveTimer = null;
+let activeUser = null;
+
+export function signedInUser() {
+  return activeUser;
+}
 
 // Trae el progreso guardado en la nube y, desde ahí, respalda cada cambio (con un pequeño retraso).
 export async function startSync(user) {
+  activeUser = user;
   const { store, db } = await init();
   const ref = store.doc(db, 'users', user.uid);
   const snap = await store.getDoc(ref);
@@ -84,4 +90,29 @@ export async function startSync(user) {
     saveTimer = setTimeout(push, 1500);
   });
   push();
+}
+
+// Comentarios del piloto: se guardan en la colección "feedback" (solo los lee el administrador).
+export async function sendFeedback(data) {
+  if (!activeUser) return false;
+  const { store, db } = await init();
+  await store.addDoc(store.collection(db, 'feedback'), {
+    uid: activeUser.uid,
+    email: activeUser.email,
+    rating: data.rating,
+    recommend: data.recommend,
+    pay: data.pay,
+    comment: data.comment,
+    context: data.context,
+    createdAt: store.serverTimestamp()
+  });
+  return true;
+}
+
+// Panel del administrador: trae todo lo del piloto. Las reglas solo lo permiten a correos en "admins".
+export async function loadPilotData() {
+  const { store, db } = await init();
+  const all = async name => (await store.getDocs(store.collection(db, name))).docs.map(d => ({ id: d.id, ...d.data() }));
+  const [users, feedback, usage, invited] = await Promise.all([all('users'), all('feedback'), all('usage'), all('pilotAllowlist')]);
+  return { users, feedback, usage, invited };
 }

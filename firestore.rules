@@ -13,20 +13,41 @@ service cloud.firestore {
         exists(/databases/$(database)/documents/pilotAllowlist/$(request.auth.token.email.lower()));
     }
 
+    // Administradores del piloto: un documento en admins/{correo en minúsculas}. Se crean desde la consola.
+    function isAdmin() {
+      return signedIn() &&
+        exists(/databases/$(database)/documents/admins/$(request.auth.token.email.lower()));
+    }
+
+    match /admins/{email} {
+      allow read, write: if false;
+    }
+
     // Cada persona puede ver únicamente su propia invitación. Las invitaciones se crean desde la consola.
     match /pilotAllowlist/{email} {
-      allow read: if signedIn() && email == request.auth.token.email.lower();
+      allow read: if (signedIn() && email == request.auth.token.email.lower()) || isAdmin();
       allow write: if false;
     }
 
     // Progreso de cada jugador: solo el dueño, y solo si está invitado.
     match /users/{uid} {
       allow read, write: if invited() && request.auth.uid == uid;
+      allow read: if isAdmin();
+    }
+
+    // Encuesta del piloto: cada invitado puede crear respuestas propias; solo el administrador las lee.
+    match /feedback/{id} {
+      allow create: if invited()
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.comment is string
+        && request.resource.data.comment.size() <= 1000;
+      allow read: if isAdmin();
+      allow update, delete: if false;
     }
 
     // Contadores de uso del tutor IA: solo los escribe el servidor (Cloud Functions).
     match /usage/{uid} {
-      allow read: if invited() && request.auth.uid == uid;
+      allow read: if (invited() && request.auth.uid == uid) || isAdmin();
       allow write: if false;
     }
 

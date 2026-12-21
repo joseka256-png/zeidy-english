@@ -7,10 +7,14 @@ Hecho por ISCR Tech · Inventions Software Costa Rica.
 
 - **Zona 1: Aeropuerto SJO** (A1): saludos, verbo *to be* y preguntas cortas; jefe final con Mr. Thompson.
 - **Zona 2: San José** (A1): *there is / there are*, preposiciones de lugar y cómo dar direcciones; jefe final con Emma.
+- **Zona 3: Cartago e Irazú** (A1–A2): pasado simple (*was/were*, verbos regulares e irregulares, *did/didn't*); jefe final con Sarah.
 - **Zonas en orden:** cada zona se desbloquea con el sello de la anterior.
 - **5 tipos de ejercicio:** opción múltiple, escuchar y elegir, armar la oración, cazar el error y emparejar.
 - **Repaso automático:** lo que se falla vuelve al final de la lección.
 - **Progreso:** experiencia, monedas, racha de días y pasaporte con sellos.
+- **Encuesta del piloto:** botón «Opinar» (nota, recomendación 0–10, ¿pagaría ₡3.500?, comentario).
+- **Panel del piloto (`admin.html`):** calcula los 7 criterios, lista jugadores, ejercicios más fallados y comentarios. Solo entra quien tenga un documento en la colección `admins`.
+- **Política de privacidad:** `privacidad.html`, enlazada desde la bienvenida y el login.
 - **Métricas del piloto:** eventos de uso guardados con el progreso (día activo, lecciones, jefe final, errores).
 - **Firebase opcional:** inicio de sesión con Google, lista de invitados del piloto y respaldo en Firestore.
 - **Tutor con IA (servidor):** función `tutor` lista en `functions/`, todavía sin conectar a la interfaz.

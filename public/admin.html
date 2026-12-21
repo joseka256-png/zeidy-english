@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel del piloto · Zeidy English</title>
+  <meta name="claude:search" content="Panel privado del administrador de Zeidy English: mide los siete criterios del piloto (completar la primera zona, regreso al día siguiente, actividad en la semana 3, intención de pago, recomendación, errores de contenido y costo de IA) y muestra comentarios y ejercicios más fallados.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="img/zeidy.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    #app { max-width: 960px; }
+    table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { font-size: .8rem; color: var(--muted); font-weight: 700; }
+    .ok { color: var(--green); font-weight: 800; }
+    .no { color: var(--coral); font-weight: 800; }
+    .wait { color: var(--muted); font-weight: 700; }
+    .scroll { overflow-x: auto; }
+    .verdict { font-size: 1.1rem; font-weight: 800; }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+    .kpis .card b { display: block; font-size: 1.8rem; color: var(--teal); }
+    section { margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <main id="app"><p class="muted">Cargando panel…</p></main>
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>

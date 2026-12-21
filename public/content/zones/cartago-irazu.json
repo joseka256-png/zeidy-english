@@ -1,0 +1,114 @@
+{
+  "id": "cartago-irazu",
+  "name": "Cartago e Irazú",
+  "place": "Basílica de los Ángeles, Las Ruinas y volcán Irazú",
+  "level": "A1–A2",
+  "intro": "¡Hoy vamos a mi provincia! En Cartago los turistas quieren saber historias: la Negrita, las Ruinas y el volcán Irazú. Para contar historias en inglés se usa el pasado. Vamos con calma.",
+  "lessons": [
+    {
+      "id": "cj-1",
+      "title": "Was / Were: el pasado de to be",
+      "goal": "Decir cómo era o dónde estaba algo",
+      "teach": {
+        "zeidy": "El pasado de «to be» tiene solo dos formas: «was» para una persona o cosa, y «were» para «you» y para varios. Con eso ya podés contar mucha historia.",
+        "points": [
+          "I / he / she / it → was",
+          "you / we / they → were",
+          "Cartago was the capital of Costa Rica until 1823",
+          "Error típico: «We was» ✗ → «We were» ✓"
+        ],
+        "vocab": [
+          ["yesterday", "ayer"],
+          ["last year", "el año pasado"],
+          ["the capital", "la capital"],
+          ["The ruins were a church", "Las ruinas eran una iglesia"]
+        ]
+      },
+      "exercises": [
+        { "id": "cj-1-1", "type": "choice", "prompt": "Completá: Cartago ___ the capital of Costa Rica until 1823.", "options": ["was", "were", "be"], "answer": 0, "explain": "Cartago es una sola ciudad → «was»." },
+        { "id": "cj-1-2", "type": "choice", "prompt": "Completá: The tourists ___ very happy at the volcano.", "options": ["were", "was", "be"], "answer": 0, "explain": "Varios turistas → «were»." },
+        { "id": "cj-1-3", "type": "build", "prompt": "La iglesia era muy grande", "answer": "The church was very big", "extra": ["were"], "explain": "Una iglesia → «was»." },
+        { "id": "cj-1-4", "type": "error", "prompt": "Tocá la palabra que está mal", "words": ["We", "was", "at", "the", "Basilica", "yesterday"], "wrong": 1, "fix": "were", "explain": "Con «we» va «were»: We were at the Basilica yesterday." },
+        { "id": "cj-1-5", "type": "listen", "prompt": "Escuchá y elegí lo que dice", "say": "It was a beautiful day.", "options": ["It was a beautiful day.", "It is a beautiful day.", "It was a beautiful bay."], "answer": 0, "explain": "Dijo: «It was a beautiful day.» → Fue un día precioso." },
+        { "id": "cj-1-6", "type": "match", "prompt": "Uní cada palabra con su significado", "pairs": [["was", "era (uno)"], ["were", "eran (varios)"], ["yesterday", "ayer"], ["last year", "el año pasado"]] },
+        { "id": "cj-1-7", "type": "choice", "prompt": "¿Cómo se dice «Ayer estuvimos en Cartago»?", "options": ["We were in Cartago yesterday.", "We was in Cartago yesterday.", "We are in Cartago yesterday."], "answer": 0, "explain": "Pasado y plural → «we were»." },
+        { "id": "cj-1-8", "type": "build", "prompt": "Las ruinas eran una iglesia", "answer": "The ruins were a church", "extra": ["was"], "explain": "«The ruins» es plural → «were»." }
+      ]
+    },
+    {
+      "id": "cj-2",
+      "title": "Contar historias: pasado regular e irregular",
+      "goal": "Contar qué pasó",
+      "teach": {
+        "zeidy": "Muchos verbos forman el pasado con «-ed». Otros son irregulares y hay que aprenderlos, pero los más usados son pocos. Así se cuenta la historia de la Negrita: «A girl found a small statue in 1635».",
+        "points": [
+          "Regulares: visit → visited, walk → walked, destroy → destroyed",
+          "Irregulares: go → went, find → found, see → saw, build → built",
+          "En pasado el verbo no cambia con la persona: I went, she went, they went",
+          "Error típico: «goed» ✗ → «went» ✓"
+        ],
+        "vocab": [
+          ["A girl found a small statue", "Una niña encontró una estatua pequeña"],
+          ["Thousands of people walked to the Basilica", "Miles de personas caminaron a la Basílica"],
+          ["earthquake", "terremoto"],
+          ["We saw the crater", "Vimos el cráter"]
+        ]
+      },
+      "exercises": [
+        { "id": "cj-2-1", "type": "choice", "prompt": "¿Cuál es el pasado de «walk» (caminar)?", "options": ["walked", "walken", "walks"], "answer": 0, "explain": "Verbo regular: walk → walked." },
+        { "id": "cj-2-2", "type": "choice", "prompt": "¿Cuál es el pasado de «go» (ir)?", "options": ["went", "goed", "goes"], "answer": 0, "explain": "Verbo irregular: go → went." },
+        { "id": "cj-2-3", "type": "match", "prompt": "Uní cada verbo en pasado con su significado", "pairs": [["found", "encontró"], ["built", "construyó"], ["saw", "vio"], ["went", "fue"]] },
+        { "id": "cj-2-4", "type": "build", "prompt": "Una niña encontró una estatua pequeña", "answer": "A girl found a small statue", "extra": ["finded"], "explain": "«Find» es irregular: find → found." },
+        { "id": "cj-2-5", "type": "error", "prompt": "Tocá la palabra que está mal", "words": ["In", "1910", "an", "earthquake", "destroy", "the", "church"], "wrong": 4, "fix": "destroyed", "explain": "Es algo que ya pasó: destroy → destroyed." },
+        { "id": "cj-2-6", "type": "listen", "prompt": "Escuchá y elegí lo que dice", "say": "Thousands of people walked to the Basilica.", "options": ["Thousands of people walked to the Basilica.", "Thousands of people talked at the Basilica.", "Thousands of people walk to the Basilica."], "answer": 0, "explain": "Dijo: «Thousands of people walked to the Basilica.»" },
+        { "id": "cj-2-7", "type": "choice", "prompt": "Completá: Last year we ___ the Irazú volcano.", "options": ["visited", "visit", "visiting"], "answer": 0, "explain": "«Last year» indica pasado → visited." },
+        { "id": "cj-2-8", "type": "build", "prompt": "Vimos el cráter", "answer": "We saw the crater", "extra": ["seed"], "explain": "«See» es irregular: see → saw." }
+      ]
+    },
+    {
+      "id": "cj-3",
+      "title": "Preguntas y negativos en pasado",
+      "goal": "Preguntar y negar en pasado",
+      "teach": {
+        "zeidy": "Para preguntar en pasado se usa «Did» y para negar «didn't». El truco: después de «did» o «didn't» el verbo vuelve a su forma normal, sin -ed.",
+        "points": [
+          "Did you visit the crater? → Yes, I did. / No, I didn't.",
+          "They didn't finish the church (no «didn't finished»)",
+          "Where did you go? → ¿Adónde fue?",
+          "Las Ruinas: la iglesia nunca se terminó después del terremoto de 1910"
+        ],
+        "vocab": [
+          ["Did you see the crater lake?", "¿Vio el lago del cráter?"],
+          ["Yes, I did / No, I didn't", "Sí / No"],
+          ["They didn't finish it", "No la terminaron"],
+          ["Where did you go?", "¿Adónde fue?"]
+        ]
+      },
+      "exercises": [
+        { "id": "cj-3-1", "type": "choice", "prompt": "Completá: ___ you visit the Basilica yesterday?", "options": ["Did", "Were", "Was"], "answer": 0, "explain": "Pregunta en pasado con un verbo → «Did you visit…?»." },
+        { "id": "cj-3-2", "type": "error", "prompt": "Tocá la palabra que está mal", "words": ["They", "didn't", "finished", "the", "church"], "wrong": 2, "fix": "finish", "explain": "Después de «didn't» el verbo va sin -ed: They didn't finish the church." },
+        { "id": "cj-3-3", "type": "choice", "prompt": "«Did you see the crater?» Respondé que sí:", "options": ["Yes, I did.", "Yes, I saw.", "Yes, I see."], "answer": 0, "explain": "La respuesta corta repite el auxiliar: Yes, I did." },
+        { "id": "cj-3-4", "type": "build", "prompt": "No terminaron la iglesia", "answer": "They didn't finish the church", "extra": ["finished"], "explain": "didn't + verbo en forma base." },
+        { "id": "cj-3-5", "type": "listen", "prompt": "Escuchá y elegí lo que pregunta", "say": "Where did you go yesterday?", "options": ["Where did you go yesterday?", "Where do you go every day?", "Where did you get that?"], "answer": 0, "explain": "Preguntó: «Where did you go yesterday?» → ¿Adónde fue ayer?" },
+        { "id": "cj-3-6", "type": "choice", "prompt": "«Did it rain at the volcano?» Respondé que no:", "options": ["No, it didn't.", "No, it doesn't rained.", "No, it wasn't rain."], "answer": 0, "explain": "La respuesta corta negativa: No, it didn't." },
+        { "id": "cj-3-7", "type": "build", "prompt": "¿Vio el lago del cráter?", "answer": "Did you see the crater lake?", "extra": ["saw"], "explain": "Después de «did» va «see», no «saw»." },
+        { "id": "cj-3-8", "type": "match", "prompt": "Uní cada frase con su significado", "pairs": [["Did you go?", "¿Usted fue?"], ["I didn't go", "No fui"], ["Where did you go?", "¿Adónde fue?"], ["Yes, I did", "Sí, fui"]] }
+      ]
+    }
+  ],
+  "boss": {
+    "id": "cj-boss",
+    "title": "Jefe final: el tour de Sarah por Cartago",
+    "intro": "Sarah viene de Florida y le encanta la historia. Contale lo que pasó en Cartago, en pasado.",
+    "character": "Sarah Miller",
+    "turns": [
+      { "say": "Wow! What is this beautiful church?", "options": ["It's the Basilica of Our Lady of the Angels. A girl found a small statue here in 1635.", "It's the Basilica of Our Lady of the Angels. A girl finded a small statue here in 1635.", "It's the Basilica of Our Lady of the Angels. A girl find a small statue here in 1635."], "answer": 0, "explain": "«Find» es irregular: el pasado es «found»." },
+      { "say": "And why don't those ruins have a roof?", "options": ["An earthquake damaged the church in 1910, and they didn't finish it.", "An earthquake damaged the church in 1910, and they didn't finished it.", "An earthquake damage the church in 1910, and they don't finish it."], "answer": 0, "explain": "Pasado regular «damaged» y negativo «didn't finish», sin -ed después de didn't." },
+      { "say": "Was Cartago always a small city?", "options": ["No, it was the capital of Costa Rica until 1823.", "No, it were the capital of Costa Rica until 1823.", "No, it is the capital of Costa Rica until 1823."], "answer": 0, "explain": "Una ciudad en pasado → «it was»." },
+      { "say": "Did many people walk here for the pilgrimage last August?", "options": ["Yes, they did. Thousands of people walked to the Basilica.", "Yes, they walked. Thousands of people walk to the Basilica.", "Yes, they do. Thousands of people walking to the Basilica."], "answer": 0, "explain": "Respuesta corta «Yes, they did» y el pasado «walked»." },
+      { "say": "We are at the Irazú now! Did you see the crater lake last time?", "options": ["Yes, I did. It was green and very beautiful.", "Yes, I saw. It were green and very beautiful.", "Yes, I did see. It green and very beautiful."], "answer": 0, "explain": "«Yes, I did» y «it was», singular." },
+      { "say": "I loved this tour. Thank you so much!", "options": ["You're welcome! I'm glad you enjoyed it.", "Of nothing! I'm glad you enjoy it.", "Thank you for loved it!"], "answer": 0, "explain": "«You're welcome» y «enjoyed», en pasado." }
+    ]
+  },
+  "stamp": { "name": "CTG", "label": "Historia", "zeidy": "¡Contaste la historia de mi Cartago en inglés! Ya sabés usar el pasado. Very good!" }
+}

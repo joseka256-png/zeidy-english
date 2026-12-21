@@ -25,7 +25,8 @@
           "id": "cartago-irazu",
           "name": "Cartago e Irazú",
           "situation": "Contar la historia",
-          "available": false
+          "available": true,
+          "file": "content/zones/cartago-irazu.json"
         },
         {
           "id": "arenal",
