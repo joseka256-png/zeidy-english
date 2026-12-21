@@ -1,3 +1,4 @@
+import re
 # Prueba de punta a punta: juega todas las zonas disponibles en un navegador sin ventana.
 # Corre en modo local (sin Firebase): la prueba reemplaza js/config.js al vuelo.
 # Requiere: pip install playwright && playwright install chromium
@@ -13,6 +14,23 @@ PORT = 8765
 
 world = json.load(open(os.path.join(ROOT, 'content', 'world.json')))
 zones = [z for a in world['acts'] for z in a['zones'] if z.get('available') and not z.get('special')]
+
+ALL_LESSONS = [l for z in zones for l in json.load(open(os.path.join(ROOT, z['file'])))['lessons']]
+
+
+BY_ID = {e['id']: e for l in ALL_LESSONS for e in l['exercises']}
+
+
+def find_any(prompt, body, ex_id=None):
+    if ex_id in BY_ID:
+        return BY_ID[ex_id]
+    for lesson in ALL_LESSONS:
+        try:
+            return find_exercise(lesson, prompt, body)
+        except AssertionError:
+            pass
+    raise AssertionError(f'Ejercicio no encontrado en ninguna lección: {prompt}')
+
 
 LOCAL_CONFIG = "export const FIREBASE_CONFIG = null; export const PILOT_REQUIRE_LOGIN = false; export const FIREBASE_SDK_VERSION = '0';"
 
@@ -37,7 +55,7 @@ def answer(pg, ex, wrong=False):
     t = ex['type']
     if t in ('choice', 'listen'):
         target = ex['options'][1 if wrong else ex['answer']]
-        pg.locator('.option', has_text=target).first.click()
+        pg.locator('.option').filter(has_text=re.compile('^\\s*' + re.escape(target) + '\\s*$')).first.click()
         pg.click('text=Comprobar')
     elif t == 'build':
         for w in ex['answer'].split():
@@ -119,6 +137,34 @@ def main():
                 pg.wait_for_selector('.zone')
 
             pg.screenshot(path=f'{SHOTS}/mapa-final.png', full_page=True)
+            # Repaso del día: forzar que todo lo agendado toque hoy y jugarlo
+            pg.evaluate("""() => { const k = 'zeidy-english-v1'; const st = JSON.parse(localStorage.getItem(k));
+              const today = new Date().toLocaleDateString('en-CA');
+              for (const r of Object.values(st.review)) r.due = today; localStorage.setItem(k, JSON.stringify(st)); }""")
+            pg.reload(); pg.wait_for_selector('.review-card')
+            pg.screenshot(path=f'{SHOTS}/repaso-mapa.png')
+            due_before = pg.evaluate("Object.keys(JSON.parse(localStorage.getItem('zeidy-english-v1')).review).length")
+            pg.locator('.review-card button').click()
+            pg.locator('button', has_text='Empezar (').click()
+            steps = 0
+            while True:
+                pg.wait_for_selector('.ex-prompt, .result', timeout=5000)
+                if pg.query_selector('.result'):
+                    break
+                ex = find_any(pg.inner_text('.ex-prompt'), pg.inner_text('.ex-body'), pg.get_attribute('.ex-prompt', 'data-ex'))
+                answer(pg, ex)
+                pg.wait_for_selector('.feedback')
+                if steps == 0:
+                    pg.screenshot(path=f'{SHOTS}/repaso-ejercicio.png')
+                pg.click('.feedback button')
+                steps += 1
+                assert steps < 30
+            assert 'Repaso completado' in pg.inner_text('.result')
+            boxes = pg.evaluate("Object.values(JSON.parse(localStorage.getItem('zeidy-english-v1')).review).map(r => r.box)")
+            print(f'Repaso: {steps} ejercicios · {due_before} agendados · cajas después: {boxes}')
+            assert all(b >= 2 for b in boxes), 'Los acertados deben subir de caja'
+            pg.click('text=Volver al mapa')
+            pg.wait_for_selector('text=Repaso de hoy completado')
             # Encuesta del piloto
             pg.click('text=💬 Opinar')
             pg.wait_for_selector('text=Tu opinión')

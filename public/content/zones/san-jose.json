@@ -18,22 +18,136 @@
           "Error típico: «Have a bank here» ✗ → «There is a bank here» ✓"
         ],
         "vocab": [
-          ["bank", "banco"],
-          ["pharmacy", "farmacia"],
-          ["bus stop", "parada de bus"],
-          ["restroom", "baño (en un lugar público)"],
-          ["near here", "cerca de aquí"]
+          [
+            "bank",
+            "banco"
+          ],
+          [
+            "pharmacy",
+            "farmacia"
+          ],
+          [
+            "bus stop",
+            "parada de bus"
+          ],
+          [
+            "restroom",
+            "baño (en un lugar público)"
+          ],
+          [
+            "near here",
+            "cerca de aquí"
+          ]
         ]
       },
       "exercises": [
-        { "id": "sj-1-1", "type": "choice", "prompt": "Completá: There ___ a pharmacy near here.", "options": ["is", "are", "have"], "answer": 0, "explain": "Una sola farmacia → «there is»." },
-        { "id": "sj-1-2", "type": "choice", "prompt": "Completá: There ___ two museums downtown.", "options": ["are", "is", "has"], "answer": 0, "explain": "Varios museos → «there are»." },
-        { "id": "sj-1-3", "type": "match", "prompt": "Uní cada lugar con su significado", "pairs": [["bank", "banco"], ["pharmacy", "farmacia"], ["bus stop", "parada de bus"], ["restroom", "baño"]] },
-        { "id": "sj-1-4", "type": "error", "prompt": "Tocá la palabra que está mal", "words": ["Have", "a", "bank", "near", "here"], "wrong": 0, "fix": "There is", "explain": "«Hay» no se dice con «have»: There is a bank near here." },
-        { "id": "sj-1-5", "type": "build", "prompt": "¿Hay un baño cerca de aquí?", "answer": "Is there a restroom near here?", "extra": ["have"], "explain": "La pregunta empieza con «Is there…?»." },
-        { "id": "sj-1-6", "type": "listen", "prompt": "Escuchá y elegí lo que pregunta", "say": "Is there a bus stop near here?", "options": ["Is there a bus stop near here?", "Is there a bus near the hotel?", "Where is the bus station?"], "answer": 0, "explain": "Preguntó: «Is there a bus stop near here?» → ¿Hay una parada de bus cerca?" },
-        { "id": "sj-1-7", "type": "choice", "prompt": "«Are there any banks on this street?» Respondé que sí, en forma corta:", "options": ["Yes, there are.", "Yes, there is.", "Yes, they have."], "answer": 0, "explain": "Si la pregunta es con «are there», la respuesta corta es «Yes, there are»." },
-        { "id": "sj-1-8", "type": "build", "prompt": "Hay dos farmacias en esta calle", "answer": "There are two pharmacies on this street", "extra": ["is"], "explain": "Plural → «there are». Y «en la calle» se dice «on the street»." }
+        {
+          "id": "sj-1-1",
+          "type": "choice",
+          "prompt": "Completá: There ___ a pharmacy near here.",
+          "options": [
+            "is",
+            "are",
+            "have"
+          ],
+          "answer": 0,
+          "explain": "Una sola farmacia → «there is»."
+        },
+        {
+          "id": "sj-1-2",
+          "type": "choice",
+          "prompt": "Completá: There ___ two museums downtown.",
+          "options": [
+            "are",
+            "is",
+            "has"
+          ],
+          "answer": 0,
+          "explain": "Varios museos → «there are»."
+        },
+        {
+          "id": "sj-1-3",
+          "type": "match",
+          "prompt": "Uní cada lugar con su significado",
+          "pairs": [
+            [
+              "bank",
+              "banco"
+            ],
+            [
+              "pharmacy",
+              "farmacia"
+            ],
+            [
+              "bus stop",
+              "parada de bus"
+            ],
+            [
+              "restroom",
+              "baño"
+            ]
+          ]
+        },
+        {
+          "id": "sj-1-4",
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Have",
+            "a",
+            "bank",
+            "near",
+            "here"
+          ],
+          "wrong": 0,
+          "fix": "There is",
+          "explain": "«Hay» no se dice con «have»: There is a bank near here."
+        },
+        {
+          "id": "sj-1-5",
+          "type": "build",
+          "prompt": "¿Hay un baño cerca de aquí?",
+          "answer": "Is there a restroom near here?",
+          "extra": [
+            "have"
+          ],
+          "explain": "La pregunta empieza con «Is there…?»."
+        },
+        {
+          "id": "sj-1-6",
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que pregunta",
+          "say": "Is there a bus stop near here?",
+          "options": [
+            "Is there a bus stop near here?",
+            "Is there a bus near the hotel?",
+            "Where is the bus station?"
+          ],
+          "answer": 0,
+          "explain": "Preguntó: «Is there a bus stop near here?» → ¿Hay una parada de bus cerca?"
+        },
+        {
+          "id": "sj-1-7",
+          "type": "choice",
+          "prompt": "«Are there any banks on this street?» Respondé que sí, en forma corta:",
+          "options": [
+            "Yes, there are.",
+            "Yes, there is.",
+            "Yes, they have."
+          ],
+          "answer": 0,
+          "explain": "Si la pregunta es con «are there», la respuesta corta es «Yes, there are»."
+        },
+        {
+          "id": "sj-1-8",
+          "type": "build",
+          "prompt": "Hay dos farmacias en esta calle",
+          "answer": "There are two pharmacies on this street",
+          "extra": [
+            "is"
+          ],
+          "explain": "Plural → «there are». Y «en la calle» se dice «on the street»."
+        }
       ]
     },
     {
@@ -50,21 +164,136 @@
           "on the corner → en la esquina"
         ],
         "vocab": [
-          ["The theater is next to the plaza", "El teatro está al lado de la plaza"],
-          ["The bank is across from the park", "El banco está al frente del parque"],
-          ["under", "debajo de"],
-          ["Where is the museum?", "¿Dónde está el museo?"]
+          [
+            "The theater is next to the plaza",
+            "El teatro está al lado de la plaza"
+          ],
+          [
+            "The bank is across from the park",
+            "El banco está al frente del parque"
+          ],
+          [
+            "under",
+            "debajo de"
+          ],
+          [
+            "Where is the museum?",
+            "¿Dónde está el museo?"
+          ]
         ]
       },
       "exercises": [
-        { "id": "sj-2-1", "type": "match", "prompt": "Uní cada expresión con su significado", "pairs": [["next to", "al lado de"], ["across from", "al frente de"], ["between", "entre"], ["on the corner", "en la esquina"]] },
-        { "id": "sj-2-2", "type": "choice", "prompt": "El Teatro Nacional está al lado de la Plaza de la Cultura. ¿Cómo se dice?", "options": ["The National Theater is next to the Plaza de la Cultura.", "The National Theater is across the Plaza de la Cultura.", "The National Theater has next the Plaza de la Cultura."], "answer": 0, "explain": "«Al lado de» = next to." },
-        { "id": "sj-2-3", "type": "choice", "prompt": "El Museo del Oro está DEBAJO de la plaza. Completá: The Gold Museum is ___ the plaza.", "options": ["under", "between", "next to"], "answer": 0, "explain": "«Debajo de» = under." },
-        { "id": "sj-2-4", "type": "build", "prompt": "El banco está al frente del parque", "answer": "The bank is across from the park", "extra": ["in"], "explain": "«Al frente de» (del otro lado de la calle) = across from." },
-        { "id": "sj-2-5", "type": "error", "prompt": "Tocá la palabra que está mal", "words": ["The", "pharmacy", "is", "between", "the", "bank", "or", "the", "café"], "wrong": 6, "fix": "and", "explain": "Con «between» se usa «and»: between the bank and the café." },
-        { "id": "sj-2-6", "type": "listen", "prompt": "Escuchá y elegí lo que dice", "say": "The restroom is on the corner.", "options": ["The restroom is on the corner.", "The restaurant is on the corner.", "The restroom is in the center."], "answer": 0, "explain": "Dijo: «The restroom is on the corner.» → El baño está en la esquina." },
-        { "id": "sj-2-7", "type": "choice", "prompt": "Un turista pregunta «Where is the museum?». ¿Qué significa?", "options": ["¿Dónde está el museo?", "¿Qué hay en el museo?", "¿Cuándo abre el museo?"], "answer": 0, "explain": "«Where is…?» = ¿Dónde está…?" },
-        { "id": "sj-2-8", "type": "build", "prompt": "La farmacia está entre el banco y el café", "answer": "The pharmacy is between the bank and the café", "extra": ["or"], "explain": "between … and … = entre … y …" }
+        {
+          "id": "sj-2-1",
+          "type": "match",
+          "prompt": "Uní cada expresión con su significado",
+          "pairs": [
+            [
+              "next to",
+              "al lado de"
+            ],
+            [
+              "across from",
+              "al frente de"
+            ],
+            [
+              "between",
+              "entre"
+            ],
+            [
+              "on the corner",
+              "en la esquina"
+            ]
+          ]
+        },
+        {
+          "id": "sj-2-2",
+          "type": "choice",
+          "prompt": "El Teatro Nacional está al lado de la Plaza de la Cultura. ¿Cómo se dice?",
+          "options": [
+            "The National Theater is next to the Plaza de la Cultura.",
+            "The National Theater is across the Plaza de la Cultura.",
+            "The National Theater has next the Plaza de la Cultura."
+          ],
+          "answer": 0,
+          "explain": "«Al lado de» = next to."
+        },
+        {
+          "id": "sj-2-3",
+          "type": "choice",
+          "prompt": "El Museo del Oro está DEBAJO de la plaza. Completá: The Gold Museum is ___ the plaza.",
+          "options": [
+            "under",
+            "between",
+            "next to"
+          ],
+          "answer": 0,
+          "explain": "«Debajo de» = under."
+        },
+        {
+          "id": "sj-2-4",
+          "type": "build",
+          "prompt": "El banco está al frente del parque",
+          "answer": "The bank is across from the park",
+          "extra": [
+            "in"
+          ],
+          "explain": "«Al frente de» (del otro lado de la calle) = across from."
+        },
+        {
+          "id": "sj-2-5",
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "The",
+            "pharmacy",
+            "is",
+            "between",
+            "the",
+            "bank",
+            "or",
+            "the",
+            "café"
+          ],
+          "wrong": 6,
+          "fix": "and",
+          "explain": "Con «between» se usa «and»: between the bank and the café."
+        },
+        {
+          "id": "sj-2-6",
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "The restroom is on the corner.",
+          "options": [
+            "The restroom is on the corner.",
+            "The restaurant is on the corner.",
+            "The restroom is in the center."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «The restroom is on the corner.» → El baño está en la esquina."
+        },
+        {
+          "id": "sj-2-7",
+          "type": "choice",
+          "prompt": "Un turista pregunta «Where is the museum?». ¿Qué significa?",
+          "options": [
+            "¿Dónde está el museo?",
+            "¿Qué hay en el museo?",
+            "¿Cuándo abre el museo?"
+          ],
+          "answer": 0,
+          "explain": "«Where is…?» = ¿Dónde está…?"
+        },
+        {
+          "id": "sj-2-8",
+          "type": "build",
+          "prompt": "La farmacia está entre el banco y el café",
+          "answer": "The pharmacy is between the bank and the café",
+          "extra": [
+            "or"
+          ],
+          "explain": "between … and … = entre … y …"
+        }
       ]
     },
     {
@@ -81,21 +310,1000 @@
           "«100 metros al norte» → «one block north»"
         ],
         "vocab": [
-          ["Go straight for one block", "Siga recto una cuadra"],
-          ["Turn right at the corner", "Gire a la derecha en la esquina"],
-          ["It's on your left", "Está a su izquierda"],
-          ["It's a five-minute walk", "Está a cinco minutos caminando"]
+          [
+            "Go straight for one block",
+            "Siga recto una cuadra"
+          ],
+          [
+            "Turn right at the corner",
+            "Gire a la derecha en la esquina"
+          ],
+          [
+            "It's on your left",
+            "Está a su izquierda"
+          ],
+          [
+            "It's a five-minute walk",
+            "Está a cinco minutos caminando"
+          ]
         ]
       },
       "exercises": [
-        { "id": "sj-3-1", "type": "choice", "prompt": "¿Cómo se dice «gire a la izquierda»?", "options": ["Turn left", "Turn right", "Go left turn"], "answer": 0, "explain": "Izquierda = left, derecha = right." },
-        { "id": "sj-3-2", "type": "match", "prompt": "Uní cada indicación con su significado", "pairs": [["Go straight", "Siga recto"], ["Turn right", "Gire a la derecha"], ["two blocks", "dos cuadras"], ["on your left", "a su izquierda"]] },
-        { "id": "sj-3-3", "type": "build", "prompt": "Siga recto dos cuadras", "answer": "Go straight for two blocks", "extra": ["meters"], "explain": "En inglés se cuentan cuadras: Go straight for two blocks." },
-        { "id": "sj-3-4", "type": "listen", "prompt": "Escuchá y elegí lo que dice", "say": "Turn right at the corner. It's on your left.", "options": ["Turn right at the corner. It's on your left.", "Turn left at the corner. It's on your right.", "Go straight to the corner. It's on your left."], "answer": 0, "explain": "Dijo: «Turn right at the corner. It's on your left.»" },
-        { "id": "sj-3-5", "type": "choice", "prompt": "Un tico diría «100 metros al norte». ¿Qué le decís al turista?", "options": ["Go one block north.", "Go 100 meters to the north side.", "Go to the north of 100."], "answer": 0, "explain": "En la ciudad, «100 metros» equivale a una cuadra: Go one block north." },
-        { "id": "sj-3-6", "type": "error", "prompt": "Tocá la palabra que está mal", "words": ["It", "is", "in", "your", "left"], "wrong": 2, "fix": "on", "explain": "Se dice «on your left», no «in your left»." },
-        { "id": "sj-3-7", "type": "build", "prompt": "Está a cinco minutos caminando", "answer": "It's a five-minute walk", "extra": ["minutes"], "explain": "Antes del sustantivo, «five-minute» va en singular y con guion: a five-minute walk." },
-        { "id": "sj-3-8", "type": "choice", "prompt": "El turista pregunta «How do I get to the National Theater?». ¿Qué significa?", "options": ["¿Cómo llego al Teatro Nacional?", "¿Cuánto cuesta el Teatro Nacional?", "¿A qué hora abre el Teatro Nacional?"], "answer": 0, "explain": "«How do I get to…?» = ¿Cómo llego a…?" }
+        {
+          "id": "sj-3-1",
+          "type": "choice",
+          "prompt": "¿Cómo se dice «gire a la izquierda»?",
+          "options": [
+            "Turn left",
+            "Turn right",
+            "Go left turn"
+          ],
+          "answer": 0,
+          "explain": "Izquierda = left, derecha = right."
+        },
+        {
+          "id": "sj-3-2",
+          "type": "match",
+          "prompt": "Uní cada indicación con su significado",
+          "pairs": [
+            [
+              "Go straight",
+              "Siga recto"
+            ],
+            [
+              "Turn right",
+              "Gire a la derecha"
+            ],
+            [
+              "two blocks",
+              "dos cuadras"
+            ],
+            [
+              "on your left",
+              "a su izquierda"
+            ]
+          ]
+        },
+        {
+          "id": "sj-3-3",
+          "type": "build",
+          "prompt": "Siga recto dos cuadras",
+          "answer": "Go straight for two blocks",
+          "extra": [
+            "meters"
+          ],
+          "explain": "En inglés se cuentan cuadras: Go straight for two blocks."
+        },
+        {
+          "id": "sj-3-4",
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Turn right at the corner. It's on your left.",
+          "options": [
+            "Turn right at the corner. It's on your left.",
+            "Turn left at the corner. It's on your right.",
+            "Go straight to the corner. It's on your left."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «Turn right at the corner. It's on your left.»"
+        },
+        {
+          "id": "sj-3-5",
+          "type": "choice",
+          "prompt": "Un tico diría «100 metros al norte». ¿Qué le decís al turista?",
+          "options": [
+            "Go one block north.",
+            "Go 100 meters to the north side.",
+            "Go to the north of 100."
+          ],
+          "answer": 0,
+          "explain": "En la ciudad, «100 metros» equivale a una cuadra: Go one block north."
+        },
+        {
+          "id": "sj-3-6",
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "It",
+            "is",
+            "in",
+            "your",
+            "left"
+          ],
+          "wrong": 2,
+          "fix": "on",
+          "explain": "Se dice «on your left», no «in your left»."
+        },
+        {
+          "id": "sj-3-7",
+          "type": "build",
+          "prompt": "Está a cinco minutos caminando",
+          "answer": "It's a five-minute walk",
+          "extra": [
+            "minutes"
+          ],
+          "explain": "Antes del sustantivo, «five-minute» va en singular y con guion: a five-minute walk."
+        },
+        {
+          "id": "sj-3-8",
+          "type": "choice",
+          "prompt": "El turista pregunta «How do I get to the National Theater?». ¿Qué significa?",
+          "options": [
+            "¿Cómo llego al Teatro Nacional?",
+            "¿Cuánto cuesta el Teatro Nacional?",
+            "¿A qué hora abre el Teatro Nacional?"
+          ],
+          "answer": 0,
+          "explain": "«How do I get to…?» = ¿Cómo llego a…?"
+        }
+      ]
+    },
+    {
+      "id": "sj-4",
+      "title": "Horarios con presente simple",
+      "goal": "Decir a qué hora abre, cierra o sale algo",
+      "teach": {
+        "zeidy": "Para horarios y cosas que pasan siempre se usa el presente simple. Con he, she e it el verbo lleva -s: «The bus leaves at eight».",
+        "points": [
+          "I / you / we / they open · he / she / it opens",
+          "The museum opens at 9. The bus leaves at 8.",
+          "go → goes · watch → watches · study → studies",
+          "Error típico: «The bus leave at 8» ✗ → «The bus leaves at 8» ✓"
+        ],
+        "vocab": [
+          [
+            "The bus leaves at 8",
+            "El bus sale a las 8"
+          ],
+          [
+            "The market opens at 6",
+            "El mercado abre a las 6"
+          ],
+          [
+            "It closes at 5",
+            "Cierra a las 5"
+          ],
+          [
+            "every day",
+            "todos los días"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: The museum ___ at nine.",
+          "options": [
+            "opens",
+            "open",
+            "opening"
+          ],
+          "answer": 0,
+          "explain": "«The museum» es «it» → opens.",
+          "id": "sj-4-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: The buses ___ every hour.",
+          "options": [
+            "leave",
+            "leaves",
+            "leaving"
+          ],
+          "answer": 0,
+          "explain": "«The buses» es plural («they») → leave, sin -s.",
+          "id": "sj-4-2"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "The",
+            "market",
+            "close",
+            "at",
+            "five"
+          ],
+          "wrong": 2,
+          "fix": "closes",
+          "explain": "«The market» es «it» → closes.",
+          "id": "sj-4-3"
+        },
+        {
+          "type": "build",
+          "prompt": "El bus sale a las ocho",
+          "answer": "The bus leaves at eight",
+          "extra": [
+            "leave"
+          ],
+          "explain": "Con «the bus» (it) el verbo lleva -s: leaves.",
+          "id": "sj-4-4"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada verbo con su significado",
+          "pairs": [
+            [
+              "opens",
+              "abre"
+            ],
+            [
+              "closes",
+              "cierra"
+            ],
+            [
+              "leaves",
+              "sale"
+            ],
+            [
+              "arrives",
+              "llega"
+            ]
+          ],
+          "id": "sj-4-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "The train goes to Cartago every hour.",
+          "options": [
+            "The train goes to Cartago every hour.",
+            "The train go to Cartago every hour.",
+            "The train goes to Cartago every day."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «The train goes to Cartago every hour.» Go → goes.",
+          "id": "sj-4-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cuál está bien escrita?",
+          "options": [
+            "She watches the bus schedule.",
+            "She watchs the bus schedule.",
+            "She watch the bus schedule."
+          ],
+          "answer": 0,
+          "explain": "Los verbos que terminan en -ch agregan -es: watches.",
+          "id": "sj-4-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Trabajo todos los días",
+          "answer": "I work every day",
+          "extra": [
+            "works"
+          ],
+          "explain": "Con «I» el verbo no lleva -s: I work.",
+          "id": "sj-4-8"
+        }
+      ]
+    },
+    {
+      "id": "sj-5",
+      "title": "Does / doesn't y preguntas",
+      "goal": "Preguntar y negar en presente",
+      "teach": {
+        "zeidy": "Para preguntar y negar en presente se usa do o does. Con he, she e it va «does», y el verbo pierde la -s: «Does the bus stop here?».",
+        "points": [
+          "Do you need a taxi? → Yes, I do. / No, I don't.",
+          "Does the bus stop here? → Yes, it does. / No, it doesn't.",
+          "It doesn't open on Sunday (nunca «doesn't opens»)",
+          "What time does it open? · Where do you live?"
+        ],
+        "vocab": [
+          [
+            "Does this bus go to the center?",
+            "¿Este bus va al centro?"
+          ],
+          [
+            "It doesn't stop here",
+            "No para aquí"
+          ],
+          [
+            "What time does it close?",
+            "¿A qué hora cierra?"
+          ],
+          [
+            "Do you speak English?",
+            "¿Habla inglés?"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: ___ this bus go to the center?",
+          "options": [
+            "Does",
+            "Do",
+            "Is"
+          ],
+          "answer": 0,
+          "explain": "«This bus» es «it» → Does this bus go…?",
+          "id": "sj-5-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: The museum ___ open on Mondays.",
+          "options": [
+            "doesn't",
+            "don't",
+            "not"
+          ],
+          "answer": 0,
+          "explain": "«The museum» es «it» → doesn't open.",
+          "id": "sj-5-2"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Does",
+            "the",
+            "bank",
+            "opens",
+            "on",
+            "Saturday?"
+          ],
+          "wrong": 3,
+          "fix": "open",
+          "explain": "Después de «does» el verbo va sin -s: Does the bank open…?",
+          "id": "sj-5-3"
+        },
+        {
+          "type": "build",
+          "prompt": "¿A qué hora cierra el mercado?",
+          "answer": "What time does the market close?",
+          "extra": [
+            "closes"
+          ],
+          "explain": "Con «does» el verbo va sin -s: What time does the market close?",
+          "id": "sj-5-4"
+        },
+        {
+          "type": "choice",
+          "prompt": "«Do you speak Spanish?» Respondé que sí, en forma corta:",
+          "options": [
+            "Yes, I do.",
+            "Yes, I speak.",
+            "Yes, I does."
+          ],
+          "answer": 0,
+          "explain": "La respuesta corta repite el auxiliar: Yes, I do.",
+          "id": "sj-5-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Does it stop at the National Theater?",
+          "options": [
+            "Does it stop at the National Theater?",
+            "Does it stop at the National Museum?",
+            "Is it near the National Theater?"
+          ],
+          "answer": 0,
+          "explain": "Preguntó: «Does it stop at the National Theater?» → ¿Para en el Teatro Nacional?",
+          "id": "sj-5-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "«Does she work at the hotel?» Respondé que no:",
+          "options": [
+            "No, she doesn't.",
+            "No, she don't.",
+            "No, she isn't."
+          ],
+          "answer": 0,
+          "explain": "Si la pregunta es con «does», la respuesta es «No, she doesn't».",
+          "id": "sj-5-7"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada forma con su significado",
+          "pairs": [
+            [
+              "I don't",
+              "yo no"
+            ],
+            [
+              "she doesn't",
+              "ella no"
+            ],
+            [
+              "Do you…?",
+              "¿Usted…?"
+            ],
+            [
+              "Does he…?",
+              "¿Él…?"
+            ]
+          ],
+          "id": "sj-5-8"
+        }
+      ]
+    },
+    {
+      "id": "sj-6",
+      "title": "La hora, días y meses: at, in, on",
+      "goal": "Decir horas y fechas con la preposición correcta",
+      "teach": {
+        "zeidy": "Para el tiempo hay tres palabritas: «at» para la hora, «on» para los días y las fechas, e «in» para meses, años y partes del día.",
+        "points": [
+          "at 3 o'clock · at noon · at night",
+          "on Monday · on May 5th",
+          "in July · in 2027 · in the morning",
+          "What time is it? → It's half past two (2:30) · It's a quarter to six (5:45)"
+        ],
+        "vocab": [
+          [
+            "What time is it?",
+            "¿Qué hora es?"
+          ],
+          [
+            "It's ten o'clock",
+            "Son las diez"
+          ],
+          [
+            "Monday, Tuesday, Wednesday",
+            "lunes, martes, miércoles"
+          ],
+          [
+            "in the afternoon",
+            "en la tarde"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: The tour starts ___ 9 o'clock.",
+          "options": [
+            "at",
+            "on",
+            "in"
+          ],
+          "answer": 0,
+          "explain": "Con la hora se usa «at».",
+          "id": "sj-6-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: The museum is closed ___ Monday.",
+          "options": [
+            "on",
+            "in",
+            "at"
+          ],
+          "answer": 0,
+          "explain": "Con los días se usa «on».",
+          "id": "sj-6-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Many tourists come ___ December.",
+          "options": [
+            "in",
+            "on",
+            "at"
+          ],
+          "answer": 0,
+          "explain": "Con los meses se usa «in».",
+          "id": "sj-6-3"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada día con su significado",
+          "pairs": [
+            [
+              "Monday",
+              "lunes"
+            ],
+            [
+              "Wednesday",
+              "miércoles"
+            ],
+            [
+              "Friday",
+              "viernes"
+            ],
+            [
+              "Sunday",
+              "domingo"
+            ]
+          ],
+          "id": "sj-6-4"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué hora es",
+          "say": "It's half past two.",
+          "options": [
+            "Son las 2:30",
+            "Son las 2:15",
+            "Son las 12:30"
+          ],
+          "answer": 0,
+          "explain": "Dijo «half past two»: las dos y media.",
+          "id": "sj-6-5"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "The",
+            "bus",
+            "leaves",
+            "on",
+            "the",
+            "morning"
+          ],
+          "wrong": 3,
+          "fix": "in",
+          "explain": "Con las partes del día se usa «in»: in the morning.",
+          "id": "sj-6-6"
+        },
+        {
+          "type": "build",
+          "prompt": "Nos vemos el viernes a las tres",
+          "answer": "See you on Friday at three",
+          "extra": [
+            "in"
+          ],
+          "explain": "Día con «on» y hora con «at».",
+          "id": "sj-6-7"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada mes con su significado",
+          "pairs": [
+            [
+              "January",
+              "enero"
+            ],
+            [
+              "April",
+              "abril"
+            ],
+            [
+              "August",
+              "agosto"
+            ],
+            [
+              "December",
+              "diciembre"
+            ]
+          ],
+          "id": "sj-6-8"
+        }
+      ]
+    },
+    {
+      "id": "sj-7",
+      "title": "Pedir ayuda: can y me, him, her, us, them",
+      "goal": "Pedir y ofrecer ayuda",
+      "teach": {
+        "zeidy": "Para pedir ayuda se usa «Can you…?». Y después del verbo los pronombres cambian: no se dice «help I», se dice «help me».",
+        "points": [
+          "Can you help me? → Sure! / Sorry, I can't.",
+          "I → me · he → him · she → her · we → us · they → them",
+          "Can I pay by card? (para pedir permiso)",
+          "Error típico: «Can you help we?» ✗ → «Can you help us?» ✓"
+        ],
+        "vocab": [
+          [
+            "Can you help me?",
+            "¿Me puede ayudar?"
+          ],
+          [
+            "Can I take a photo?",
+            "¿Puedo tomar una foto?"
+          ],
+          [
+            "Call them, please",
+            "Llámelos, por favor"
+          ],
+          [
+            "Follow us",
+            "Síganos"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: Can you help ___? (a mí)",
+          "options": [
+            "me",
+            "I",
+            "my"
+          ],
+          "answer": 0,
+          "explain": "Después del verbo se usa «me»: help me.",
+          "id": "sj-7-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: My friends are lost. Can you call ___?",
+          "options": [
+            "them",
+            "they",
+            "their"
+          ],
+          "answer": 0,
+          "explain": "Después del verbo, «they» cambia a «them».",
+          "id": "sj-7-2"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Please",
+            "show",
+            "we",
+            "the",
+            "map"
+          ],
+          "wrong": 2,
+          "fix": "us",
+          "explain": "Después del verbo, «we» cambia a «us»: Please show us the map.",
+          "id": "sj-7-3"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Puedo pagar con tarjeta?",
+          "answer": "Can I pay by card?",
+          "extra": [
+            "with"
+          ],
+          "explain": "En inglés se dice «pay by card».",
+          "id": "sj-7-4"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo se dice «Lo siento, no puedo»?",
+          "options": [
+            "Sorry, I can't.",
+            "Sorry, I don't can.",
+            "Sorry, I no can."
+          ],
+          "answer": 0,
+          "explain": "La negación de «can» es «can't».",
+          "id": "sj-7-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada pronombre con su forma después del verbo",
+          "pairs": [
+            [
+              "I",
+              "me"
+            ],
+            [
+              "he",
+              "him"
+            ],
+            [
+              "she",
+              "her"
+            ],
+            [
+              "we",
+              "us"
+            ]
+          ],
+          "id": "sj-7-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Can you take a photo of us?",
+          "options": [
+            "Can you take a photo of us?",
+            "Can you take a photo for us?",
+            "Can I take a photo of you?"
+          ],
+          "answer": 0,
+          "explain": "Preguntó: «Can you take a photo of us?» → ¿Nos puede tomar una foto?",
+          "id": "sj-7-7"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I can't find my son. Can you help me find ___?",
+          "options": [
+            "him",
+            "he",
+            "his"
+          ],
+          "answer": 0,
+          "explain": "Después del verbo, «he» cambia a «him».",
+          "id": "sj-7-8"
+        }
+      ]
+    },
+    {
+      "id": "sj-8",
+      "title": "Bus y taxi: and, but, or, because",
+      "goal": "Unir ideas y dar opciones",
+      "teach": {
+        "zeidy": "Para unir ideas: «and» suma, «but» contrasta, «or» da opciones y «because» explica por qué. Con eso tus respuestas suenan mucho más naturales.",
+        "points": [
+          "You can take a bus or a taxi.",
+          "The bus is cheap but slow.",
+          "Take a taxi because it's late.",
+          "The taxi is fast and comfortable."
+        ],
+        "vocab": [
+          [
+            "bus stop",
+            "parada de bus"
+          ],
+          [
+            "taxi stand",
+            "parada de taxis"
+          ],
+          [
+            "cheap / expensive",
+            "barato / caro"
+          ],
+          [
+            "fast / slow",
+            "rápido / lento"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: The bus is cheap ___ slow.",
+          "options": [
+            "but",
+            "because",
+            "or"
+          ],
+          "answer": 0,
+          "explain": "Se contrastan dos ideas → «but».",
+          "id": "sj-8-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: You can pay in cash ___ by card.",
+          "options": [
+            "or",
+            "but",
+            "because"
+          ],
+          "answer": 0,
+          "explain": "Se dan dos opciones → «or».",
+          "id": "sj-8-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Take a taxi ___ it's raining.",
+          "options": [
+            "because",
+            "but",
+            "or"
+          ],
+          "answer": 0,
+          "explain": "Se explica el motivo → «because».",
+          "id": "sj-8-3"
+        },
+        {
+          "type": "build",
+          "prompt": "El taxi es rápido y cómodo",
+          "answer": "The taxi is fast and comfortable",
+          "extra": [
+            "but"
+          ],
+          "explain": "Se suman dos cualidades → «and».",
+          "id": "sj-8-4"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "cheap",
+              "barato"
+            ],
+            [
+              "expensive",
+              "caro"
+            ],
+            [
+              "fast",
+              "rápido"
+            ],
+            [
+              "slow",
+              "lento"
+            ]
+          ],
+          "id": "sj-8-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "The bus is cheap, but the taxi is faster.",
+          "options": [
+            "The bus is cheap, but the taxi is faster.",
+            "The bus is cheap, and the taxi is faster.",
+            "The bus is cheaper, but the taxi is fast."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «The bus is cheap, but the taxi is faster.» → El bus es barato, pero el taxi es más rápido.",
+          "id": "sj-8-6"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "take",
+            "the",
+            "bus",
+            "but",
+            "it",
+            "is",
+            "cheap"
+          ],
+          "wrong": 4,
+          "fix": "because",
+          "explain": "Aquí se explica el motivo → «because»: I take the bus because it is cheap.",
+          "id": "sj-8-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Bus o taxi?",
+          "answer": "Bus or taxi?",
+          "extra": [
+            "and"
+          ],
+          "explain": "Para dar opciones se usa «or».",
+          "id": "sj-8-8"
+        }
+      ]
+    },
+    {
+      "id": "sj-9",
+      "title": "Precios en colones: how much y how many",
+      "goal": "Preguntar y decir precios y cantidades",
+      "teach": {
+        "zeidy": "En el Mercado Central los turistas preguntan precios. «How much» es para cuánto cuesta o para lo que no se cuenta, y «How many» para lo que sí se cuenta.",
+        "points": [
+          "How much is it? → It's two thousand colones.",
+          "How much are the bananas? (plural → are)",
+          "How many mangoes do you want? → Three, please.",
+          "1,000 one thousand · 5,500 five thousand five hundred"
+        ],
+        "vocab": [
+          [
+            "How much is it?",
+            "¿Cuánto cuesta?"
+          ],
+          [
+            "How many do you want?",
+            "¿Cuántos quiere?"
+          ],
+          [
+            "one thousand colones",
+            "mil colones"
+          ],
+          [
+            "Here's your change",
+            "Aquí está su vuelto"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: How ___ is this coffee?",
+          "options": [
+            "much",
+            "many",
+            "more"
+          ],
+          "answer": 0,
+          "explain": "Para preguntar el precio se usa «How much».",
+          "id": "sj-9-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: How ___ bananas do you want?",
+          "options": [
+            "many",
+            "much",
+            "lot"
+          ],
+          "answer": 0,
+          "explain": "Las bananas se cuentan → «How many».",
+          "id": "sj-9-2"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí el precio",
+          "say": "It's three thousand five hundred colones.",
+          "options": [
+            "₡3.500",
+            "₡3.050",
+            "₡30.500"
+          ],
+          "answer": 0,
+          "explain": "Dijo «three thousand five hundred»: ₡3.500.",
+          "id": "sj-9-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: How much ___ the mangoes?",
+          "options": [
+            "are",
+            "is",
+            "do"
+          ],
+          "answer": 0,
+          "explain": "«The mangoes» es plural → are.",
+          "id": "sj-9-4"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Cuánto cuesta este sombrero?",
+          "answer": "How much is this hat?",
+          "extra": [
+            "many"
+          ],
+          "explain": "Precio → «How much is…?».",
+          "id": "sj-9-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada número con su cifra",
+          "pairs": [
+            [
+              "one hundred",
+              "100"
+            ],
+            [
+              "one thousand",
+              "1.000"
+            ],
+            [
+              "five thousand",
+              "5.000"
+            ],
+            [
+              "ten thousand",
+              "10.000"
+            ]
+          ],
+          "id": "sj-9-6"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "How",
+            "many",
+            "is",
+            "the",
+            "coffee?"
+          ],
+          "wrong": 1,
+          "fix": "much",
+          "explain": "Para el precio se usa «How much»: How much is the coffee?",
+          "id": "sj-9-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Aquí está su vuelto",
+          "answer": "Here's your change",
+          "extra": [
+            "money"
+          ],
+          "explain": "«Vuelto» en inglés es «change».",
+          "id": "sj-9-8"
+        }
       ]
     }
   ],
@@ -105,13 +1313,71 @@
     "intro": "Emma viene de Toronto y quiere conocer el centro de San José. Ayudala a ubicarse.",
     "character": "Emma Wilson",
     "turns": [
-      { "say": "Excuse me! Is there a pharmacy near here?", "options": ["Yes, there is. It's across from the park.", "Yes, there are. It's across the park.", "Yes, have a pharmacy in the park."], "answer": 0, "explain": "Una farmacia → «Yes, there is», y «al frente del parque» = across from the park." },
-      { "say": "Thank you! And how do I get to the National Theater?", "options": ["Go straight for two blocks and turn left.", "Go 200 meters to the north side.", "Turn straight and go left two meters."], "answer": 0, "explain": "Indicaciones claras: Go straight for two blocks and turn left." },
-      { "say": "Is it far?", "options": ["No, it's a five-minute walk.", "No, it's a five-minutes walk.", "No, it's far of five minutes."], "answer": 0, "explain": "«A five-minute walk», con «minute» en singular." },
-      { "say": "Great. Where is the Gold Museum?", "options": ["It's under the Plaza de la Cultura, next to the theater.", "It's between the Plaza de la Cultura.", "It's in your left, under the theater."], "answer": 0, "explain": "El Museo del Oro está debajo de la Plaza de la Cultura, al lado del teatro." },
-      { "say": "Sorry, is the restroom on the right?", "options": ["No, it's on your left, on the corner.", "No, it's in your left.", "No, is on the left corner of you."], "answer": 0, "explain": "«On your left» y «on the corner»." },
-      { "say": "You are a great guide. Thank you so much!", "options": ["You're welcome! Enjoy San José!", "Of nothing! Enjoy!", "Thank you too much!"], "answer": 0, "explain": "«De nada» = You're welcome. Y le deseás que disfrute: Enjoy San José!" }
+      {
+        "say": "Excuse me! Is there a pharmacy near here?",
+        "options": [
+          "Yes, there is. It's across from the park.",
+          "Yes, there are. It's across the park.",
+          "Yes, have a pharmacy in the park."
+        ],
+        "answer": 0,
+        "explain": "Una farmacia → «Yes, there is», y «al frente del parque» = across from the park."
+      },
+      {
+        "say": "Thank you! And how do I get to the National Theater?",
+        "options": [
+          "Go straight for two blocks and turn left.",
+          "Go 200 meters to the north side.",
+          "Turn straight and go left two meters."
+        ],
+        "answer": 0,
+        "explain": "Indicaciones claras: Go straight for two blocks and turn left."
+      },
+      {
+        "say": "Is it far?",
+        "options": [
+          "No, it's a five-minute walk.",
+          "No, it's a five-minutes walk.",
+          "No, it's far of five minutes."
+        ],
+        "answer": 0,
+        "explain": "«A five-minute walk», con «minute» en singular."
+      },
+      {
+        "say": "Great. Where is the Gold Museum?",
+        "options": [
+          "It's under the Plaza de la Cultura, next to the theater.",
+          "It's between the Plaza de la Cultura.",
+          "It's in your left, under the theater."
+        ],
+        "answer": 0,
+        "explain": "El Museo del Oro está debajo de la Plaza de la Cultura, al lado del teatro."
+      },
+      {
+        "say": "Sorry, is the restroom on the right?",
+        "options": [
+          "No, it's on your left, on the corner.",
+          "No, it's in your left.",
+          "No, is on the left corner of you."
+        ],
+        "answer": 0,
+        "explain": "«On your left» y «on the corner»."
+      },
+      {
+        "say": "You are a great guide. Thank you so much!",
+        "options": [
+          "You're welcome! Enjoy San José!",
+          "Of nothing! Enjoy!",
+          "Thank you too much!"
+        ],
+        "answer": 0,
+        "explain": "«De nada» = You're welcome. Y le deseás que disfrute: Enjoy San José!"
+      }
     ]
   },
-  "stamp": { "name": "SJ", "label": "Direcciones", "zeidy": "¡Ahora sí conocés Chepe en inglés! Ningún turista se te pierde. Very good!" }
+  "stamp": {
+    "name": "SJ",
+    "label": "Direcciones",
+    "zeidy": "¡Ahora sí conocés Chepe en inglés! Ningún turista se te pierde. Very good!"
+  }
 }

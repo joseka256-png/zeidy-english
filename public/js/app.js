@@ -12,6 +12,8 @@ let world = null;
 // Modo creador: las cuentas en la colección "admins" ven todas las zonas y lecciones desbloqueadas.
 let creatorMode = false;
 const zoneCache = new Map();
+// Todos los ejercicios de las zonas disponibles: id -> { ex, zoneName, lessonTitle, lessonId }.
+const exerciseIndex = new Map();
 
 async function loadJSON(path) {
   const res = await fetch(path, { cache: 'no-cache' });
@@ -120,7 +122,7 @@ function showMap() {
   const greet = st.xp === 0
     ? `¡Hola, ${st.name}! Tu primer trabajo es en el aeropuerto. Tocá «Aeropuerto SJO» para empezar.`
     : `¡Hola de nuevo, ${st.name}! Little by little se llega lejos.`;
-  mount(topbar(), zeidySays(greet), ...acts, tabbar('map'), accountFooter());
+  mount(topbar(), zeidySays(greet), reviewCard(), ...acts, tabbar('map'), accountFooter());
 }
 
 function privacyNote() {
@@ -209,17 +211,20 @@ function zoneMetaOf(zone) {
 
 const builders = { choice: createChoice, listen: createChoice, build: createBuild, error: createError, match: createMatch };
 
-// ---------- Sesión de ejercicios ----------
-function runLesson(zone, lesson) {
-  const queue = [...lesson.exercises];
-  const total = lesson.exercises.length;
-  const firstTry = new Map(); // id -> acertó a la primera
+// ---------- Sesión de ejercicios (lecciones y repaso) ----------
+// Lo que se falla vuelve al final de la sesión. onFirstTry recibe el resultado del primer intento de cada ejercicio.
+function runPractice({ exercises, kind, onExit, onFirstTry, onFinish }) {
+  const queue = [...exercises];
+  const total = exercises.length;
+  const firstTry = new Map();
   let doneCount = 0;
 
   function next() {
-    if (!queue.length) return finish();
-    const ex = queue.shift();
-    renderExercise(ex);
+    if (!queue.length) {
+      const right = [...firstTry.values()].filter(Boolean).length;
+      return onFinish({ total, right, score: Math.round((right / total) * 100) });
+    }
+    renderExercise(queue.shift());
   }
 
   function renderExercise(ex) {
@@ -239,14 +244,16 @@ function runLesson(zone, lesson) {
     });
 
     function showFeedback(result) {
-      if (!firstTry.has(ex.id)) firstTry.set(ex.id, result.correct);
+      if (!firstTry.has(ex.id)) {
+        firstTry.set(ex.id, result.correct);
+        onFirstTry?.(ex, result.correct);
+      }
       if (result.correct) {
         doneCount++;
         playCorrect();
       } else {
         playWrong();
-        S.recordMistake(ex.id);
-        queue.push(ex); // se repite al final de la lección
+        queue.push(ex);
       }
       const box = h('div', { class: `feedback ${result.correct ? 'ok' : 'bad'}` },
         h('h3', {}, result.correct ? '¡Very good! 🎉' : 'Casi… vamos de nuevo'),
@@ -262,53 +269,129 @@ function runLesson(zone, lesson) {
 
     mount(
       h('div', { class: 'row' },
-        h('button', { class: 'icon-btn', 'aria-label': 'Salir de la lección', onclick: () => confirmExit() }, '✕'),
+        h('button', { class: 'icon-btn', 'aria-label': `Salir de ${kind}`, onclick: () => confirmExit() }, '✕'),
         bar),
-      h('p', { class: 'ex-prompt' }, ex.prompt),
+      ex.context ? h('p', { class: 'muted small', style: { margin: '8px 0 0' } }, ex.context) : null,
+      h('p', { class: 'ex-prompt', 'data-ex': ex.id }, ex.prompt),
       game.el,
       footer
     );
   }
 
   function confirmExit() {
-    const leave = () => showZone(zoneMetaOf(zone));
-    if (doneCount === 0) return leave();
+    if (doneCount === 0) return onExit();
     const app = document.getElementById('app');
     if (app.querySelector('.exit-ask')) return;
     const ask = h('div', { class: 'feedback bad exit-ask', role: 'alertdialog' },
-      h('h3', {}, '¿Salir de la lección?'),
+      h('h3', {}, `¿Salir de ${kind}?`),
       h('p', {}, 'Vas a perder el avance de esta práctica.'),
-      h('button', { class: 'btn coral', onclick: leave }, 'Sí, salir'),
+      h('button', { class: 'btn coral', onclick: onExit }, 'Sí, salir'),
       h('button', { class: 'btn ghost', onclick: () => ask.remove() }, 'Seguir practicando'));
     app.prepend(ask);
     ask.querySelector('.ghost').focus();
   }
 
-  function finish() {
-    const right = [...firstTry.values()].filter(Boolean).length;
-    const score = Math.round((right / total) * 100);
-    const xp = 10 + right * 2;
-    const coins = score === 100 ? 10 : 5;
-    S.completeLesson(lesson.id, { score, xp, coins });
-    const msg = score === 100
-      ? '¡Perfecto! Ni un solo error. Very good!'
-      : score >= 70 ? '¡Muy bien! Los que fallaste ya los repasaste al final.'
-        : 'Lo terminaste, y eso es lo importante. Little by little.';
-    mount(
-      h('section', { class: 'result' },
-        h('div', { class: 'big' }, score === 100 ? '🏆' : '🎉'),
-        h('h1', {}, '¡Lección completada!'),
-        h('div', { class: 'stats' },
-          h('span', { class: 'pill' }, `✅ ${score}% a la primera`),
-          h('span', { class: 'pill' }, `⭐ +${xp}`),
-          h('span', { class: 'pill' }, `🪙 +${coins}`)),
-        zeidySays(msg),
-        h('button', { class: 'btn', onclick: () => showZone(zoneMetaOf(zone)) }, 'Seguir')
-      )
-    );
-  }
-
   next();
+}
+
+function runLesson(zone, lesson) {
+  runPractice({
+    exercises: lesson.exercises,
+    kind: 'la lección',
+    onExit: () => showZone(zoneMetaOf(zone)),
+    onFirstTry: (ex, correct) => {
+      if (!correct) {
+        S.recordMistake(ex.id);
+        S.scheduleReview(ex.id);
+      }
+    },
+    onFinish: ({ score, right }) => {
+      const xp = 10 + right * 2;
+      const coins = score === 100 ? 10 : 5;
+      S.completeLesson(lesson.id, { score, xp, coins });
+      const msg = score === 100
+        ? '¡Perfecto! Ni un solo error. Very good!'
+        : score >= 70 ? '¡Muy bien! Lo que fallaste vuelve mañana en el repaso del día.'
+          : 'Lo terminaste, y eso es lo importante. Lo que costó lo repasamos mañana. Little by little.';
+      mount(
+        h('section', { class: 'result' },
+          h('div', { class: 'big' }, score === 100 ? '🏆' : '🎉'),
+          h('h1', {}, '¡Lección completada!'),
+          h('div', { class: 'stats' },
+            h('span', { class: 'pill' }, `✅ ${score}% a la primera`),
+            h('span', { class: 'pill' }, `⭐ +${xp}`),
+            h('span', { class: 'pill' }, `🪙 +${coins}`)),
+          zeidySays(msg),
+          h('button', { class: 'btn', onclick: () => showZone(zoneMetaOf(zone)) }, 'Seguir')
+        )
+      );
+    }
+  });
+}
+
+// ---------- Repaso diario ----------
+// Hasta 10 ejercicios que "tocan" hoy, más 2 de lecciones ya vistas para no olvidarlas.
+function buildMission() {
+  const due = S.dueReviews().filter(id => exerciseIndex.has(id)).slice(0, 10);
+  const seen = new Set(due);
+  const pool = [...exerciseIndex.values()].filter(e => S.isLessonDone(e.lessonId) && !seen.has(e.ex.id));
+  const extra = shuffle(pool).slice(0, due.length ? 2 : 6).map(e => e.ex.id);
+  return [...due, ...extra].map(id => exerciseIndex.get(id));
+}
+
+function reviewCard() {
+  const anyLesson = [...exerciseIndex.values()].some(e => S.isLessonDone(e.lessonId));
+  if (!anyLesson) return null;
+  if (S.reviewDoneToday()) {
+    return h('div', { class: 'card review-card done' },
+      h('b', {}, '✅ Repaso de hoy completado'),
+      h('p', { class: 'muted small' }, 'Mañana Zeidy te tiene otra misión.'));
+  }
+  const due = S.dueReviews().filter(id => exerciseIndex.has(id)).length;
+  return h('div', { class: 'card review-card' },
+    h('div', { class: 'row' },
+      h('div', { style: { flex: '1' } },
+        h('b', {}, '🔁 Repaso del día'),
+        h('p', { class: 'muted small' }, due
+          ? `${due} ejercicio${due === 1 ? '' : 's'} que te costaron, más un par de sorpresa · 5 a 10 minutos`
+          : 'Unos ejercicios de lo que ya aprendiste, para que no se olvide')),
+      h('button', { class: 'btn sun', style: { width: 'auto' }, onclick: showReview }, 'Empezar')));
+}
+
+function showReview() {
+  const mission = buildMission();
+  if (!mission.length) return showMap();
+  const topics = [...new Set(mission.map(m => m.lessonTitle))].slice(0, 2).join(' y ');
+  S.logEvent('review_start', { total: mission.length });
+  mount(
+    topbar({ back: showMap }),
+    h('div', { class: 'stack' },
+      h('h2', {}, 'Repaso del día'),
+      zeidySays(`Hoy repasamos ${topics}. Lo que fallás vuelve pronto; lo que acertás se espacia más. Así se queda en la memoria.`),
+      h('button', {
+        class: 'btn sun',
+        onclick: () => runPractice({
+          exercises: mission.map(m => ({ ...m.ex, context: `${m.zoneName} · ${m.lessonTitle}` })),
+          kind: 'el repaso',
+          onExit: showMap,
+          onFirstTry: (ex, correct) => S.reviewResult(ex.id, correct),
+          onFinish: ({ total, right, score }) => {
+            const xp = S.completeReview({ total, right });
+            const st = S.reviewStats();
+            mount(h('section', { class: 'result' },
+              h('div', { class: 'big' }, '🔁'),
+              h('h1', {}, '¡Repaso completado!'),
+              h('div', { class: 'stats' },
+                h('span', { class: 'pill' }, `✅ ${score}% a la primera`),
+                h('span', { class: 'pill' }, `⭐ +${xp}`),
+                h('span', { class: 'pill' }, `🏅 ${st.mastered} dominados`)),
+              zeidySays(score >= 80 ? '¡Very good! Se nota que lo estás aprendiendo de verdad.' : 'Bien hecho. Lo que costó vuelve mañana; así es como se aprende.'),
+              h('button', { class: 'btn', onclick: showMap }, 'Volver al mapa')));
+          }
+        })
+      }, `Empezar (${mission.length} ejercicios)`)
+    )
+  );
 }
 
 // ---------- Jefe final (conversación) ----------
@@ -527,6 +610,12 @@ async function boot() {
   try {
     world = await loadJSON('content/world.json');
     if (world.veryGoodAudio) setVeryGoodAudio(world.veryGoodAudio);
+    for (const z of allZones().filter(z => z.available && z.file)) {
+      const zone = await loadZone(z);
+      for (const lesson of zone.lessons) {
+        for (const ex of lesson.exercises) exerciseIndex.set(ex.id, { ex, zoneName: zone.name, lessonTitle: lesson.title, lessonId: lesson.id });
+      }
+    }
   } catch (err) {
     mount(h('div', { class: 'card' }, 'No se pudo cargar el juego. Revisá tu conexión y recargá la página.'));
     return;

@@ -18,21 +18,130 @@
           "Good night → buenas noches, solo AL DESPEDIRSE o ir a dormir"
         ],
         "vocab": [
-          ["Hello / Hi", "Hola"],
-          ["Welcome to Costa Rica", "Bienvenido a Costa Rica"],
-          ["Nice to meet you", "Mucho gusto"],
-          ["Goodbye", "Adiós"]
+          [
+            "Hello / Hi",
+            "Hola"
+          ],
+          [
+            "Welcome to Costa Rica",
+            "Bienvenido a Costa Rica"
+          ],
+          [
+            "Nice to meet you",
+            "Mucho gusto"
+          ],
+          [
+            "Goodbye",
+            "Adiós"
+          ]
         ]
       },
       "exercises": [
-        { "id": "sjo-1-1", "type": "choice", "prompt": "¿Cómo se dice «Buenos días»?", "options": ["Good morning", "Good night", "Good afternoon"], "answer": 0, "explain": "Good morning se usa desde que amanece hasta el mediodía." },
-        { "id": "sjo-1-2", "type": "match", "prompt": "Uní cada frase con su significado", "pairs": [["Hello", "Hola"], ["Welcome", "Bienvenido"], ["Nice to meet you", "Mucho gusto"], ["Goodbye", "Adiós"]] },
-        { "id": "sjo-1-3", "type": "choice", "prompt": "Son las 3 de la tarde y llega tu turista. ¿Qué le decís?", "options": ["Good afternoon!", "Good morning!", "Good night!"], "answer": 0, "explain": "A las 3 p. m. es «afternoon»: Good afternoon!" },
-        { "id": "sjo-1-4", "type": "listen", "prompt": "Escuchá y elegí lo que dice", "say": "Welcome to Costa Rica!", "options": ["Welcome to Costa Rica!", "Welcome to Puerto Rico!", "Welcome, Costa Rica is nice!"], "answer": 0, "explain": "Dijo: «Welcome to Costa Rica!»" },
-        { "id": "sjo-1-5", "type": "build", "prompt": "Bienvenido a Costa Rica", "answer": "Welcome to Costa Rica", "extra": ["in"], "explain": "Se dice «Welcome TO Costa Rica», no «Welcome in»." },
-        { "id": "sjo-1-6", "type": "choice", "prompt": "Son las 8 de la noche y el turista acaba de llegar. ¿Qué decís?", "options": ["Good evening!", "Good night!", "Good morning!"], "answer": 0, "explain": "Al llegar de noche se dice Good evening. Good night es solo para despedirse." },
-        { "id": "sjo-1-7", "type": "build", "prompt": "Mucho gusto", "answer": "Nice to meet you", "extra": ["with"], "explain": "«Mucho gusto» en inglés es «Nice to meet you»." },
-        { "id": "sjo-1-8", "type": "listen", "prompt": "Escuchá y elegí lo que dice", "say": "Good afternoon. Nice to meet you!", "options": ["Good afternoon. Nice to meet you!", "Good morning. Nice to see you!", "Good night. Nice to meet you!"], "answer": 0, "explain": "Dijo: «Good afternoon. Nice to meet you!»" }
+        {
+          "id": "sjo-1-1",
+          "type": "choice",
+          "prompt": "¿Cómo se dice «Buenos días»?",
+          "options": [
+            "Good morning",
+            "Good night",
+            "Good afternoon"
+          ],
+          "answer": 0,
+          "explain": "Good morning se usa desde que amanece hasta el mediodía."
+        },
+        {
+          "id": "sjo-1-2",
+          "type": "match",
+          "prompt": "Uní cada frase con su significado",
+          "pairs": [
+            [
+              "Hello",
+              "Hola"
+            ],
+            [
+              "Welcome",
+              "Bienvenido"
+            ],
+            [
+              "Nice to meet you",
+              "Mucho gusto"
+            ],
+            [
+              "Goodbye",
+              "Adiós"
+            ]
+          ]
+        },
+        {
+          "id": "sjo-1-3",
+          "type": "choice",
+          "prompt": "Son las 3 de la tarde y llega tu turista. ¿Qué le decís?",
+          "options": [
+            "Good afternoon!",
+            "Good morning!",
+            "Good night!"
+          ],
+          "answer": 0,
+          "explain": "A las 3 p. m. es «afternoon»: Good afternoon!"
+        },
+        {
+          "id": "sjo-1-4",
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Welcome to Costa Rica!",
+          "options": [
+            "Welcome to Costa Rica!",
+            "Welcome to Puerto Rico!",
+            "Welcome, Costa Rica is nice!"
+          ],
+          "answer": 0,
+          "explain": "Dijo: «Welcome to Costa Rica!»"
+        },
+        {
+          "id": "sjo-1-5",
+          "type": "build",
+          "prompt": "Bienvenido a Costa Rica",
+          "answer": "Welcome to Costa Rica",
+          "extra": [
+            "in"
+          ],
+          "explain": "Se dice «Welcome TO Costa Rica», no «Welcome in»."
+        },
+        {
+          "id": "sjo-1-6",
+          "type": "choice",
+          "prompt": "Son las 8 de la noche y el turista acaba de llegar. ¿Qué decís?",
+          "options": [
+            "Good evening!",
+            "Good night!",
+            "Good morning!"
+          ],
+          "answer": 0,
+          "explain": "Al llegar de noche se dice Good evening. Good night es solo para despedirse."
+        },
+        {
+          "id": "sjo-1-7",
+          "type": "build",
+          "prompt": "Mucho gusto",
+          "answer": "Nice to meet you",
+          "extra": [
+            "with"
+          ],
+          "explain": "«Mucho gusto» en inglés es «Nice to meet you»."
+        },
+        {
+          "id": "sjo-1-8",
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Good afternoon. Nice to meet you!",
+          "options": [
+            "Good afternoon. Nice to meet you!",
+            "Good morning. Nice to see you!",
+            "Good night. Nice to meet you!"
+          ],
+          "answer": 0,
+          "explain": "Dijo: «Good afternoon. Nice to meet you!»"
+        }
       ]
     },
     {
@@ -48,22 +157,146 @@
           "Error típico: «I have 25 years» ✗ → «I am 25 years old» ✓"
         ],
         "vocab": [
-          ["My name is…", "Me llamo…"],
-          ["I'm from Costa Rica", "Soy de Costa Rica"],
-          ["Where are you from?", "¿De dónde es usted?"],
-          ["your guide", "su guía"]
+          [
+            "My name is…",
+            "Me llamo…"
+          ],
+          [
+            "I'm from Costa Rica",
+            "Soy de Costa Rica"
+          ],
+          [
+            "Where are you from?",
+            "¿De dónde es usted?"
+          ],
+          [
+            "your guide",
+            "su guía"
+          ]
         ]
       },
       "exercises": [
-        { "id": "sjo-2-1", "type": "choice", "prompt": "Completá: I ___ Zeidy.", "options": ["am", "is", "are"], "answer": 0, "explain": "Con «I» siempre va «am»: I am Zeidy." },
-        { "id": "sjo-2-2", "type": "choice", "prompt": "Completá: She ___ from Canada.", "options": ["is", "are", "am"], "answer": 0, "explain": "Con he / she / it va «is»: She is from Canada." },
-        { "id": "sjo-2-3", "type": "choice", "prompt": "Completá: You ___ my first tourist!", "options": ["are", "is", "am"], "answer": 0, "explain": "Con «you» va «are»: You are my first tourist!" },
-        { "id": "sjo-2-4", "type": "error", "prompt": "Tocá la palabra que está mal", "words": ["I", "have", "25", "years", "old"], "wrong": 1, "fix": "am", "explain": "La edad se dice con «to be»: I am 25 years old." },
-        { "id": "sjo-2-5", "type": "build", "prompt": "Me llamo Zeidy", "answer": "My name is Zeidy", "extra": ["am"], "explain": "«Me llamo» se dice «My name is»." },
-        { "id": "sjo-2-6", "type": "build", "prompt": "Soy de Costa Rica", "answer": "I am from Costa Rica", "extra": ["of"], "explain": "El origen se dice con «from»: I am from Costa Rica." },
-        { "id": "sjo-2-7", "type": "error", "prompt": "Tocá la palabra que está mal", "words": ["Am", "your", "guide", "today"], "wrong": 0, "fix": "I am", "explain": "En inglés no se omite la persona: I am your guide today." },
-        { "id": "sjo-2-8", "type": "match", "prompt": "Uní cada forma corta con su significado", "pairs": [["I'm", "Yo soy"], ["You're", "Usted es"], ["He's", "Él es"], ["She's", "Ella es"]] },
-        { "id": "sjo-2-9", "type": "listen", "prompt": "Escuchá y elegí lo que pregunta", "say": "Where are you from?", "options": ["Where are you from?", "Where is your phone?", "Who are you?"], "answer": 0, "explain": "Preguntó: «Where are you from?» → ¿De dónde es usted?" }
+        {
+          "id": "sjo-2-1",
+          "type": "choice",
+          "prompt": "Completá: I ___ Zeidy.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": 0,
+          "explain": "Con «I» siempre va «am»: I am Zeidy."
+        },
+        {
+          "id": "sjo-2-2",
+          "type": "choice",
+          "prompt": "Completá: She ___ from Canada.",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "answer": 0,
+          "explain": "Con he / she / it va «is»: She is from Canada."
+        },
+        {
+          "id": "sjo-2-3",
+          "type": "choice",
+          "prompt": "Completá: You ___ my first tourist!",
+          "options": [
+            "are",
+            "is",
+            "am"
+          ],
+          "answer": 0,
+          "explain": "Con «you» va «are»: You are my first tourist!"
+        },
+        {
+          "id": "sjo-2-4",
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "have",
+            "25",
+            "years",
+            "old"
+          ],
+          "wrong": 1,
+          "fix": "am",
+          "explain": "La edad se dice con «to be»: I am 25 years old."
+        },
+        {
+          "id": "sjo-2-5",
+          "type": "build",
+          "prompt": "Me llamo Zeidy",
+          "answer": "My name is Zeidy",
+          "extra": [
+            "am"
+          ],
+          "explain": "«Me llamo» se dice «My name is»."
+        },
+        {
+          "id": "sjo-2-6",
+          "type": "build",
+          "prompt": "Soy de Costa Rica",
+          "answer": "I am from Costa Rica",
+          "extra": [
+            "of"
+          ],
+          "explain": "El origen se dice con «from»: I am from Costa Rica."
+        },
+        {
+          "id": "sjo-2-7",
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Am",
+            "your",
+            "guide",
+            "today"
+          ],
+          "wrong": 0,
+          "fix": "I am",
+          "explain": "En inglés no se omite la persona: I am your guide today."
+        },
+        {
+          "id": "sjo-2-8",
+          "type": "match",
+          "prompt": "Uní cada forma corta con su significado",
+          "pairs": [
+            [
+              "I'm",
+              "Yo soy"
+            ],
+            [
+              "You're",
+              "Usted es"
+            ],
+            [
+              "He's",
+              "Él es"
+            ],
+            [
+              "She's",
+              "Ella es"
+            ]
+          ]
+        },
+        {
+          "id": "sjo-2-9",
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que pregunta",
+          "say": "Where are you from?",
+          "options": [
+            "Where are you from?",
+            "Where is your phone?",
+            "Who are you?"
+          ],
+          "answer": 0,
+          "explain": "Preguntó: «Where are you from?» → ¿De dónde es usted?"
+        }
       ]
     },
     {
@@ -79,22 +312,865 @@
           "«De nada» se dice «You're welcome», nunca «Of nothing»"
         ],
         "vocab": [
-          ["bag", "maleta"],
-          ["passport", "pasaporte"],
-          ["exit", "salida"],
-          ["Follow me, please", "Sígame, por favor"]
+          [
+            "bag",
+            "maleta"
+          ],
+          [
+            "passport",
+            "pasaporte"
+          ],
+          [
+            "exit",
+            "salida"
+          ],
+          [
+            "Follow me, please",
+            "Sígame, por favor"
+          ]
         ]
       },
       "exercises": [
-        { "id": "sjo-3-1", "type": "choice", "prompt": "El turista dice «How are you?». ¿Qué le respondés?", "options": ["I'm fine, thank you. And you?", "I have fine, thank you.", "I'm 30 years."], "answer": 0, "explain": "Respuesta natural: «I'm fine, thank you. And you?»" },
-        { "id": "sjo-3-2", "type": "build", "prompt": "¿Es esta su maleta?", "answer": "Is this your bag?", "extra": ["it"], "explain": "En la pregunta el verbo va primero: Is this your bag?" },
-        { "id": "sjo-3-3", "type": "choice", "prompt": "«Are you tired?» Respondé que sí, en forma corta:", "options": ["Yes, I am.", "Yes, I'm.", "Yes, I tired."], "answer": 0, "explain": "La forma corta al final de la frase no se contrae: Yes, I am." },
-        { "id": "sjo-3-4", "type": "error", "prompt": "Tocá la palabra que está mal", "words": ["Is", "you", "tired?"], "wrong": 0, "fix": "Are", "explain": "Con «you» va «are»: Are you tired?" },
-        { "id": "sjo-3-5", "type": "choice", "prompt": "«Is this your bag?» Respondé que no:", "options": ["No, it isn't.", "No, it not.", "No, is not."], "answer": 0, "explain": "La forma corta negativa es «No, it isn't»." },
-        { "id": "sjo-3-6", "type": "choice", "prompt": "El turista pregunta «Where is the exit?». ¿Qué significa?", "options": ["¿Dónde está la salida?", "¿Dónde está el éxito?", "¿Dónde está el taxi?"], "answer": 0, "explain": "«Exit» es un falso amigo: significa salida." },
-        { "id": "sjo-3-7", "type": "listen", "prompt": "Escuchá y elegí lo que dice", "say": "Follow me, please.", "options": ["Follow me, please.", "Follow the police.", "Call me, please."], "answer": 0, "explain": "Dijo: «Follow me, please.» → Sígame, por favor." },
-        { "id": "sjo-3-8", "type": "match", "prompt": "Uní cada palabra con su significado", "pairs": [["bag", "maleta"], ["passport", "pasaporte"], ["exit", "salida"], ["tired", "cansado"]] },
-        { "id": "sjo-3-9", "type": "build", "prompt": "Sígame, por favor", "answer": "Follow me, please", "extra": ["to"], "explain": "«Sígame, por favor» → Follow me, please." }
+        {
+          "id": "sjo-3-1",
+          "type": "choice",
+          "prompt": "El turista dice «How are you?». ¿Qué le respondés?",
+          "options": [
+            "I'm fine, thank you. And you?",
+            "I have fine, thank you.",
+            "I'm 30 years."
+          ],
+          "answer": 0,
+          "explain": "Respuesta natural: «I'm fine, thank you. And you?»"
+        },
+        {
+          "id": "sjo-3-2",
+          "type": "build",
+          "prompt": "¿Es esta su maleta?",
+          "answer": "Is this your bag?",
+          "extra": [
+            "it"
+          ],
+          "explain": "En la pregunta el verbo va primero: Is this your bag?"
+        },
+        {
+          "id": "sjo-3-3",
+          "type": "choice",
+          "prompt": "«Are you tired?» Respondé que sí, en forma corta:",
+          "options": [
+            "Yes, I am.",
+            "Yes, I'm.",
+            "Yes, I tired."
+          ],
+          "answer": 0,
+          "explain": "La forma corta al final de la frase no se contrae: Yes, I am."
+        },
+        {
+          "id": "sjo-3-4",
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Is",
+            "you",
+            "tired?"
+          ],
+          "wrong": 0,
+          "fix": "Are",
+          "explain": "Con «you» va «are»: Are you tired?"
+        },
+        {
+          "id": "sjo-3-5",
+          "type": "choice",
+          "prompt": "«Is this your bag?» Respondé que no:",
+          "options": [
+            "No, it isn't.",
+            "No, it not.",
+            "No, is not."
+          ],
+          "answer": 0,
+          "explain": "La forma corta negativa es «No, it isn't»."
+        },
+        {
+          "id": "sjo-3-6",
+          "type": "choice",
+          "prompt": "El turista pregunta «Where is the exit?». ¿Qué significa?",
+          "options": [
+            "¿Dónde está la salida?",
+            "¿Dónde está el éxito?",
+            "¿Dónde está el taxi?"
+          ],
+          "answer": 0,
+          "explain": "«Exit» es un falso amigo: significa salida."
+        },
+        {
+          "id": "sjo-3-7",
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Follow me, please.",
+          "options": [
+            "Follow me, please.",
+            "Follow the police.",
+            "Call me, please."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «Follow me, please.» → Sígame, por favor."
+        },
+        {
+          "id": "sjo-3-8",
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "bag",
+              "maleta"
+            ],
+            [
+              "passport",
+              "pasaporte"
+            ],
+            [
+              "exit",
+              "salida"
+            ],
+            [
+              "tired",
+              "cansado"
+            ]
+          ]
+        },
+        {
+          "id": "sjo-3-9",
+          "type": "build",
+          "prompt": "Sígame, por favor",
+          "answer": "Follow me, please",
+          "extra": [
+            "to"
+          ],
+          "explain": "«Sígame, por favor» → Follow me, please."
+        }
+      ]
+    },
+    {
+      "id": "sjo-4",
+      "title": "Países y nacionalidades",
+      "goal": "Preguntar y decir de dónde es alguien",
+      "teach": {
+        "zeidy": "Los turistas vienen de muchos países. En inglés el país y la nacionalidad son palabras distintas, y las dos se escriben siempre con mayúscula.",
+        "points": [
+          "País: Canada, Germany, Mexico, the United States",
+          "Nacionalidad: Canadian, German, Mexican, American",
+          "Where are you from? → I'm from Canada. / I'm Canadian.",
+          "Error típico: «costa rican» en minúscula ✗ → «Costa Rican» ✓"
+        ],
+        "vocab": [
+          [
+            "Where are you from?",
+            "¿De dónde es usted?"
+          ],
+          [
+            "I'm Costa Rican",
+            "Soy costarricense"
+          ],
+          [
+            "He's from Germany",
+            "Él es de Alemania"
+          ],
+          [
+            "What's your nationality?",
+            "¿Cuál es su nacionalidad?"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada país con su nacionalidad",
+          "pairs": [
+            [
+              "Canada",
+              "Canadian"
+            ],
+            [
+              "Germany",
+              "German"
+            ],
+            [
+              "Mexico",
+              "Mexican"
+            ],
+            [
+              "the United States",
+              "American"
+            ]
+          ],
+          "id": "sjo-4-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: She is from Canada. She is ___.",
+          "options": [
+            "Canadian",
+            "Canada",
+            "Canadese"
+          ],
+          "answer": 0,
+          "explain": "La nacionalidad de Canada es «Canadian».",
+          "id": "sjo-4-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo se dice «Soy costarricense»?",
+          "options": [
+            "I'm Costa Rican.",
+            "I'm Costa Rica.",
+            "I'm costa rican."
+          ],
+          "answer": 0,
+          "explain": "Se usa la nacionalidad, «Costa Rican», y siempre con mayúscula.",
+          "id": "sjo-4-3"
+        },
+        {
+          "type": "build",
+          "prompt": "Él es de Alemania",
+          "answer": "He is from Germany",
+          "extra": [
+            "of"
+          ],
+          "explain": "El origen se dice con «from»: He is from Germany.",
+          "id": "sjo-4-4"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "We are from Spain.",
+          "options": [
+            "We are from Spain.",
+            "We are from Japan.",
+            "We are in Spain."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «We are from Spain.» → Somos de España.",
+          "id": "sjo-4-5"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "They",
+            "are",
+            "from",
+            "england"
+          ],
+          "wrong": 3,
+          "fix": "England",
+          "explain": "Los países y nacionalidades van con mayúscula: England.",
+          "id": "sjo-4-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "Un turista dice «I'm American». ¿De dónde es?",
+          "options": [
+            "De Estados Unidos",
+            "De Sudamérica",
+            "De cualquier país de América"
+          ],
+          "answer": 0,
+          "explain": "En inglés, «American» casi siempre significa de Estados Unidos.",
+          "id": "sjo-4-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿De dónde son ustedes?",
+          "answer": "Where are you from?",
+          "extra": [
+            "is"
+          ],
+          "explain": "«You» sirve para usted y para ustedes: Where are you from?",
+          "id": "sjo-4-8"
+        }
+      ]
+    },
+    {
+      "id": "sjo-5",
+      "title": "Posesivos y la familia del turista",
+      "goal": "Decir de quién es algo y presentar a la familia",
+      "teach": {
+        "zeidy": "Muchos turistas viajan en familia. Para decir de quién es algo usamos my, your, his, her, our y their. Ojo: «his» es de él y «her» es de ella, sin importar la cosa.",
+        "points": [
+          "I → my · you → your · he → his · she → her · we → our · they → their",
+          "This is my wife. These are our children.",
+          "his bag = la maleta de él · her bag = la maleta de ella",
+          "Error típico: «She is with his husband» ✗ → «with her husband» ✓"
+        ],
+        "vocab": [
+          [
+            "husband / wife",
+            "esposo / esposa"
+          ],
+          [
+            "son / daughter",
+            "hijo / hija"
+          ],
+          [
+            "mother / father",
+            "mamá / papá"
+          ],
+          [
+            "brother / sister",
+            "hermano / hermana"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada familiar con su significado",
+          "pairs": [
+            [
+              "husband",
+              "esposo"
+            ],
+            [
+              "wife",
+              "esposa"
+            ],
+            [
+              "son",
+              "hijo"
+            ],
+            [
+              "daughter",
+              "hija"
+            ]
+          ],
+          "id": "sjo-5-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Mrs. Brown is here with ___ husband.",
+          "options": [
+            "her",
+            "his",
+            "their"
+          ],
+          "answer": 0,
+          "explain": "Mrs. Brown es ella → «her husband».",
+          "id": "sjo-5-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Mr. Lee is looking for ___ passport.",
+          "options": [
+            "his",
+            "her",
+            "its"
+          ],
+          "answer": 0,
+          "explain": "Mr. Lee es él → «his passport».",
+          "id": "sjo-5-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "We",
+            "are",
+            "here",
+            "with",
+            "their",
+            "children"
+          ],
+          "wrong": 4,
+          "fix": "our",
+          "explain": "Con «we» el posesivo es «our»: We are here with our children.",
+          "id": "sjo-5-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Esta es mi esposa",
+          "answer": "This is my wife",
+          "extra": [
+            "me"
+          ],
+          "explain": "«Mi» es «my»: This is my wife.",
+          "id": "sjo-5-5"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo se dice «Son nuestros hijos»?",
+          "options": [
+            "They are our children.",
+            "They are us children.",
+            "There are our children."
+          ],
+          "answer": 0,
+          "explain": "«Nuestros» es «our»: They are our children.",
+          "id": "sjo-5-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "This is my daughter, Emily.",
+          "options": [
+            "This is my daughter, Emily.",
+            "This is my doctor, Emily.",
+            "This is her daughter, Emily."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «This is my daughter, Emily.» → Esta es mi hija, Emily.",
+          "id": "sjo-5-7"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada persona con su posesivo",
+          "pairs": [
+            [
+              "I",
+              "my"
+            ],
+            [
+              "he",
+              "his"
+            ],
+            [
+              "she",
+              "her"
+            ],
+            [
+              "they",
+              "their"
+            ]
+          ],
+          "id": "sjo-5-8"
+        }
+      ]
+    },
+    {
+      "id": "sjo-6",
+      "title": "Números, edad y deletrear",
+      "goal": "Entender números, edades y nombres deletreados",
+      "teach": {
+        "zeidy": "En el aeropuerto hay que entender números de vuelo, edades y apellidos deletreados. La edad se dice con «to be», nunca con «have».",
+        "points": [
+          "13 thirteen ≠ 30 thirty · 14 fourteen ≠ 40 forty: fijate en el final",
+          "How old are you? → I'm 35 (years old).",
+          "How do you spell your name? → T-H-O-M-P-S-O-N",
+          "Letras que confunden: A suena «ei», E suena «i», I suena «ai»"
+        ],
+        "vocab": [
+          [
+            "How old are you?",
+            "¿Cuántos años tiene?"
+          ],
+          [
+            "How do you spell it?",
+            "¿Cómo se deletrea?"
+          ],
+          [
+            "flight number",
+            "número de vuelo"
+          ],
+          [
+            "gate",
+            "puerta de abordaje"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "fifteen",
+          "options": [
+            "15",
+            "50",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "Dijo «fifteen» (15). «Fifty» sería 50.",
+          "id": "sjo-6-1"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Flight number forty-two.",
+          "options": [
+            "Flight 42",
+            "Flight 24",
+            "Flight 14"
+          ],
+          "answer": 0,
+          "explain": "Dijo «forty-two»: vuelo 42.",
+          "id": "sjo-6-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo se dice «Tengo 30 años»?",
+          "options": [
+            "I'm thirty years old.",
+            "I have thirty years.",
+            "I'm thirty years."
+          ],
+          "answer": 0,
+          "explain": "La edad va con «to be»: I'm thirty (years old).",
+          "id": "sjo-6-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "My",
+            "son",
+            "has",
+            "eight",
+            "years",
+            "old"
+          ],
+          "wrong": 2,
+          "fix": "is",
+          "explain": "La edad se dice con «to be»: My son is eight years old.",
+          "id": "sjo-6-4"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Cómo se deletrea su apellido?",
+          "answer": "How do you spell your last name?",
+          "extra": [
+            "say"
+          ],
+          "explain": "«Deletrear» es «spell»: How do you spell your last name?",
+          "id": "sjo-6-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada número con su cifra",
+          "pairs": [
+            [
+              "thirteen",
+              "13"
+            ],
+            [
+              "thirty",
+              "30"
+            ],
+            [
+              "fourteen",
+              "14"
+            ],
+            [
+              "forty",
+              "40"
+            ]
+          ],
+          "id": "sjo-6-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "T, H, O, M, P, S, O, N.",
+          "options": [
+            "THOMPSON",
+            "TOMSON",
+            "THOMSEN"
+          ],
+          "answer": 0,
+          "explain": "Deletreó T-H-O-M-P-S-O-N: Thompson.",
+          "id": "sjo-6-7"
+        },
+        {
+          "type": "choice",
+          "prompt": "«How old is your daughter?» ¿Qué pregunta?",
+          "options": [
+            "¿Qué edad tiene su hija?",
+            "¿Cómo está su hija?",
+            "¿Dónde está su hija?"
+          ],
+          "answer": 0,
+          "explain": "«How old…?» pregunta la edad.",
+          "id": "sjo-6-8"
+        }
+      ]
+    },
+    {
+      "id": "sjo-7",
+      "title": "This, that, these, those y colores",
+      "goal": "Señalar objetos y describirlos por color",
+      "teach": {
+        "zeidy": "En la banda de equipaje todo se señala: «this» es algo cerca y «that» algo lejos; en plural, «these» y «those». Y el color va ANTES de la cosa: «the blue bag», nunca «the bag blue».",
+        "points": [
+          "this bag (cerca) · that bag (lejos)",
+          "these bags (cerca, varias) · those bags (lejos, varias)",
+          "El color va antes: a red suitcase",
+          "Is this your bag? → Yes, it is. / No, it isn't."
+        ],
+        "vocab": [
+          [
+            "suitcase",
+            "maleta"
+          ],
+          [
+            "backpack",
+            "mochila"
+          ],
+          [
+            "red, blue, green, black",
+            "rojo, azul, verde, negro"
+          ],
+          [
+            "Which one?",
+            "¿Cuál?"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Las maletas están lejos. Completá: ___ are my suitcases.",
+          "options": [
+            "Those",
+            "This",
+            "That"
+          ],
+          "answer": 0,
+          "explain": "Varias y lejos → «those».",
+          "id": "sjo-7-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Una mochila aquí cerca. Completá: Is ___ your backpack?",
+          "options": [
+            "this",
+            "these",
+            "those"
+          ],
+          "answer": 0,
+          "explain": "Una y cerca → «this».",
+          "id": "sjo-7-2"
+        },
+        {
+          "type": "build",
+          "prompt": "Esta es mi mochila negra",
+          "answer": "This is my black backpack",
+          "extra": [
+            "these"
+          ],
+          "explain": "El color va antes del objeto: my black backpack.",
+          "id": "sjo-7-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "This",
+            "are",
+            "my",
+            "bags"
+          ],
+          "wrong": 0,
+          "fix": "These",
+          "explain": "«Bags» es plural, así que va «these»: These are my bags.",
+          "id": "sjo-7-4"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada color con su significado",
+          "pairs": [
+            [
+              "red",
+              "rojo"
+            ],
+            [
+              "blue",
+              "azul"
+            ],
+            [
+              "green",
+              "verde"
+            ],
+            [
+              "black",
+              "negro"
+            ]
+          ],
+          "id": "sjo-7-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Those are my black suitcases.",
+          "options": [
+            "Those are my black suitcases.",
+            "These are my black suitcases.",
+            "Those are my back suitcases."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «Those are my black suitcases.» → Esas son mis maletas negras.",
+          "id": "sjo-7-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo se dice «la maleta azul»?",
+          "options": [
+            "the blue suitcase",
+            "the suitcase blue",
+            "the blues suitcase"
+          ],
+          "answer": 0,
+          "explain": "El color va antes y no lleva plural: the blue suitcase.",
+          "id": "sjo-7-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Son estas sus maletas?",
+          "answer": "Are these your suitcases?",
+          "extra": [
+            "this"
+          ],
+          "explain": "Plural y cerca → «these»: Are these your suitcases?",
+          "id": "sjo-7-8"
+        }
+      ]
+    },
+    {
+      "id": "sjo-8",
+      "title": "A, an, the y plurales",
+      "goal": "Usar artículos y formar plurales",
+      "teach": {
+        "zeidy": "Se usa «a» antes de sonido de consonante y «an» antes de sonido de vocal: a taxi, an airport. «The» es cuando ya sabemos de cuál hablamos. El plural casi siempre lleva -s, pero hay algunos rebeldes.",
+        "points": [
+          "a bag, a hotel · an hour (la h no suena), an umbrella",
+          "I have a ticket. The ticket is for Liberia.",
+          "Plural: bag → bags · bus → buses · family → families",
+          "Irregulares: child → children · person → people · man → men · woman → women"
+        ],
+        "vocab": [
+          [
+            "a taxi / an airport",
+            "un taxi / un aeropuerto"
+          ],
+          [
+            "one person → two people",
+            "una persona → dos personas"
+          ],
+          [
+            "one child → three children",
+            "un niño → tres niños"
+          ],
+          [
+            "the exit",
+            "la salida"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: I need ___ umbrella.",
+          "options": [
+            "an",
+            "a",
+            "two"
+          ],
+          "answer": 0,
+          "explain": "«Umbrella» empieza con sonido de vocal → «an umbrella».",
+          "id": "sjo-8-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: The flight leaves in ___ hour.",
+          "options": [
+            "an",
+            "a",
+            "many"
+          ],
+          "answer": 0,
+          "explain": "En «hour» la h no suena, empieza con sonido de vocal → «an hour».",
+          "id": "sjo-8-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cuál es el plural de «child»?",
+          "options": [
+            "children",
+            "childs",
+            "childrens"
+          ],
+          "answer": 0,
+          "explain": "Es irregular: one child → two children.",
+          "id": "sjo-8-3"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su plural",
+          "pairs": [
+            [
+              "person",
+              "people"
+            ],
+            [
+              "man",
+              "men"
+            ],
+            [
+              "woman",
+              "women"
+            ],
+            [
+              "bus",
+              "buses"
+            ]
+          ],
+          "id": "sjo-8-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Two",
+            "peoples",
+            "are",
+            "waiting"
+          ],
+          "wrong": 1,
+          "fix": "people",
+          "explain": "«People» ya es plural: Two people are waiting.",
+          "id": "sjo-8-5"
+        },
+        {
+          "type": "build",
+          "prompt": "Tengo un boleto para el bus",
+          "answer": "I have a ticket for the bus",
+          "extra": [
+            "an"
+          ],
+          "explain": "«Ticket» empieza con consonante → «a ticket».",
+          "id": "sjo-8-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "There are two families at the gate.",
+          "options": [
+            "There are two families at the gate.",
+            "There are two family at the gate.",
+            "There are three families at the gate."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «two families» → dos familias. Family → families.",
+          "id": "sjo-8-7"
+        },
+        {
+          "type": "choice",
+          "prompt": "Ya hablamos de la maleta roja. Completá: ___ red bag is here.",
+          "options": [
+            "The",
+            "A",
+            "An"
+          ],
+          "answer": 0,
+          "explain": "Ya sabemos de cuál maleta se habla → «the».",
+          "id": "sjo-8-8"
+        }
       ]
     }
   ],
@@ -104,13 +1180,71 @@
     "intro": "Tu primer turista acaba de salir de migración. Respondé bien para recibirlo como un profesional.",
     "character": "Mark Thompson",
     "turns": [
-      { "say": "Hi! Are you from Pura Vida Tours?", "options": ["Yes, I am. Welcome to Costa Rica!", "Yes, I'm.", "Yes, I have."], "answer": 0, "explain": "Forma corta correcta: «Yes, I am.» y le das la bienvenida." },
-      { "say": "Great! I'm Mark Thompson. Nice to meet you.", "options": ["Nice to meet you too, Mr. Thompson. I'm your guide.", "Nice to meet you. I have your guide.", "Good night, Mr. Thompson."], "answer": 0, "explain": "Respondés «Nice to meet you too» y te presentás con «I'm your guide»." },
-      { "say": "Where are you from?", "options": ["I'm from Cartago, Costa Rica.", "I'm of Cartago.", "Are from Cartago."], "answer": 0, "explain": "El origen va con «from»: I'm from Cartago." },
-      { "say": "Is this the exit?", "options": ["No, it isn't. Follow me, please.", "No, it not.", "Yes, is."], "answer": 0, "explain": "Respuesta corta «No, it isn't» y lo guiás con «Follow me, please»." },
-      { "say": "I'm very tired. It was a long trip!", "options": ["Don't worry. The hotel is close.", "I am tired too. Goodbye!", "You have tired."], "answer": 0, "explain": "Lo tranquilizás: «Don't worry. The hotel is close.» (el hotel está cerca)." },
-      { "say": "Thank you! You are very kind.", "options": ["You're welcome!", "Of nothing!", "Thank you too, goodbye night!"], "answer": 0, "explain": "«De nada» se dice «You're welcome». «Of nothing» es traducción literal y no se usa." }
+      {
+        "say": "Hi! Are you from Pura Vida Tours?",
+        "options": [
+          "Yes, I am. Welcome to Costa Rica!",
+          "Yes, I'm.",
+          "Yes, I have."
+        ],
+        "answer": 0,
+        "explain": "Forma corta correcta: «Yes, I am.» y le das la bienvenida."
+      },
+      {
+        "say": "Great! I'm Mark Thompson. Nice to meet you.",
+        "options": [
+          "Nice to meet you too, Mr. Thompson. I'm your guide.",
+          "Nice to meet you. I have your guide.",
+          "Good night, Mr. Thompson."
+        ],
+        "answer": 0,
+        "explain": "Respondés «Nice to meet you too» y te presentás con «I'm your guide»."
+      },
+      {
+        "say": "Where are you from?",
+        "options": [
+          "I'm from Cartago, Costa Rica.",
+          "I'm of Cartago.",
+          "Are from Cartago."
+        ],
+        "answer": 0,
+        "explain": "El origen va con «from»: I'm from Cartago."
+      },
+      {
+        "say": "Is this the exit?",
+        "options": [
+          "No, it isn't. Follow me, please.",
+          "No, it not.",
+          "Yes, is."
+        ],
+        "answer": 0,
+        "explain": "Respuesta corta «No, it isn't» y lo guiás con «Follow me, please»."
+      },
+      {
+        "say": "I'm very tired. It was a long trip!",
+        "options": [
+          "Don't worry. The hotel is close.",
+          "I am tired too. Goodbye!",
+          "You have tired."
+        ],
+        "answer": 0,
+        "explain": "Lo tranquilizás: «Don't worry. The hotel is close.» (el hotel está cerca)."
+      },
+      {
+        "say": "Thank you! You are very kind.",
+        "options": [
+          "You're welcome!",
+          "Of nothing!",
+          "Thank you too, goodbye night!"
+        ],
+        "answer": 0,
+        "explain": "«De nada» se dice «You're welcome». «Of nothing» es traducción literal y no se usa."
+      }
     ]
   },
-  "stamp": { "name": "SJO", "label": "Bienvenida", "zeidy": "¡Lo lograste! Recibiste a tu primer turista. Mi mamá diría: «Very good!»" }
+  "stamp": {
+    "name": "SJO",
+    "label": "Bienvenida",
+    "zeidy": "¡Lo lograste! Recibiste a tu primer turista. Mi mamá diría: «Very good!»"
+  }
 }

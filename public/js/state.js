@@ -23,6 +23,8 @@ function fresh() {
     lessons: {},      // lessonId -> { done, bestScore, completedAt }
     zones: {},        // zoneId -> { stampAt }
     mistakes: {},     // exerciseId -> veces fallado
+    review: {},       // exerciseId -> { box: 1..5, due: AAAA-MM-DD } (repaso diario)
+    reviewDays: [],   // días en que se completó el repaso
     feedback: [],     // respuestas a la encuesta del piloto
     events: []        // métricas del piloto (últimos 300)
   };
@@ -94,6 +96,62 @@ export function currentStreak() {
 
 export function recordMistake(exerciseId) {
   state.mistakes[exerciseId] = (state.mistakes[exerciseId] || 0) + 1;
+}
+
+// ---------- Repaso diario: 5 cajas con intervalos crecientes ----------
+// Caja 1: vuelve mañana · 2: en 3 días · 3: en 7 · 4: en 14 · 5 (dominado): en 30.
+const BOX_DAYS = [0, 1, 3, 7, 14, 30];
+
+function addDays(day, n) {
+  const [y, m, d] = day.split('-').map(Number);
+  return new Date(y, m - 1, d + n).toLocaleDateString('en-CA');
+}
+
+export function todayKey() {
+  return today();
+}
+
+// Un error en una lección manda el ejercicio a la caja 1.
+export function scheduleReview(exerciseId) {
+  state.review = state.review || {};
+  state.review[exerciseId] = { box: 1, due: addDays(today(), BOX_DAYS[1]) };
+}
+
+// Resultado en el repaso: acierto sube una caja; fallo vuelve a la caja 1.
+export function reviewResult(exerciseId, correct) {
+  state.review = state.review || {};
+  const current = state.review[exerciseId];
+  if (!current && correct) return; // extra al azar acertado: no se agenda
+  const box = !current ? 1 : correct ? Math.min(current.box + 1, 5) : 1;
+  state.review[exerciseId] = { box, due: addDays(today(), BOX_DAYS[box]) };
+}
+
+export function dueReviews() {
+  const d = today();
+  return Object.entries(state.review || {})
+    .filter(([, r]) => r.due <= d)
+    .sort((a, b) => a[1].box - b[1].box || a[1].due.localeCompare(b[1].due))
+    .map(([id]) => id);
+}
+
+export function reviewDoneToday() {
+  return (state.reviewDays || []).includes(today());
+}
+
+export function completeReview({ total, right }) {
+  state.reviewDays = [...new Set([...(state.reviewDays || []), today()])].slice(-120);
+  const xp = 5 + right * 2;
+  state.xp += xp;
+  state.coins += 5;
+  logEvent('review_complete', { total, right });
+  persist();
+  return xp;
+}
+
+export function reviewStats() {
+  const boxes = [0, 0, 0, 0, 0, 0];
+  for (const r of Object.values(state.review || {})) boxes[r.box]++;
+  return { boxes, mastered: boxes[5], learning: boxes[1] + boxes[2] + boxes[3] + boxes[4] };
 }
 
 export function completeLesson(lessonId, { score, xp, coins }) {

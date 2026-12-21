@@ -251,3 +251,6 @@ p { margin: 0; line-height: 1.5; }
 }
 .bank .chip.picked { background: var(--teal-soft); }
 .icon-btn.small { font-size: .875rem; padding: 0 4px; text-decoration: underline; }
+.review-card { margin-top: 12px; border-color: var(--sun); background: var(--sun-soft); }
+.review-card.done { border-color: var(--green); background: var(--green-soft); }
+.review-card p { margin-top: 2px; }
