@@ -261,7 +261,17 @@ function runLesson(zone, lesson) {
   }
 
   function confirmExit() {
-    if (doneCount === 0 || window.confirm('¿Salir de la lección? Vas a perder el avance de esta práctica.')) showZone(zoneMetaOf(zone));
+    const leave = () => showZone(zoneMetaOf(zone));
+    if (doneCount === 0) return leave();
+    const app = document.getElementById('app');
+    if (app.querySelector('.exit-ask')) return;
+    const ask = h('div', { class: 'feedback bad exit-ask', role: 'alertdialog' },
+      h('h3', {}, '¿Salir de la lección?'),
+      h('p', {}, 'Vas a perder el avance de esta práctica.'),
+      h('button', { class: 'btn coral', onclick: leave }, 'Sí, salir'),
+      h('button', { class: 'btn ghost', onclick: () => ask.remove() }, 'Seguir practicando'));
+    app.prepend(ask);
+    ask.querySelector('.ghost').focus();
   }
 
   function finish() {
