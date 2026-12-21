@@ -1,0 +1,7 @@
+{
+  "projects": {
+    "default": "zeidy-dev",
+    "dev": "zeidy-dev",
+    "prod": "zeidy-prod"
+  }
+}

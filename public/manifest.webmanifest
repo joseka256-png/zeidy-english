@@ -1,0 +1,13 @@
+{
+  "name": "Zeidy English",
+  "short_name": "Zeidy",
+  "description": "Aprendé inglés viajando por Costa Rica con Zeidy.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FBF7EF",
+  "theme_color": "#0E5E57",
+  "lang": "es",
+  "icons": [
+    { "src": "img/zeidy.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Zeidy, la guía">
+  <circle cx="60" cy="60" r="58" fill="#F4B942"/>
+  <!-- pelo atrás -->
+  <path d="M30 62c0-22 13-36 30-36s30 14 30 36v30H30z" fill="#3B2A22"/>
+  <!-- cuello y camisa de guía -->
+  <path d="M28 118c4-20 16-28 32-28s28 8 32 28z" fill="#0E5E57"/>
+  <path d="M52 90h16v8a8 8 0 0 1-16 0z" fill="#C98B62"/>
+  <!-- cara -->
+  <ellipse cx="60" cy="64" rx="22" ry="25" fill="#D99A6C"/>
+  <!-- flequillo -->
+  <path d="M38 58c2-16 12-24 24-24 10 0 18 6 21 18-10-2-22-6-30-14-3 8-8 15-15 20z" fill="#3B2A22"/>
+  <!-- ojos -->
+  <ellipse cx="51" cy="66" rx="3" ry="3.6" fill="#1F2A2E"/>
+  <ellipse cx="69" cy="66" rx="3" ry="3.6" fill="#1F2A2E"/>
+  <!-- mejillas -->
+  <circle cx="45" cy="75" r="4" fill="#E8664A" opacity=".35"/>
+  <circle cx="75" cy="75" r="4" fill="#E8664A" opacity=".35"/>
+  <!-- sonrisa -->
+  <path d="M51 78c5 6 13 6 18 0" stroke="#7A2E1F" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- gorra de guía -->
+  <path d="M34 48c4-16 16-24 28-24s22 8 25 22c-18-5-36-5-53 2z" fill="#0E5E57"/>
+  <path d="M82 46c8 0 16 2 20 6-6 2-14 1-21-1z" fill="#0A4741"/>
+  <circle cx="60" cy="34" r="4" fill="#F4B942"/>
+</svg>

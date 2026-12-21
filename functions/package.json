@@ -1,0 +1,16 @@
+{
+  "name": "zeidy-english-functions",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "engines": { "node": "22" },
+  "scripts": {
+    "serve": "firebase emulators:start --only functions",
+    "deploy": "firebase deploy --only functions"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
+    "firebase-admin": "^14.7.0",
+    "firebase-functions": "^7.4.1"
+  }
+}

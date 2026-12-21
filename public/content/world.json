@@ -1,0 +1,40 @@
+{
+  "title": "Zeidy English",
+  "veryGoodAudio": null,
+  "acts": [
+    {
+      "id": "acto-1",
+      "name": "Acto 1 · Costa Rica",
+      "level": "A1–A2",
+      "zones": [
+        { "id": "aeropuerto-sjo", "name": "Aeropuerto SJO", "situation": "Recibir al turista", "file": "content/zones/aeropuerto-sjo.json", "available": true },
+        { "id": "san-jose", "name": "San José", "situation": "Dar direcciones", "available": false },
+        { "id": "cartago-irazu", "name": "Cartago e Irazú", "situation": "Contar la historia", "available": false },
+        { "id": "arenal", "name": "Arenal", "situation": "Vender un tour", "available": false },
+        { "id": "monteverde", "name": "Monteverde", "situation": "Guiar en el bosque", "available": false },
+        { "id": "manuel-antonio", "name": "Manuel Antonio", "situation": "Atender restaurante", "available": false },
+        { "id": "limon", "name": "Limón y Puerto Viejo", "situation": "Cultura caribeña", "available": false },
+        { "id": "guanacaste", "name": "Guanacaste", "situation": "Recepción de hotel", "available": false }
+      ]
+    },
+    {
+      "id": "especial",
+      "name": "Nivel especial",
+      "level": "Gratis",
+      "zones": [
+        { "id": "viaje-dona-zeidy", "name": "El viaje de Doña Zeidy", "situation": "Coffee, sugar & dreams", "available": false, "special": true }
+      ]
+    },
+    {
+      "id": "acto-2",
+      "name": "Acto 2 · Estados Unidos",
+      "level": "A2–B1",
+      "zones": [
+        { "id": "migracion", "name": "Migración", "situation": "Llegada a USA", "available": false },
+        { "id": "vivienda-banco", "name": "Vivienda y banco", "situation": "Trámites diarios", "available": false },
+        { "id": "entrevista", "name": "Entrevista", "situation": "Conseguir trabajo", "available": false },
+        { "id": "primer-dia", "name": "Primer día", "situation": "En la oficina", "available": false }
+      ]
+    }
+  ]
+}

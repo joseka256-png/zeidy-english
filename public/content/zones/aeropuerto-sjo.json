@@ -1,0 +1,116 @@
+{
+  "id": "aeropuerto-sjo",
+  "name": "Aeropuerto SJO",
+  "place": "Aeropuerto Internacional Juan Santamaría",
+  "level": "A1",
+  "intro": "¡Pura vida! Soy Zeidy, tu guía. Hoy empezás a trabajar recibiendo turistas en el aeropuerto Juan Santamaría. Vamos paso a paso: primero saludar, después presentarte y al final atender a tu primer turista.",
+  "lessons": [
+    {
+      "id": "sjo-1",
+      "title": "Saludos de bienvenida",
+      "goal": "Saludar a un turista según la hora del día",
+      "teach": {
+        "zeidy": "En inglés el saludo cambia según la hora. Y ojo con el error más tico de todos: decir «Good night» al llegar de noche.",
+        "points": [
+          "Good morning → buenos días (hasta mediodía)",
+          "Good afternoon → buenas tardes (hasta las 6 p. m., más o menos)",
+          "Good evening → buenas noches, AL LLEGAR",
+          "Good night → buenas noches, solo AL DESPEDIRSE o ir a dormir"
+        ],
+        "vocab": [
+          ["Hello / Hi", "Hola"],
+          ["Welcome to Costa Rica", "Bienvenido a Costa Rica"],
+          ["Nice to meet you", "Mucho gusto"],
+          ["Goodbye", "Adiós"]
+        ]
+      },
+      "exercises": [
+        { "id": "sjo-1-1", "type": "choice", "prompt": "¿Cómo se dice «Buenos días»?", "options": ["Good morning", "Good night", "Good afternoon"], "answer": 0, "explain": "Good morning se usa desde que amanece hasta el mediodía." },
+        { "id": "sjo-1-2", "type": "match", "prompt": "Uní cada frase con su significado", "pairs": [["Hello", "Hola"], ["Welcome", "Bienvenido"], ["Nice to meet you", "Mucho gusto"], ["Goodbye", "Adiós"]] },
+        { "id": "sjo-1-3", "type": "choice", "prompt": "Son las 3 de la tarde y llega tu turista. ¿Qué le decís?", "options": ["Good afternoon!", "Good morning!", "Good night!"], "answer": 0, "explain": "A las 3 p. m. es «afternoon»: Good afternoon!" },
+        { "id": "sjo-1-4", "type": "listen", "prompt": "Escuchá y elegí lo que dice", "say": "Welcome to Costa Rica!", "options": ["Welcome to Costa Rica!", "Welcome to Puerto Rico!", "Welcome, Costa Rica is nice!"], "answer": 0, "explain": "Dijo: «Welcome to Costa Rica!»" },
+        { "id": "sjo-1-5", "type": "build", "prompt": "Bienvenido a Costa Rica", "answer": "Welcome to Costa Rica", "extra": ["in"], "explain": "Se dice «Welcome TO Costa Rica», no «Welcome in»." },
+        { "id": "sjo-1-6", "type": "choice", "prompt": "Son las 8 de la noche y el turista acaba de llegar. ¿Qué decís?", "options": ["Good evening!", "Good night!", "Good morning!"], "answer": 0, "explain": "Al llegar de noche se dice Good evening. Good night es solo para despedirse." },
+        { "id": "sjo-1-7", "type": "build", "prompt": "Mucho gusto", "answer": "Nice to meet you", "extra": ["with"], "explain": "«Mucho gusto» en inglés es «Nice to meet you»." },
+        { "id": "sjo-1-8", "type": "listen", "prompt": "Escuchá y elegí lo que dice", "say": "Good afternoon. Nice to meet you!", "options": ["Good afternoon. Nice to meet you!", "Good morning. Nice to see you!", "Good night. Nice to meet you!"], "answer": 0, "explain": "Dijo: «Good afternoon. Nice to meet you!»" }
+      ]
+    },
+    {
+      "id": "sjo-2",
+      "title": "Presentarte con el verbo to be",
+      "goal": "Decir quién sos y de dónde sos",
+      "teach": {
+        "zeidy": "El verbo «to be» es ser y estar al mismo tiempo. En inglés siempre va la persona antes del verbo: no se dice «Am Zeidy», se dice «I am Zeidy».",
+        "points": [
+          "I am (I'm) → yo soy / estoy",
+          "You are (You're) → vos sos / usted es",
+          "He is (He's) / She is (She's) → él es / ella es",
+          "Error típico: «I have 25 years» ✗ → «I am 25 years old» ✓"
+        ],
+        "vocab": [
+          ["My name is…", "Me llamo…"],
+          ["I'm from Costa Rica", "Soy de Costa Rica"],
+          ["Where are you from?", "¿De dónde es usted?"],
+          ["your guide", "su guía"]
+        ]
+      },
+      "exercises": [
+        { "id": "sjo-2-1", "type": "choice", "prompt": "Completá: I ___ Zeidy.", "options": ["am", "is", "are"], "answer": 0, "explain": "Con «I» siempre va «am»: I am Zeidy." },
+        { "id": "sjo-2-2", "type": "choice", "prompt": "Completá: She ___ from Canada.", "options": ["is", "are", "am"], "answer": 0, "explain": "Con he / she / it va «is»: She is from Canada." },
+        { "id": "sjo-2-3", "type": "choice", "prompt": "Completá: You ___ my first tourist!", "options": ["are", "is", "am"], "answer": 0, "explain": "Con «you» va «are»: You are my first tourist!" },
+        { "id": "sjo-2-4", "type": "error", "prompt": "Tocá la palabra que está mal", "words": ["I", "have", "25", "years", "old"], "wrong": 1, "fix": "am", "explain": "La edad se dice con «to be»: I am 25 years old." },
+        { "id": "sjo-2-5", "type": "build", "prompt": "Me llamo Zeidy", "answer": "My name is Zeidy", "extra": ["am"], "explain": "«Me llamo» se dice «My name is»." },
+        { "id": "sjo-2-6", "type": "build", "prompt": "Soy de Costa Rica", "answer": "I am from Costa Rica", "extra": ["of"], "explain": "El origen se dice con «from»: I am from Costa Rica." },
+        { "id": "sjo-2-7", "type": "error", "prompt": "Tocá la palabra que está mal", "words": ["Am", "your", "guide", "today"], "wrong": 0, "fix": "I am", "explain": "En inglés no se omite la persona: I am your guide today." },
+        { "id": "sjo-2-8", "type": "match", "prompt": "Uní cada forma corta con su significado", "pairs": [["I'm", "Yo soy"], ["You're", "Usted es"], ["He's", "Él es"], ["She's", "Ella es"]] },
+        { "id": "sjo-2-9", "type": "listen", "prompt": "Escuchá y elegí lo que pregunta", "say": "Where are you from?", "options": ["Where are you from?", "Where is your phone?", "Who are you?"], "answer": 0, "explain": "Preguntó: «Where are you from?» → ¿De dónde es usted?" }
+      ]
+    },
+    {
+      "id": "sjo-3",
+      "title": "En la salida de llegadas",
+      "goal": "Hacer y responder preguntas cortas",
+      "teach": {
+        "zeidy": "Para preguntar con «to be» solo se cambia el orden: «You are tired» → «Are you tired?». Y se contesta corto, sin repetir todo.",
+        "points": [
+          "Are you tired? → Yes, I am. / No, I'm not.",
+          "Is this your bag? → Yes, it is. / No, it isn't.",
+          "Ojo con «exit»: significa SALIDA, no éxito",
+          "«De nada» se dice «You're welcome», nunca «Of nothing»"
+        ],
+        "vocab": [
+          ["bag", "maleta"],
+          ["passport", "pasaporte"],
+          ["exit", "salida"],
+          ["Follow me, please", "Sígame, por favor"]
+        ]
+      },
+      "exercises": [
+        { "id": "sjo-3-1", "type": "choice", "prompt": "El turista dice «How are you?». ¿Qué le respondés?", "options": ["I'm fine, thank you. And you?", "I have fine, thank you.", "I'm 30 years."], "answer": 0, "explain": "Respuesta natural: «I'm fine, thank you. And you?»" },
+        { "id": "sjo-3-2", "type": "build", "prompt": "¿Es esta su maleta?", "answer": "Is this your bag?", "extra": ["it"], "explain": "En la pregunta el verbo va primero: Is this your bag?" },
+        { "id": "sjo-3-3", "type": "choice", "prompt": "«Are you tired?» Respondé que sí, en forma corta:", "options": ["Yes, I am.", "Yes, I'm.", "Yes, I tired."], "answer": 0, "explain": "La forma corta al final de la frase no se contrae: Yes, I am." },
+        { "id": "sjo-3-4", "type": "error", "prompt": "Tocá la palabra que está mal", "words": ["Is", "you", "tired?"], "wrong": 0, "fix": "Are", "explain": "Con «you» va «are»: Are you tired?" },
+        { "id": "sjo-3-5", "type": "choice", "prompt": "«Is this your bag?» Respondé que no:", "options": ["No, it isn't.", "No, it not.", "No, is not."], "answer": 0, "explain": "La forma corta negativa es «No, it isn't»." },
+        { "id": "sjo-3-6", "type": "choice", "prompt": "El turista pregunta «Where is the exit?». ¿Qué significa?", "options": ["¿Dónde está la salida?", "¿Dónde está el éxito?", "¿Dónde está el taxi?"], "answer": 0, "explain": "«Exit» es un falso amigo: significa salida." },
+        { "id": "sjo-3-7", "type": "listen", "prompt": "Escuchá y elegí lo que dice", "say": "Follow me, please.", "options": ["Follow me, please.", "Follow the police.", "Call me, please."], "answer": 0, "explain": "Dijo: «Follow me, please.» → Sígame, por favor." },
+        { "id": "sjo-3-8", "type": "match", "prompt": "Uní cada palabra con su significado", "pairs": [["bag", "maleta"], ["passport", "pasaporte"], ["exit", "salida"], ["tired", "cansado"]] },
+        { "id": "sjo-3-9", "type": "build", "prompt": "Sígame, por favor", "answer": "Follow me, please", "extra": ["to"], "explain": "«Sígame, por favor» → Follow me, please." }
+      ]
+    }
+  ],
+  "boss": {
+    "id": "sjo-boss",
+    "title": "Jefe final: Mr. Thompson llega de Chicago",
+    "intro": "Tu primer turista acaba de salir de migración. Respondé bien para recibirlo como un profesional.",
+    "character": "Mark Thompson",
+    "turns": [
+      { "say": "Hi! Are you from Pura Vida Tours?", "options": ["Yes, I am. Welcome to Costa Rica!", "Yes, I'm.", "Yes, I have."], "answer": 0, "explain": "Forma corta correcta: «Yes, I am.» y le das la bienvenida." },
+      { "say": "Great! I'm Mark Thompson. Nice to meet you.", "options": ["Nice to meet you too, Mr. Thompson. I'm your guide.", "Nice to meet you. I have your guide.", "Good night, Mr. Thompson."], "answer": 0, "explain": "Respondés «Nice to meet you too» y te presentás con «I'm your guide»." },
+      { "say": "Where are you from?", "options": ["I'm from Cartago, Costa Rica.", "I'm of Cartago.", "Are from Cartago."], "answer": 0, "explain": "El origen va con «from»: I'm from Cartago." },
+      { "say": "Is this the exit?", "options": ["No, it isn't. Follow me, please.", "No, it not.", "Yes, is."], "answer": 0, "explain": "Respuesta corta «No, it isn't» y lo guiás con «Follow me, please»." },
+      { "say": "I'm very tired. It was a long trip!", "options": ["Don't worry. The hotel is close.", "I am tired too. Goodbye!", "You have tired."], "answer": 0, "explain": "Lo tranquilizás: «Don't worry. The hotel is close.» (el hotel está cerca)." },
+      { "say": "Thank you! You are very kind.", "options": ["You're welcome!", "Of nothing!", "Thank you too, goodbye night!"], "answer": 0, "explain": "«De nada» se dice «You're welcome». «Of nothing» es traducción literal y no se usa." }
+    ]
+  },
+  "stamp": { "name": "SJO", "label": "Bienvenida", "zeidy": "¡Lo lograste! Recibiste a tu primer turista. Mi mamá diría: «Very good!»" }
+}

@@ -1,0 +1,9 @@
+node_modules/
+.firebase/
+*.log
+.env
+.env.*
+functions/.secret.local
+.runtimeconfig.json
+.DS_Store
+tests/shots/

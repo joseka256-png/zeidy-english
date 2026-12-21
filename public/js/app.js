@@ -1,0 +1,432 @@
+// Zeidy English: pantallas y flujo del juego.
+import { h, mount, zeidySays, shuffle } from './ui.js';
+import { speak, playCorrect, playWrong, playStamp, setVeryGoodAudio } from './audio.js';
+import * as S from './state.js';
+import { createChoice } from './games/choice.js';
+import { createBuild } from './games/build.js';
+import { createError } from './games/error.js';
+import { createMatch } from './games/match.js';
+import { firebaseEnabled, loginRequired, currentUser, signInWithGoogle, signOut, isInvited, startSync } from './firebase.js';
+
+let world = null;
+const zoneCache = new Map();
+
+async function loadJSON(path) {
+  const res = await fetch(path, { cache: 'no-cache' });
+  if (!res.ok) throw new Error(`No se pudo cargar ${path}`);
+  return res.json();
+}
+
+async function loadZone(zoneMeta) {
+  if (!zoneCache.has(zoneMeta.id)) zoneCache.set(zoneMeta.id, await loadJSON(zoneMeta.file));
+  return zoneCache.get(zoneMeta.id);
+}
+
+function allZones() {
+  return world.acts.flatMap(a => a.zones);
+}
+
+function plural(n, one, many) {
+  return `${n} ${n === 1 ? one : many}`;
+}
+
+// ---------- Barra superior ----------
+function topbar({ back } = {}) {
+  const st = S.getState();
+  return h('header', { class: 'topbar' },
+    back
+      ? h('button', { class: 'icon-btn', 'aria-label': 'Volver', onclick: back }, '←')
+      : h('div', { class: 'brand' }, h('img', { src: 'img/zeidy.svg', alt: 'Zeidy English' }), h('span', { class: 'brand-name' }, 'Zeidy English')),
+    h('div', { class: 'spacer' }),
+    h('span', { class: 'pill', title: 'Días seguidos' }, '🔥 ', String(S.currentStreak())),
+    h('span', { class: 'pill', title: 'Monedas' }, '🪙 ', String(st.coins)),
+    h('span', { class: 'pill', title: 'Experiencia' }, '⭐ ', String(st.xp))
+  );
+}
+
+function tabbar(active) {
+  return h('nav', { class: 'tabbar' },
+    h('button', { class: `btn ${active === 'map' ? '' : 'ghost'}`, onclick: showMap }, '🗺️ Mapa'),
+    h('button', { class: `btn ${active === 'passport' ? '' : 'ghost'}`, onclick: showPassport }, '🛂 Pasaporte')
+  );
+}
+
+// ---------- Bienvenida ----------
+function showWelcome() {
+  const input = h('input', { class: 'input', placeholder: 'Tu nombre', maxlength: '30', autocomplete: 'given-name', 'aria-label': 'Tu nombre' });
+  const go = h('button', { class: 'btn sun', disabled: true, onclick: start }, '¡Empezar el viaje!');
+  input.addEventListener('input', () => (go.disabled = input.value.trim().length < 2));
+  input.addEventListener('keydown', e => e.key === 'Enter' && !go.disabled && start());
+  function start() {
+    S.setName(input.value);
+    S.touchDay();
+    showMap();
+  }
+  mount(
+    h('section', { class: 'hero stack' },
+      h('img', { src: 'img/zeidy.svg', alt: 'Zeidy' }),
+      h('h1', {}, 'Zeidy English'),
+      h('p', { class: 'muted' }, 'Aprendé inglés viajando: primero Costa Rica, después el mundo.')
+    ),
+    h('div', { class: 'stack', style: { marginTop: '20px' } },
+      zeidySays('¡Pura vida! Soy Zeidy y voy a ser tu guía. ¿Cómo te llamás?'),
+      input,
+      go
+    )
+  );
+  input.focus();
+}
+
+// ---------- Mapa ----------
+function showMap() {
+  S.touchDay();
+  const st = S.getState();
+  const acts = world.acts.map(act =>
+    h('section', { class: 'act' },
+      h('div', { class: 'act-head' }, h('h2', {}, act.name), h('span', {}, act.level)),
+      h('div', { class: 'zone-list' }, act.zones.map((z, i) => {
+        const done = S.hasStamp(z.id);
+        const cls = ['zone', done && 'done', !z.available && 'locked', z.special && 'special'].filter(Boolean).join(' ');
+        return h('button', {
+          class: cls,
+          disabled: !z.available,
+          onclick: () => z.available && showZone(z)
+        },
+          h('span', { class: 'badge' }, done ? '✓' : z.special ? '♥' : String(i + 1)),
+          h('span', { class: 'meta' }, h('b', {}, z.name), h('small', {}, z.available ? z.situation : `${z.situation} · Próximamente`)),
+          h('span', { 'aria-hidden': 'true' }, z.available ? '›' : '🔒')
+        );
+      }))
+    )
+  );
+  const greet = st.xp === 0
+    ? `¡Hola, ${st.name}! Tu primer trabajo es en el aeropuerto. Tocá «Aeropuerto SJO» para empezar.`
+    : `¡Hola de nuevo, ${st.name}! Little by little se llega lejos.`;
+  mount(topbar(), zeidySays(greet), ...acts, tabbar('map'), accountFooter());
+}
+
+function accountFooter() {
+  if (!firebaseEnabled()) return h('p', { class: 'muted small', style: { textAlign: 'center', marginTop: '16px' } }, 'Modo local: tu progreso se guarda en este dispositivo.');
+  return h('p', { class: 'muted small', style: { textAlign: 'center', marginTop: '16px' } },
+    'Progreso respaldado en la nube · ',
+    h('button', { class: 'icon-btn small', onclick: async () => { await signOut(); location.reload(); } }, 'Cerrar sesión'));
+}
+
+// ---------- Zona ----------
+async function showZone(zoneMeta) {
+  const zone = await loadZone(zoneMeta);
+  S.logEvent('zone_open', { zoneId: zone.id });
+  let unlocked = true;
+  const items = zone.lessons.map((lesson, i) => {
+    const done = S.isLessonDone(lesson.id);
+    const open = unlocked;
+    if (!done) unlocked = false;
+    return h('button', {
+      class: `lesson-item ${done ? 'done' : ''} ${open ? '' : 'locked'}`,
+      disabled: !open,
+      onclick: () => showTeach(zone, lesson)
+    },
+      h('span', { class: 'num' }, done ? '✓' : String(i + 1)),
+      h('span', { class: 'meta', style: { flex: '1' } }, h('b', {}, lesson.title), h('br'), h('small', { class: 'muted' }, lesson.goal)),
+      h('span', {}, open ? '›' : '🔒')
+    );
+  });
+  const bossOpen = unlocked;
+  items.push(h('button', {
+    class: `lesson-item boss ${S.hasStamp(zone.id) ? 'done' : ''} ${bossOpen ? '' : 'locked'}`,
+    disabled: !bossOpen,
+    onclick: () => showBoss(zone)
+  },
+    h('span', { class: 'num' }, '★'),
+    h('span', { class: 'meta', style: { flex: '1' } }, h('b', {}, zone.boss.title), h('br'), h('small', { class: 'muted' }, 'Conversación con tu turista')),
+    h('span', {}, bossOpen ? '›' : '🔒')
+  ));
+  mount(
+    topbar({ back: showMap }),
+    h('div', { class: 'stack' },
+      h('div', {}, h('h1', {}, zone.name), h('p', { class: 'muted' }, `${zone.place} · Nivel ${zone.level}`)),
+      zeidySays(zone.intro),
+      ...items
+    )
+  );
+}
+
+// ---------- Enseñanza ----------
+function showTeach(zone, lesson) {
+  const t = lesson.teach;
+  S.logEvent('lesson_start', { lessonId: lesson.id });
+  mount(
+    topbar({ back: () => showZone(zoneMetaOf(zone)) }),
+    h('div', { class: 'stack' },
+      h('h2', {}, lesson.title),
+      zeidySays(t.zeidy),
+      h('div', { class: 'card stack' },
+        h('h3', {}, 'Lo importante'),
+        h('ul', { class: 'points' }, t.points.map(p => h('li', {}, p)))
+      ),
+      h('div', { class: 'card stack' },
+        h('h3', {}, 'Frases útiles'),
+        h('table', { class: 'vocab' }, h('tbody', {}, t.vocab.map(([en, es]) =>
+          h('tr', {},
+            h('td', {}, en),
+            h('td', { class: 'muted' }, es),
+            h('td', { style: { textAlign: 'right' } }, h('button', { class: 'speak', 'aria-label': `Escuchar ${en}`, onclick: () => speak(en.replace('…', '')) }, '🔊'))
+          )
+        )))
+      ),
+      h('button', { class: 'btn sun', onclick: () => runLesson(zone, lesson) }, 'Practicar')
+    )
+  );
+}
+
+function zoneMetaOf(zone) {
+  return allZones().find(z => z.id === zone.id);
+}
+
+const builders = { choice: createChoice, listen: createChoice, build: createBuild, error: createError, match: createMatch };
+
+// ---------- Sesión de ejercicios ----------
+function runLesson(zone, lesson) {
+  const queue = [...lesson.exercises];
+  const total = lesson.exercises.length;
+  const firstTry = new Map(); // id -> acertó a la primera
+  let doneCount = 0;
+
+  function next() {
+    if (!queue.length) return finish();
+    const ex = queue.shift();
+    renderExercise(ex);
+  }
+
+  function renderExercise(ex) {
+    const bar = h('div', { class: 'progress', role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': String(total), 'aria-valuenow': String(doneCount) },
+      h('div', { style: { width: `${(doneCount / total) * 100}%` } }));
+    const checkBtn = h('button', { class: 'btn', disabled: true }, 'Comprobar');
+    const footer = h('div', { class: 'footer' }, checkBtn);
+    const ctx = {
+      setReady: ready => (checkBtn.disabled = !ready),
+      finish: result => showFeedback(result)
+    };
+    const game = builders[ex.type](ex, ctx);
+    if (game.selfChecking) checkBtn.hidden = true;
+    checkBtn.addEventListener('click', () => {
+      checkBtn.hidden = true;
+      showFeedback(game.check());
+    });
+
+    function showFeedback(result) {
+      if (!firstTry.has(ex.id)) firstTry.set(ex.id, result.correct);
+      if (result.correct) {
+        doneCount++;
+        playCorrect();
+      } else {
+        playWrong();
+        S.recordMistake(ex.id);
+        queue.push(ex); // se repite al final de la lección
+      }
+      const box = h('div', { class: `feedback ${result.correct ? 'ok' : 'bad'}` },
+        h('h3', {}, result.correct ? '¡Very good! 🎉' : 'Casi… vamos de nuevo'),
+        !result.correct && result.solution ? h('p', {}, h('b', {}, 'Respuesta: '), result.solution) : null,
+        result.explain ? h('p', {}, result.explain) : null,
+        !result.correct ? h('p', { class: 'small' }, 'Este ejercicio vuelve al final para practicarlo otra vez.') : null,
+        h('button', { class: `btn ${result.correct ? '' : 'coral'}`, onclick: next }, 'Continuar')
+      );
+      footer.replaceChildren(box);
+      box.querySelector('button').focus();
+      bar.firstChild.style.width = `${(doneCount / total) * 100}%`;
+    }
+
+    mount(
+      h('div', { class: 'row' },
+        h('button', { class: 'icon-btn', 'aria-label': 'Salir de la lección', onclick: () => confirmExit() }, '✕'),
+        bar),
+      h('p', { class: 'ex-prompt' }, ex.prompt),
+      game.el,
+      footer
+    );
+  }
+
+  function confirmExit() {
+    if (doneCount === 0 || window.confirm('¿Salir de la lección? Vas a perder el avance de esta práctica.')) showZone(zoneMetaOf(zone));
+  }
+
+  function finish() {
+    const right = [...firstTry.values()].filter(Boolean).length;
+    const score = Math.round((right / total) * 100);
+    const xp = 10 + right * 2;
+    const coins = score === 100 ? 10 : 5;
+    S.completeLesson(lesson.id, { score, xp, coins });
+    const msg = score === 100
+      ? '¡Perfecto! Ni un solo error. Very good!'
+      : score >= 70 ? '¡Muy bien! Los que fallaste ya los repasaste al final.'
+        : 'Lo terminaste, y eso es lo importante. Little by little.';
+    mount(
+      h('section', { class: 'result' },
+        h('div', { class: 'big' }, score === 100 ? '🏆' : '🎉'),
+        h('h1', {}, '¡Lección completada!'),
+        h('div', { class: 'stats' },
+          h('span', { class: 'pill' }, `✅ ${score}% a la primera`),
+          h('span', { class: 'pill' }, `⭐ +${xp}`),
+          h('span', { class: 'pill' }, `🪙 +${coins}`)),
+        zeidySays(msg),
+        h('button', { class: 'btn', onclick: () => showZone(zoneMetaOf(zone)) }, 'Seguir')
+      )
+    );
+  }
+
+  next();
+}
+
+// ---------- Jefe final (conversación) ----------
+function showBoss(zone) {
+  const boss = zone.boss;
+  const chat = h('div', { class: 'chat' });
+  const footer = h('div', { class: 'footer' });
+  let turn = 0;
+  let mistakes = 0;
+  S.logEvent('boss_start', { zoneId: zone.id });
+
+  function them(text) {
+    chat.append(h('div', { class: 'msg them' }, h('span', { class: 'who' }, boss.character), text,
+      ' ', h('button', { class: 'speak', 'aria-label': 'Escuchar', onclick: () => speak(text) }, '🔊')));
+    speak(text);
+  }
+  function me(text) {
+    chat.append(h('div', { class: 'msg me' }, h('span', { class: 'who' }, 'Vos'), text));
+  }
+
+  function ask() {
+    const t = boss.turns[turn];
+    them(t.say);
+    renderOptions(t);
+  }
+
+  function renderOptions(t) {
+    const opts = shuffle(t.options.map((text, i) => ({ text, i })));
+    footer.replaceChildren(h('div', { class: 'stack' }, opts.map(o =>
+      h('button', { class: 'option', onclick: () => answer(t, o) }, o.text))));
+    chat.lastChild?.scrollIntoView({ behavior: 'smooth', block: 'end' });
+  }
+
+  function answer(t, o) {
+    if (o.i === t.answer) {
+      playCorrect();
+      me(o.text);
+      turn++;
+      if (turn < boss.turns.length) {
+        footer.replaceChildren();
+        setTimeout(ask, 700);
+      } else {
+        footer.replaceChildren();
+        setTimeout(() => zoneComplete(zone, mistakes), 900);
+      }
+    } else {
+      playWrong();
+      mistakes++;
+      footer.replaceChildren(h('div', { class: 'feedback bad' },
+        h('h3', {}, 'Mmm… el turista no te entendió bien'),
+        h('p', {}, `Elegiste: «${o.text}»`),
+        h('p', {}, t.explain),
+        h('button', { class: 'btn coral', onclick: () => renderOptions(t) }, 'Intentar de nuevo')));
+    }
+  }
+
+  mount(
+    topbar({ back: () => showZone(zoneMetaOf(zone)) }),
+    h('div', { class: 'stack', style: { marginBottom: '12px' } }, h('h2', {}, boss.title), zeidySays(boss.intro)),
+    chat,
+    footer
+  );
+  setTimeout(ask, 500);
+}
+
+function zoneComplete(zone, mistakes) {
+  const first = S.completeZone(zone.id);
+  S.logEvent('boss_complete', { zoneId: zone.id, mistakes });
+  playStamp();
+  mount(
+    h('section', { class: 'result' },
+      h('h1', {}, '¡Zona completada!'),
+      h('div', { class: 'stamp' }, h('div', {}, h('b', {}, zone.stamp.name), h('small', {}, zone.stamp.label), h('small', {}, new Date().toLocaleDateString('es-CR')))),
+      first ? h('div', { class: 'stats' }, h('span', { class: 'pill' }, '⭐ +50'), h('span', { class: 'pill' }, '🪙 +20')) : null,
+      zeidySays(zone.stamp.zeidy),
+      h('button', { class: 'btn sun', onclick: showPassport }, 'Ver mi pasaporte'),
+      h('button', { class: 'btn ghost', onclick: showMap }, 'Volver al mapa')
+    )
+  );
+}
+
+// ---------- Pasaporte ----------
+function showPassport() {
+  const st = S.getState();
+  const slots = allZones().map(z => {
+    const on = S.hasStamp(z.id);
+    return h('div', { class: `slot ${on ? 'on' : ''}`, title: z.name },
+      on ? h('div', {}, h('b', {}, '✓'), z.name) : z.name);
+  });
+  mount(
+    topbar(),
+    h('div', { class: 'passport' },
+      h('h2', {}, 'PASAPORTE'),
+      h('p', {}, h('b', {}, st.name || 'Viajero')),
+      h('p', { class: 'small', style: { opacity: '.8' } }, `Racha: ${plural(S.currentStreak(), 'día', 'días')} · Mejor racha: ${plural(st.streak.best, 'día', 'días')} · Lecciones: ${Object.keys(st.lessons).length}`),
+      h('div', { class: 'stamps' }, slots)
+    ),
+    tabbar('passport')
+  );
+}
+
+// ---------- Inicio de sesión del piloto ----------
+function showLogin(message) {
+  mount(
+    h('section', { class: 'hero stack' },
+      h('img', { src: 'img/zeidy.svg', alt: 'Zeidy' }),
+      h('h1', {}, 'Zeidy English'),
+      h('p', { class: 'muted' }, 'Piloto privado')
+    ),
+    h('div', { class: 'stack', style: { marginTop: '20px' } },
+      zeidySays(message || 'Este piloto es solo por invitación. Entrá con la cuenta de Google que te registramos.'),
+      h('button', {
+        class: 'btn', onclick: async () => {
+          try {
+            const user = await signInWithGoogle();
+            await enter(user);
+          } catch (err) {
+            console.error(err);
+            showLogin('No se pudo iniciar sesión. Intentá de nuevo.');
+          }
+        }
+      }, 'Entrar con Google')
+    )
+  );
+}
+
+async function enter(user) {
+  if (!(await isInvited(user))) {
+    await signOut();
+    showLogin(`La cuenta ${user.email} todavía no está invitada al piloto. Escribinos para agregarte.`);
+    return;
+  }
+  await startSync(user);
+  if (!S.getState().name) S.setName((user.displayName || '').split(' ')[0] || 'Viajero');
+  showMap();
+}
+
+// ---------- Arranque ----------
+async function boot() {
+  try {
+    world = await loadJSON('content/world.json');
+    if (world.veryGoodAudio) setVeryGoodAudio(world.veryGoodAudio);
+  } catch (err) {
+    mount(h('div', { class: 'card' }, 'No se pudo cargar el juego. Revisá tu conexión y recargá la página.'));
+    return;
+  }
+  if (loginRequired()) {
+    const user = await currentUser();
+    return user ? enter(user) : showLogin();
+  }
+  if (!S.getState().name) showWelcome();
+  else showMap();
+}
+
+boot();
