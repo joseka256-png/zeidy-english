@@ -104,7 +104,7 @@ function showMap() {
         const gate = zoneGate(z);
         const open = z.available && !gate;
         const cls = ['zone', done && 'done', !open && 'locked', z.special && 'special'].filter(Boolean).join(' ');
-        const note = !z.available ? `${z.situation} · Próximamente` : gate ? `Completá ${gate.name} primero` : z.situation;
+        const note = !z.available ? `${z.situation} · ${creatorMode ? 'En construcción: todavía sin lecciones' : 'Próximamente'}` : gate ? `Completá ${gate.name} primero` : z.situation;
         return h('button', {
           class: cls,
           disabled: !open,
@@ -112,7 +112,7 @@ function showMap() {
         },
           h('span', { class: 'badge' }, done ? '✓' : z.special ? '♥' : String(i + 1)),
           h('span', { class: 'meta' }, h('b', {}, z.name), h('small', {}, note)),
-          h('span', { 'aria-hidden': 'true' }, open ? '›' : '🔒')
+          h('span', { 'aria-hidden': 'true' }, open ? '›' : !z.available && creatorMode ? '🚧' : '🔒')
         );
       }))
     )

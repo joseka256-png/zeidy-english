@@ -250,3 +250,4 @@ p { margin: 0; line-height: 1.5; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 .bank .chip.picked { background: var(--teal-soft); }
+.icon-btn.small { font-size: .875rem; padding: 0 4px; text-decoration: underline; }
