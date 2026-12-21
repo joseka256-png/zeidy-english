@@ -78,6 +78,17 @@ function showWelcome() {
 }
 
 // ---------- Mapa ----------
+// Las zonas se desbloquean en orden: cada zona disponible pide el sello de la anterior.
+// Devuelve la zona que falta completar, o null si ya se puede jugar.
+function zoneGate(zone) {
+  if (zone.special) return null;
+  const playable = allZones().filter(z => z.available && !z.special);
+  const index = playable.findIndex(z => z.id === zone.id);
+  if (index <= 0) return null;
+  const previous = playable.at(index - 1);
+  return S.hasStamp(previous.id) ? null : previous;
+}
+
 function showMap() {
   S.touchDay();
   const st = S.getState();
@@ -86,15 +97,18 @@ function showMap() {
       h('div', { class: 'act-head' }, h('h2', {}, act.name), h('span', {}, act.level)),
       h('div', { class: 'zone-list' }, act.zones.map((z, i) => {
         const done = S.hasStamp(z.id);
-        const cls = ['zone', done && 'done', !z.available && 'locked', z.special && 'special'].filter(Boolean).join(' ');
+        const gate = zoneGate(z);
+        const open = z.available && !gate;
+        const cls = ['zone', done && 'done', !open && 'locked', z.special && 'special'].filter(Boolean).join(' ');
+        const note = !z.available ? `${z.situation} · Próximamente` : gate ? `Completá ${gate.name} primero` : z.situation;
         return h('button', {
           class: cls,
-          disabled: !z.available,
-          onclick: () => z.available && showZone(z)
+          disabled: !open,
+          onclick: () => open && showZone(z)
         },
           h('span', { class: 'badge' }, done ? '✓' : z.special ? '♥' : String(i + 1)),
-          h('span', { class: 'meta' }, h('b', {}, z.name), h('small', {}, z.available ? z.situation : `${z.situation} · Próximamente`)),
-          h('span', { 'aria-hidden': 'true' }, z.available ? '›' : '🔒')
+          h('span', { class: 'meta' }, h('b', {}, z.name), h('small', {}, note)),
+          h('span', { 'aria-hidden': 'true' }, open ? '›' : '🔒')
         );
       }))
     )

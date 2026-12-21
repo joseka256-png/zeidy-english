@@ -5,7 +5,9 @@ Hecho por ISCR Tech · Inventions Software Costa Rica.
 
 ## Qué incluye esta versión (Fase 1)
 
-- **Zona 1 jugable: Aeropuerto SJO** (nivel A1): 3 lecciones + jefe final con Mr. Thompson.
+- **Zona 1: Aeropuerto SJO** (A1): saludos, verbo *to be* y preguntas cortas; jefe final con Mr. Thompson.
+- **Zona 2: San José** (A1): *there is / there are*, preposiciones de lugar y cómo dar direcciones; jefe final con Emma.
+- **Zonas en orden:** cada zona se desbloquea con el sello de la anterior.
 - **5 tipos de ejercicio:** opción múltiple, escuchar y elegir, armar la oración, cazar el error y emparejar.
 - **Repaso automático:** lo que se falla vuelve al final de la lección.
 - **Progreso:** experiencia, monedas, racha de días y pasaporte con sellos.

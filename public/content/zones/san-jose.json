@@ -1,0 +1,117 @@
+{
+  "id": "san-jose",
+  "name": "San José",
+  "place": "Centro de San José",
+  "level": "A1",
+  "intro": "¡Bienvenido a Chepe! Hoy los turistas te van a preguntar dónde quedan las cosas. Vas a aprender a decir qué hay cerca, dónde está cada lugar y cómo llegar caminando.",
+  "lessons": [
+    {
+      "id": "sj-1",
+      "title": "There is / There are",
+      "goal": "Decir qué hay cerca",
+      "teach": {
+        "zeidy": "Para decir «hay» en inglés se usa «there is» con una cosa y «there are» con varias. Para preguntar, se cambia el orden: «Is there…?» / «Are there…?».",
+        "points": [
+          "There is a bank → hay un banco",
+          "There are two museums → hay dos museos",
+          "Is there a pharmacy near here? → ¿Hay una farmacia cerca?",
+          "Error típico: «Have a bank here» ✗ → «There is a bank here» ✓"
+        ],
+        "vocab": [
+          ["bank", "banco"],
+          ["pharmacy", "farmacia"],
+          ["bus stop", "parada de bus"],
+          ["restroom", "baño (en un lugar público)"],
+          ["near here", "cerca de aquí"]
+        ]
+      },
+      "exercises": [
+        { "id": "sj-1-1", "type": "choice", "prompt": "Completá: There ___ a pharmacy near here.", "options": ["is", "are", "have"], "answer": 0, "explain": "Una sola farmacia → «there is»." },
+        { "id": "sj-1-2", "type": "choice", "prompt": "Completá: There ___ two museums downtown.", "options": ["are", "is", "has"], "answer": 0, "explain": "Varios museos → «there are»." },
+        { "id": "sj-1-3", "type": "match", "prompt": "Uní cada lugar con su significado", "pairs": [["bank", "banco"], ["pharmacy", "farmacia"], ["bus stop", "parada de bus"], ["restroom", "baño"]] },
+        { "id": "sj-1-4", "type": "error", "prompt": "Tocá la palabra que está mal", "words": ["Have", "a", "bank", "near", "here"], "wrong": 0, "fix": "There is", "explain": "«Hay» no se dice con «have»: There is a bank near here." },
+        { "id": "sj-1-5", "type": "build", "prompt": "¿Hay un baño cerca de aquí?", "answer": "Is there a restroom near here?", "extra": ["have"], "explain": "La pregunta empieza con «Is there…?»." },
+        { "id": "sj-1-6", "type": "listen", "prompt": "Escuchá y elegí lo que pregunta", "say": "Is there a bus stop near here?", "options": ["Is there a bus stop near here?", "Is there a bus near the hotel?", "Where is the bus station?"], "answer": 0, "explain": "Preguntó: «Is there a bus stop near here?» → ¿Hay una parada de bus cerca?" },
+        { "id": "sj-1-7", "type": "choice", "prompt": "«Are there any banks on this street?» Respondé que sí, en forma corta:", "options": ["Yes, there are.", "Yes, there is.", "Yes, they have."], "answer": 0, "explain": "Si la pregunta es con «are there», la respuesta corta es «Yes, there are»." },
+        { "id": "sj-1-8", "type": "build", "prompt": "Hay dos farmacias en esta calle", "answer": "There are two pharmacies on this street", "extra": ["is"], "explain": "Plural → «there are». Y «en la calle» se dice «on the street»." }
+      ]
+    },
+    {
+      "id": "sj-2",
+      "title": "¿Dónde queda? Preposiciones de lugar",
+      "goal": "Explicar dónde está un lugar",
+      "teach": {
+        "zeidy": "Con estas palabritas podés ubicar cualquier lugar. Ejemplo real: el Teatro Nacional está al lado de la Plaza de la Cultura, y el Museo del Oro está debajo de esa plaza.",
+        "points": [
+          "next to → al lado de",
+          "across from → al frente de (del otro lado de la calle)",
+          "between → entre",
+          "in front of → delante de / frente a",
+          "on the corner → en la esquina"
+        ],
+        "vocab": [
+          ["The theater is next to the plaza", "El teatro está al lado de la plaza"],
+          ["The bank is across from the park", "El banco está al frente del parque"],
+          ["under", "debajo de"],
+          ["Where is the museum?", "¿Dónde está el museo?"]
+        ]
+      },
+      "exercises": [
+        { "id": "sj-2-1", "type": "match", "prompt": "Uní cada expresión con su significado", "pairs": [["next to", "al lado de"], ["across from", "al frente de"], ["between", "entre"], ["on the corner", "en la esquina"]] },
+        { "id": "sj-2-2", "type": "choice", "prompt": "El Teatro Nacional está al lado de la Plaza de la Cultura. ¿Cómo se dice?", "options": ["The National Theater is next to the Plaza de la Cultura.", "The National Theater is across the Plaza de la Cultura.", "The National Theater has next the Plaza de la Cultura."], "answer": 0, "explain": "«Al lado de» = next to." },
+        { "id": "sj-2-3", "type": "choice", "prompt": "El Museo del Oro está DEBAJO de la plaza. Completá: The Gold Museum is ___ the plaza.", "options": ["under", "between", "next to"], "answer": 0, "explain": "«Debajo de» = under." },
+        { "id": "sj-2-4", "type": "build", "prompt": "El banco está al frente del parque", "answer": "The bank is across from the park", "extra": ["in"], "explain": "«Al frente de» (del otro lado de la calle) = across from." },
+        { "id": "sj-2-5", "type": "error", "prompt": "Tocá la palabra que está mal", "words": ["The", "pharmacy", "is", "between", "the", "bank", "or", "the", "café"], "wrong": 6, "fix": "and", "explain": "Con «between» se usa «and»: between the bank and the café." },
+        { "id": "sj-2-6", "type": "listen", "prompt": "Escuchá y elegí lo que dice", "say": "The restroom is on the corner.", "options": ["The restroom is on the corner.", "The restaurant is on the corner.", "The restroom is in the center."], "answer": 0, "explain": "Dijo: «The restroom is on the corner.» → El baño está en la esquina." },
+        { "id": "sj-2-7", "type": "choice", "prompt": "Un turista pregunta «Where is the museum?». ¿Qué significa?", "options": ["¿Dónde está el museo?", "¿Qué hay en el museo?", "¿Cuándo abre el museo?"], "answer": 0, "explain": "«Where is…?» = ¿Dónde está…?" },
+        { "id": "sj-2-8", "type": "build", "prompt": "La farmacia está entre el banco y el café", "answer": "The pharmacy is between the bank and the café", "extra": ["or"], "explain": "between … and … = entre … y …" }
+      ]
+    },
+    {
+      "id": "sj-3",
+      "title": "Cómo llegar",
+      "goal": "Dar indicaciones para llegar caminando",
+      "teach": {
+        "zeidy": "Los ticos damos direcciones como «100 metros al norte», pero los turistas no entienden eso. En inglés se habla de cuadras (blocks) y de girar a la derecha o a la izquierda.",
+        "points": [
+          "Go straight → siga recto",
+          "Turn left / Turn right → gire a la izquierda / derecha",
+          "for two blocks → dos cuadras",
+          "It's on your left → está a su izquierda",
+          "«100 metros al norte» → «one block north»"
+        ],
+        "vocab": [
+          ["Go straight for one block", "Siga recto una cuadra"],
+          ["Turn right at the corner", "Gire a la derecha en la esquina"],
+          ["It's on your left", "Está a su izquierda"],
+          ["It's a five-minute walk", "Está a cinco minutos caminando"]
+        ]
+      },
+      "exercises": [
+        { "id": "sj-3-1", "type": "choice", "prompt": "¿Cómo se dice «gire a la izquierda»?", "options": ["Turn left", "Turn right", "Go left turn"], "answer": 0, "explain": "Izquierda = left, derecha = right." },
+        { "id": "sj-3-2", "type": "match", "prompt": "Uní cada indicación con su significado", "pairs": [["Go straight", "Siga recto"], ["Turn right", "Gire a la derecha"], ["two blocks", "dos cuadras"], ["on your left", "a su izquierda"]] },
+        { "id": "sj-3-3", "type": "build", "prompt": "Siga recto dos cuadras", "answer": "Go straight for two blocks", "extra": ["meters"], "explain": "En inglés se cuentan cuadras: Go straight for two blocks." },
+        { "id": "sj-3-4", "type": "listen", "prompt": "Escuchá y elegí lo que dice", "say": "Turn right at the corner. It's on your left.", "options": ["Turn right at the corner. It's on your left.", "Turn left at the corner. It's on your right.", "Go straight to the corner. It's on your left."], "answer": 0, "explain": "Dijo: «Turn right at the corner. It's on your left.»" },
+        { "id": "sj-3-5", "type": "choice", "prompt": "Un tico diría «100 metros al norte». ¿Qué le decís al turista?", "options": ["Go one block north.", "Go 100 meters to the north side.", "Go to the north of 100."], "answer": 0, "explain": "En la ciudad, «100 metros» equivale a una cuadra: Go one block north." },
+        { "id": "sj-3-6", "type": "error", "prompt": "Tocá la palabra que está mal", "words": ["It", "is", "in", "your", "left"], "wrong": 2, "fix": "on", "explain": "Se dice «on your left», no «in your left»." },
+        { "id": "sj-3-7", "type": "build", "prompt": "Está a cinco minutos caminando", "answer": "It's a five-minute walk", "extra": ["minutes"], "explain": "Antes del sustantivo, «five-minute» va en singular y con guion: a five-minute walk." },
+        { "id": "sj-3-8", "type": "choice", "prompt": "El turista pregunta «How do I get to the National Theater?». ¿Qué significa?", "options": ["¿Cómo llego al Teatro Nacional?", "¿Cuánto cuesta el Teatro Nacional?", "¿A qué hora abre el Teatro Nacional?"], "answer": 0, "explain": "«How do I get to…?» = ¿Cómo llego a…?" }
+      ]
+    }
+  ],
+  "boss": {
+    "id": "sj-boss",
+    "title": "Jefe final: Emma, perdida en Chepe",
+    "intro": "Emma viene de Toronto y quiere conocer el centro de San José. Ayudala a ubicarse.",
+    "character": "Emma Wilson",
+    "turns": [
+      { "say": "Excuse me! Is there a pharmacy near here?", "options": ["Yes, there is. It's across from the park.", "Yes, there are. It's across the park.", "Yes, have a pharmacy in the park."], "answer": 0, "explain": "Una farmacia → «Yes, there is», y «al frente del parque» = across from the park." },
+      { "say": "Thank you! And how do I get to the National Theater?", "options": ["Go straight for two blocks and turn left.", "Go 200 meters to the north side.", "Turn straight and go left two meters."], "answer": 0, "explain": "Indicaciones claras: Go straight for two blocks and turn left." },
+      { "say": "Is it far?", "options": ["No, it's a five-minute walk.", "No, it's a five-minutes walk.", "No, it's far of five minutes."], "answer": 0, "explain": "«A five-minute walk», con «minute» en singular." },
+      { "say": "Great. Where is the Gold Museum?", "options": ["It's under the Plaza de la Cultura, next to the theater.", "It's between the Plaza de la Cultura.", "It's in your left, under the theater."], "answer": 0, "explain": "El Museo del Oro está debajo de la Plaza de la Cultura, al lado del teatro." },
+      { "say": "Sorry, is the restroom on the right?", "options": ["No, it's on your left, on the corner.", "No, it's in your left.", "No, is on the left corner of you."], "answer": 0, "explain": "«On your left» y «on the corner»." },
+      { "say": "You are a great guide. Thank you so much!", "options": ["You're welcome! Enjoy San José!", "Of nothing! Enjoy!", "Thank you too much!"], "answer": 0, "explain": "«De nada» = You're welcome. Y le deseás que disfrute: Enjoy San José!" }
+    ]
+  },
+  "stamp": { "name": "SJ", "label": "Direcciones", "zeidy": "¡Ahora sí conocés Chepe en inglés! Ningún turista se te pierde. Very good!" }
+}
