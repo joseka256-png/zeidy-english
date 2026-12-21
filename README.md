@@ -3,6 +3,8 @@
 Juego web para aprender inglés viajando: primero Costa Rica, después Estados Unidos, con Zeidy como guía.
 Hecho por ISCR Tech · Inventions Software Costa Rica.
 
+**Piloto en línea:** https://joseka256-png.github.io/zeidy-english/ (se publica solo con cada cambio en `main`).
+
 ## Qué incluye esta versión (Fase 1)
 
 - **Zona 1: Aeropuerto SJO** (A1): saludos, verbo *to be* y preguntas cortas; jefe final con Mr. Thompson.
