@@ -146,7 +146,8 @@
           "explain": "«Desayunar» es «have breakfast».",
           "id": "ar-1-8"
         }
-      ]
+      ],
+      "goalEn": "Describe the daily routine on a tour"
     },
     {
       "id": "ar-2",
@@ -288,7 +289,8 @@
           "explain": "Habilidad → Can you swim?",
           "id": "ar-2-8"
         }
-      ]
+      ],
+      "goalEn": "Say what you can and can't do"
     },
     {
       "id": "ar-3",
@@ -429,7 +431,8 @@
           "explain": "«Tengo» → I've got.",
           "id": "ar-3-8"
         }
-      ]
+      ],
+      "goalEn": "Say what you have and what to bring"
     },
     {
       "id": "ar-4",
@@ -574,7 +577,8 @@
           "explain": "«Do you like» pregunta gustos; «Would you like» ofrece algo ahora.",
           "id": "ar-4-8"
         }
-      ]
+      ],
+      "goalEn": "Offer things and tours politely"
     },
     {
       "id": "ar-5",
@@ -719,7 +723,8 @@
           "explain": "Igualdad → as + adjetivo + as.",
           "id": "ar-5-8"
         }
-      ]
+      ],
+      "goalEn": "Compare two tours to help decide"
     },
     {
       "id": "ar-6",
@@ -862,7 +867,8 @@
           "explain": "«Mustn't» significa prohibido.",
           "id": "ar-6-8"
         }
-      ]
+      ],
+      "goalEn": "Explain rules with must, have to and adverbs"
     },
     {
       "id": "ar-7",
@@ -1002,7 +1008,8 @@
           "explain": "«Medicine» casi siempre va en singular: some medicine.",
           "id": "ar-7-8"
         }
-      ]
+      ],
+      "goalEn": "Understand and help when someone feels sick"
     },
     {
       "id": "ar-8",
@@ -1143,7 +1150,8 @@
           "explain": "Después de «let me» el verbo va sin «to».",
           "id": "ar-8-8"
         }
-      ]
+      ],
+      "goalEn": "Take a phone booking without missing details"
     }
   ],
   "boss": {

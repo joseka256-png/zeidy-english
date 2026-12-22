@@ -292,3 +292,7 @@ p { margin: 0; line-height: 1.5; }
 .write-input { font-size: 1.25rem; text-align: center; }
 .write-input.right { border-color: var(--green); background: var(--green-soft); }
 .write-input.wrong { border-color: var(--coral); background: var(--coral-soft); }
+
+/* Subtítulos en inglés */
+.en-sub, .zone .meta .en-sub, .lesson-item .meta .en-sub { display: block; font-style: italic; color: var(--teal); }
+.gate-note { display: block; font-weight: 600; opacity: .85; }

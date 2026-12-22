@@ -142,7 +142,8 @@
           "answer": 0,
           "explain": "Dijo: «Good afternoon. Nice to meet you!»"
         }
-      ]
+      ],
+      "goalEn": "Greet a tourist at any time of day"
     },
     {
       "id": "sjo-2",
@@ -297,7 +298,8 @@
           "answer": 0,
           "explain": "Preguntó: «Where are you from?» → ¿De dónde es usted?"
         }
-      ]
+      ],
+      "goalEn": "Say who you are and where you're from"
     },
     {
       "id": "sjo-3",
@@ -448,7 +450,8 @@
           ],
           "explain": "«Sígame, por favor» → Follow me, please."
         }
-      ]
+      ],
+      "goalEn": "Ask and answer short questions"
     },
     {
       "id": "sjo-4",
@@ -588,7 +591,8 @@
           "explain": "«You» sirve para usted y para ustedes: Where are you from?",
           "id": "sjo-4-8"
         }
-      ]
+      ],
+      "goalEn": "Ask and say where someone is from"
     },
     {
       "id": "sjo-5",
@@ -743,7 +747,8 @@
           ],
           "id": "sjo-5-8"
         }
-      ]
+      ],
+      "goalEn": "Say whose it is and introduce the family"
     },
     {
       "id": "sjo-6",
@@ -889,7 +894,8 @@
           "explain": "«How old…?» pregunta la edad.",
           "id": "sjo-6-8"
         }
-      ]
+      ],
+      "goalEn": "Understand numbers, ages and spelled names"
     },
     {
       "id": "sjo-7",
@@ -1029,7 +1035,8 @@
           "explain": "Plural y cerca → «these»: Are these your suitcases?",
           "id": "sjo-7-8"
         }
-      ]
+      ],
+      "goalEn": "Point at things and describe their color"
     },
     {
       "id": "sjo-8",
@@ -1171,7 +1178,8 @@
           "explain": "Ya sabemos de cuál maleta se habla → «the».",
           "id": "sjo-8-8"
         }
-      ]
+      ],
+      "goalEn": "Use articles and make plurals"
     }
   ],
   "boss": {

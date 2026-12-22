@@ -73,6 +73,7 @@ export async function isCreator(user) {
 
 let saveTimer = null;
 let activeUser = null;
+const SYNC_EVERY_MS = 30000;
 
 export function signedInUser() {
   return activeUser;
@@ -89,17 +90,28 @@ export async function startSync(user) {
     const remote = snap.data().progress;
     if (remote && (remote.xp || 0) >= (local.xp || 0)) replaceState(remote);
   }
-  const push = () =>
-    store.setDoc(ref, {
+  let pending = false;
+  const push = () => {
+    clearTimeout(saveTimer);
+    saveTimer = null;
+    pending = false;
+    return store.setDoc(ref, {
       email: user.email,
       name: getState().name || user.displayName || '',
       updatedAt: store.serverTimestamp(),
       progress: getState()
     }, { merge: true }).catch(err => console.warn('No se pudo respaldar el progreso', err));
-  onChange(() => {
-    clearTimeout(saveTimer);
-    saveTimer = setTimeout(push, 1500);
+  };
+  // Para no gastar escrituras: los logros se respaldan al momento; lo demás, como máximo cada 30 s.
+  // El avance siempre queda primero en el aparato, así que nada se pierde si la página se cierra.
+  onChange((_, urgent) => {
+    pending = true;
+    if (urgent) return push();
+    if (!saveTimer) saveTimer = setTimeout(push, SYNC_EVERY_MS);
   });
+  const flush = () => { if (pending) push(); };
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flush(); });
+  window.addEventListener('pagehide', flush);
   push();
 }
 

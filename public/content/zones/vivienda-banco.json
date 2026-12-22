@@ -146,7 +146,8 @@
           "explain": "Lugar → where.",
           "id": "vb-1-8"
         }
-      ]
+      ],
+      "goalEn": "Describe and compare apartments"
     },
     {
       "id": "vb-2",
@@ -288,7 +289,8 @@
           "explain": "Cantidad de tiempo → for.",
           "id": "vb-2-8"
         }
-      ]
+      ],
+      "goalEn": "Talk about things that started before and continue now"
     },
     {
       "id": "vb-3",
@@ -433,7 +435,8 @@
           "explain": "Hay que pagar agua, luz, etc. aparte.",
           "id": "vb-3-8"
         }
-      ]
+      ],
+      "goalEn": "Understand the lease terms"
     },
     {
       "id": "vb-4",
@@ -576,7 +579,8 @@
           "explain": "Can I + verbo…?",
           "id": "vb-4-8"
         }
-      ]
+      ],
+      "goalEn": "Do your banking"
     },
     {
       "id": "vb-5",
@@ -718,7 +722,8 @@
           ],
           "id": "vb-5-8"
         }
-      ]
+      ],
+      "goalEn": "Say what's done and what's left"
     },
     {
       "id": "vb-6",
@@ -860,7 +865,8 @@
           "explain": "run out of.",
           "id": "vb-6-8"
         }
-      ]
+      ],
+      "goalEn": "Set up services and report damage"
     },
     {
       "id": "vb-7",
@@ -1003,7 +1009,8 @@
           "explain": "Would you mind + -ing.",
           "id": "vb-7-8"
         }
-      ]
+      ],
+      "goalEn": "Get along with your neighbors"
     },
     {
       "id": "vb-8",
@@ -1144,7 +1151,8 @@
           "explain": "Ahorrar → save.",
           "id": "vb-8-8"
         }
-      ]
+      ],
+      "goalEn": "Organize expenses and share chores"
     }
   ],
   "boss": {

@@ -146,7 +146,8 @@
           "explain": "Boleto de regreso → return ticket.",
           "id": "mi-1-8"
         }
-      ]
+      ],
+      "goalEn": "Answer the immigration officer calmly"
     },
     {
       "id": "mi-2",
@@ -288,7 +289,8 @@
           "explain": "Indirecta: how much the taxi costs.",
           "id": "mi-2-8"
         }
-      ]
+      ],
+      "goalEn": "Ask more politely"
     },
     {
       "id": "mi-3",
@@ -432,7 +434,8 @@
           "explain": "Dijo «since nine o'clock» → desde las nueve.",
           "id": "mi-3-8"
         }
-      ]
+      ],
+      "goalEn": "Say what for and since when"
     },
     {
       "id": "mi-4",
@@ -573,7 +576,8 @@
           "explain": "Apellido → last name.",
           "id": "mi-4-8"
         }
-      ]
+      ],
+      "goalEn": "Fill out forms and give your details"
     },
     {
       "id": "mi-5",
@@ -717,7 +721,8 @@
           ],
           "id": "mi-5-8"
         }
-      ]
+      ],
+      "goalEn": "Understand customs rules and possibilities"
     },
     {
       "id": "mi-6",
@@ -857,7 +862,8 @@
           "explain": "Después de didn't → arrive.",
           "id": "mi-6-8"
         }
-      ]
+      ],
+      "goalEn": "Report a lost suitcase and what happened"
     },
     {
       "id": "mi-7",
@@ -1002,7 +1008,8 @@
           "explain": "Positiva → isn't it?",
           "id": "mi-7-8"
         }
-      ]
+      ],
+      "goalEn": "Check information with short questions"
     },
     {
       "id": "mi-8",
@@ -1143,7 +1150,8 @@
           "explain": "Distancia → three blocks from here.",
           "id": "mi-8-8"
         }
-      ]
+      ],
+      "goalEn": "Get around the city on your first day"
     }
   ],
   "boss": {

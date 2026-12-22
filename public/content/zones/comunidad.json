@@ -145,7 +145,8 @@
           "explain": "Pregunta → Did you use to…?",
           "id": "co-1-8"
         }
-      ]
+      ],
+      "goalEn": "Tell what your life used to be like"
     },
     {
       "id": "co-2",
@@ -288,7 +289,8 @@
           ],
           "id": "co-2-8"
         }
-      ]
+      ],
+      "goalEn": "Find similarities and differences"
     },
     {
       "id": "co-3",
@@ -430,7 +432,8 @@
           "explain": "We → celebrate.",
           "id": "co-3-8"
         }
-      ]
+      ],
+      "goalEn": "Explain Costa Rican traditions"
     },
     {
       "id": "co-4",
@@ -575,7 +578,8 @@
           "explain": "«News» es incontable y va con is.",
           "id": "co-4-8"
         }
-      ]
+      ],
+      "goalEn": "Report what someone else said"
     },
     {
       "id": "co-5",
@@ -716,7 +720,8 @@
           "explain": "hang out.",
           "id": "co-5-8"
         }
-      ]
+      ],
+      "goalEn": "Talk about friendship and trust"
     },
     {
       "id": "co-6",
@@ -860,7 +865,8 @@
           "explain": "Para varias personas → yourselves.",
           "id": "co-6-8"
         }
-      ]
+      ],
+      "goalEn": "Say someone does something by themselves"
     },
     {
       "id": "co-7",
@@ -1004,7 +1010,8 @@
           ],
           "id": "co-7-8"
         }
-      ]
+      ],
+      "goalEn": "Exaggerate and add emphasis"
     },
     {
       "id": "co-8",
@@ -1144,7 +1151,8 @@
           "explain": "more than + cantidad.",
           "id": "co-8-8"
         }
-      ]
+      ],
+      "goalEn": "Take part in the community"
     }
   ],
   "boss": {

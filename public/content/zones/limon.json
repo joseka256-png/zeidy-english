@@ -145,7 +145,8 @@
           "explain": "Pregunta de gustos: What do you like doing…?",
           "id": "lm-1-8"
         }
-      ]
+      ],
+      "goalEn": "Talk about what people like"
     },
     {
       "id": "lm-2",
@@ -277,7 +278,8 @@
           "explain": "Negativo: aren't going to.",
           "id": "lm-2-8"
         }
-      ]
+      ],
+      "goalEn": "Talk about plans you've already made"
     },
     {
       "id": "lm-3",
@@ -418,7 +420,8 @@
           "explain": "Pregunta de plan: What are you doing…?",
           "id": "lm-3-8"
         }
-      ]
+      ],
+      "goalEn": "Talk about appointments with a time and place"
     },
     {
       "id": "lm-4",
@@ -561,7 +564,8 @@
           "explain": "«Volver» → come back.",
           "id": "lm-4-8"
         }
-      ]
+      ],
+      "goalEn": "Invite someone out and answer naturally"
     },
     {
       "id": "lm-5",
@@ -704,7 +708,8 @@
           "explain": "«The community» (it) → celebrates.",
           "id": "lm-5-8"
         }
-      ]
+      ],
+      "goalEn": "Explain the culture of Limón"
     },
     {
       "id": "lm-6",
@@ -846,7 +851,8 @@
           "explain": "«Olvidar» → forget.",
           "id": "lm-6-8"
         }
-      ]
+      ],
+      "goalEn": "Share memories and what you could do before"
     },
     {
       "id": "lm-7",
@@ -990,7 +996,8 @@
           "explain": "People + are.",
           "id": "lm-7-8"
         }
-      ]
+      ],
+      "goalEn": "Describe people and give opinions"
     },
     {
       "id": "lm-8",
@@ -1131,7 +1138,8 @@
           "explain": "Conocer a alguien por primera vez → meet.",
           "id": "lm-8-8"
         }
-      ]
+      ],
+      "goalEn": "Keep a natural conversation with a traveler"
     }
   ],
   "boss": {

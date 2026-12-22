@@ -114,14 +114,17 @@ function showMap() {
         const gate = zoneGate(z);
         const open = z.available && !gate;
         const cls = ['zone', done && 'done', !open && 'locked', z.special && 'special'].filter(Boolean).join(' ');
-        const note = !z.available ? `${z.situation} · ${creatorMode ? 'En construcción: todavía sin lecciones' : 'Próximamente'}` : gate ? `Completá ${gate.name} primero` : z.situation;
+        const note = !z.available ? (creatorMode ? 'En construcción: todavía sin lecciones' : 'Próximamente') : gate ? `Completá ${gate.name} primero` : null;
         return h('button', {
           class: cls,
           disabled: !open,
           onclick: () => open && showZone(z)
         },
           h('span', { class: 'badge' }, done ? '✓' : z.special ? '♥' : String(i + 1)),
-          h('span', { class: 'meta' }, h('b', {}, z.name), h('small', {}, note)),
+          h('span', { class: 'meta' }, h('b', {}, z.name),
+            h('small', {}, z.situation),
+            z.situationEn ? h('small', { class: 'en-sub', lang: 'en' }, z.situationEn) : null,
+            note ? h('small', { class: 'gate-note' }, note) : null),
           h('span', { 'aria-hidden': 'true' }, open ? '›' : !z.available && creatorMode ? '🚧' : '🔒')
         );
       }))
@@ -163,7 +166,8 @@ async function showZone(zoneMeta) {
     },
       h('span', { class: 'num' }, done ? '✓' : String(i + 1)),
       h('span', { class: 'meta', style: { flex: '1' } }, h('b', {}, lesson.title), h('br'),
-        paused ? h('small', { class: 'paused-note' }, `Vas por ${paused.doneCount} de ${paused.total} · tocá para seguir`) : h('small', { class: 'muted' }, lesson.goal)),
+        paused ? h('small', { class: 'paused-note' }, `Vas por ${paused.doneCount} de ${paused.total} · tocá para seguir`) : h('small', { class: 'muted' }, lesson.goal),
+        lesson.goalEn ? h('small', { class: 'en-sub', lang: 'en' }, lesson.goalEn) : null),
       h('span', {}, open ? '›' : '🔒')
     );
   });

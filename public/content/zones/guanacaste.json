@@ -146,7 +146,8 @@
           "explain": "Pedir documento: Can I see your passport?",
           "id": "gu-1-8"
         }
-      ]
+      ],
+      "goalEn": "Welcome the guest and explain the room"
     },
     {
       "id": "gu-2",
@@ -289,7 +290,8 @@
           "explain": "Promesa → I'll fix it.",
           "id": "gu-2-8"
         }
-      ]
+      ],
+      "goalEn": "Offer help and make promises on the spot"
     },
     {
       "id": "gu-3",
@@ -433,7 +435,8 @@
           "explain": "If + presente, will + verbo.",
           "id": "gu-3-8"
         }
-      ]
+      ],
+      "goalEn": "Say what happens if something comes true"
     },
     {
       "id": "gu-4",
@@ -573,7 +576,8 @@
           "explain": "Promesa → I'll send.",
           "id": "gu-4-8"
         }
-      ]
+      ],
+      "goalEn": "Understand a room complaint and fix it"
     },
     {
       "id": "gu-5",
@@ -718,7 +722,8 @@
           "explain": "Pregunta de sujeto: What happened?",
           "id": "gu-5-8"
         }
-      ]
+      ],
+      "goalEn": "Tell what was happening when something happened"
     },
     {
       "id": "gu-6",
@@ -862,7 +867,8 @@
           "explain": "Posesivo → our mistake.",
           "id": "gu-6-8"
         }
-      ]
+      ],
+      "goalEn": "Apologize professionally"
     },
     {
       "id": "gu-7",
@@ -1004,7 +1010,8 @@
           "explain": "Have you ever + participio.",
           "id": "gu-7-8"
         }
-      ]
+      ],
+      "goalEn": "Ask about life experiences"
     },
     {
       "id": "gu-8",
@@ -1145,7 +1152,8 @@
           "explain": "give + persona + the message.",
           "id": "gu-8-8"
         }
-      ]
+      ],
+      "goalEn": "Take and pass on messages correctly"
     },
     {
       "id": "gu-9",
@@ -1286,7 +1294,8 @@
           "explain": "Sustantivo → a surprise.",
           "id": "gu-9-8"
         }
-      ]
+      ],
+      "goalEn": "Understand guests' opinions and feelings"
     },
     {
       "id": "gu-10",
@@ -1426,7 +1435,8 @@
           "explain": "Después de did → enjoy.",
           "id": "gu-10-8"
         }
-      ]
+      ],
+      "goalEn": "Check out and say goodbye to the guest"
     }
   ],
   "boss": {

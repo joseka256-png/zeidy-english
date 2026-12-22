@@ -148,7 +148,8 @@
           ],
           "explain": "Plural → «there are». Y «en la calle» se dice «on the street»."
         }
-      ]
+      ],
+      "goalEn": "Say what's nearby"
     },
     {
       "id": "sj-2",
@@ -294,7 +295,8 @@
           ],
           "explain": "between … and … = entre … y …"
         }
-      ]
+      ],
+      "goalEn": "Explain where a place is"
     },
     {
       "id": "sj-3",
@@ -436,7 +438,8 @@
           "answer": 0,
           "explain": "«How do I get to…?» = ¿Cómo llego a…?"
         }
-      ]
+      ],
+      "goalEn": "Give walking directions"
     },
     {
       "id": "sj-4",
@@ -577,7 +580,8 @@
           "explain": "Con «I» el verbo no lleva -s: I work.",
           "id": "sj-4-8"
         }
-      ]
+      ],
+      "goalEn": "Say when something opens, closes or leaves"
     },
     {
       "id": "sj-5",
@@ -721,7 +725,8 @@
           ],
           "id": "sj-5-8"
         }
-      ]
+      ],
+      "goalEn": "Ask and say no in the present"
     },
     {
       "id": "sj-6",
@@ -876,7 +881,8 @@
           ],
           "id": "sj-6-8"
         }
-      ]
+      ],
+      "goalEn": "Say times and dates with the right preposition"
     },
     {
       "id": "sj-7",
@@ -1019,7 +1025,8 @@
           "explain": "Después del verbo, «he» cambia a «him».",
           "id": "sj-7-8"
         }
-      ]
+      ],
+      "goalEn": "Ask for and offer help"
     },
     {
       "id": "sj-8",
@@ -1163,7 +1170,8 @@
           "explain": "Para dar opciones se usa «or».",
           "id": "sj-8-8"
         }
-      ]
+      ],
+      "goalEn": "Join ideas and give options"
     },
     {
       "id": "sj-9",
@@ -1304,7 +1312,8 @@
           "explain": "«Vuelto» en inglés es «change».",
           "id": "sj-9-8"
         }
-      ]
+      ],
+      "goalEn": "Ask about and give prices and amounts"
     }
   ],
   "boss": {

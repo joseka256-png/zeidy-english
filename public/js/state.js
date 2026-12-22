@@ -45,13 +45,14 @@ function load() {
   }
 }
 
-function persist() {
+// urgent = un logro (lección, jefe, repaso, juego, compra, encuesta): se respalda en la nube de inmediato.
+function persist(urgent = false) {
   try {
     localStorage.setItem(KEY, JSON.stringify(state));
   } catch {
     /* almacenamiento no disponible: el progreso vive solo en memoria */
   }
-  listeners.forEach(fn => fn(state));
+  listeners.forEach(fn => fn(state, urgent));
 }
 
 export function getState() {
@@ -170,7 +171,7 @@ export function completeReview({ total, right }) {
   state.xp += xp;
   state.coins += 5;
   logEvent('review_complete', { total, right });
-  persist();
+  persist(true);
   return xp;
 }
 
@@ -190,7 +191,7 @@ export function completeLesson(lessonId, { score, xp, coins }) {
   state.xp += xp;
   state.coins += coins;
   logEvent('lesson_complete', { lessonId, score });
-  persist();
+  persist(true);
 }
 
 export function completeZone(zoneId) {
@@ -201,7 +202,7 @@ export function completeZone(zoneId) {
     state.xp += 50;
   }
   logEvent('zone_complete', { zoneId, first });
-  persist();
+  persist(true);
   return first;
 }
 
@@ -243,7 +244,7 @@ export function hasStamp(zoneId) {
 export function addFeedback(entry) {
   state.feedback = [...(state.feedback || []), { ...entry, at: new Date().toISOString() }].slice(-20);
   logEvent('feedback', { rating: entry.rating, recommend: entry.recommend, pay: entry.pay, plan: entry.plan, period: entry.period });
-  persist();
+  persist(true);
 }
 
 export function resetProgress() {
@@ -275,7 +276,7 @@ export function finishGame(id, score, coinsEarned) {
   state.gameCoins.earned += coins;
   state.coins += coins;
   logEvent('game_play', { game: id, score, coins });
-  persist();
+  persist(true);
   return { coins, isRecord, best: state.games[id].best, capReached: state.gameCoins.earned >= GAME_COIN_CAP };
 }
 
@@ -288,6 +289,6 @@ export function buyFreeze() {
   state.coins -= FREEZE_PRICE;
   state.freezes = (state.freezes || 0) + 1;
   logEvent('buy_freeze');
-  persist();
+  persist(true);
   return true;
 }

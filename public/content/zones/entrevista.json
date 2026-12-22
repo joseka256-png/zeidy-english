@@ -145,7 +145,8 @@
           "explain": "«Experience» no lleva «an» aquí.",
           "id": "en-1-8"
         }
-      ]
+      ],
+      "goalEn": "Present your experience and skills"
     },
     {
       "id": "en-2",
@@ -292,7 +293,8 @@
           "explain": "Respuesta corta en perfect; detalle con fecha en pasado.",
           "id": "en-2-8"
         }
-      ]
+      ],
+      "goalEn": "Choose between the two tenses"
     },
     {
       "id": "en-3",
@@ -435,7 +437,8 @@
           "explain": "How long have you been + -ing?",
           "id": "en-3-8"
         }
-      ]
+      ],
+      "goalEn": "Talk about something you've been doing for a while"
     },
     {
       "id": "en-4",
@@ -579,7 +582,8 @@
           "explain": "work on something = trabajar en mejorarlo.",
           "id": "en-4-8"
         }
-      ]
+      ],
+      "goalEn": "Speak well of yourself without exaggerating"
     },
     {
       "id": "en-5",
@@ -721,7 +725,8 @@
           "explain": "realized + had + participio.",
           "id": "en-5-8"
         }
-      ]
+      ],
+      "goalEn": "Tell stories in order in the past"
     },
     {
       "id": "en-6",
@@ -867,7 +872,8 @@
           "explain": "Second conditional → hipótesis.",
           "id": "en-6-8"
         }
-      ]
+      ],
+      "goalEn": "Talk about rules, plans and hypotheses"
     },
     {
       "id": "en-7",
@@ -1008,7 +1014,8 @@
           "explain": "like most about + -ing.",
           "id": "en-7-8"
         }
-      ]
+      ],
+      "goalEn": "Ask good questions at the end"
     },
     {
       "id": "en-8",
@@ -1152,7 +1159,8 @@
           "explain": "can + verbo base.",
           "id": "en-8-8"
         }
-      ]
+      ],
+      "goalEn": "Talk about shifts, pay and benefits"
     },
     {
       "id": "en-9",
@@ -1294,7 +1302,8 @@
           "explain": "Thank you for + sustantivo.",
           "id": "en-9-8"
         }
-      ]
+      ],
+      "goalEn": "Write a thank-you email"
     },
     {
       "id": "en-10",
@@ -1440,7 +1449,8 @@
           "explain": "hope + to + verbo.",
           "id": "en-10-8"
         }
-      ]
+      ],
+      "goalEn": "Put it all together in a full interview"
     }
   ],
   "boss": {

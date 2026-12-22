@@ -145,7 +145,8 @@
           "explain": "Nice to meet you all.",
           "id": "pd-1-8"
         }
-      ]
+      ],
+      "goalEn": "Introduce yourself at your new job"
     },
     {
       "id": "pd-2",
@@ -287,7 +288,8 @@
           "explain": "Después de when → presente.",
           "id": "pd-2-8"
         }
-      ]
+      ],
+      "goalEn": "Understand and follow instructions"
     },
     {
       "id": "pd-3",
@@ -430,7 +432,8 @@
           "explain": "main point.",
           "id": "pd-3-8"
         }
-      ]
+      ],
+      "goalEn": "Get the key points of a meeting"
     },
     {
       "id": "pd-4",
@@ -571,7 +574,8 @@
           "explain": "Hora → at.",
           "id": "pd-4-8"
         }
-      ]
+      ],
+      "goalEn": "Ask when you don't understand, without embarrassment"
     },
     {
       "id": "pd-5",
@@ -713,7 +717,8 @@
           "explain": "Have you + participio + yet?",
           "id": "pd-5-8"
         }
-      ]
+      ],
+      "goalEn": "Report what you've done and what's left"
     },
     {
       "id": "pd-6",
@@ -852,7 +857,8 @@
           "explain": "Thanks in advance.",
           "id": "pd-6-8"
         }
-      ]
+      ],
+      "goalEn": "Write short, clear emails"
     },
     {
       "id": "pd-7",
@@ -996,7 +1002,8 @@
           ],
           "id": "pd-7-8"
         }
-      ]
+      ],
+      "goalEn": "Chat during breaks"
     },
     {
       "id": "pd-8",
@@ -1140,7 +1147,8 @@
           "explain": "Disculpa + acción concreta.",
           "id": "pd-8-8"
         }
-      ]
+      ],
+      "goalEn": "Handle a problem until it's solved"
     },
     {
       "id": "pd-9",
@@ -1282,7 +1290,8 @@
           "explain": "Plural → were.",
           "id": "pd-9-8"
         }
-      ]
+      ],
+      "goalEn": "Report what was done without saying who"
     },
     {
       "id": "pd-10",
@@ -1425,7 +1434,8 @@
           "explain": "So far + present perfect.",
           "id": "pd-10-8"
         }
-      ]
+      ],
+      "goalEn": "Talk about plans and goals at work"
     }
   ],
   "boss": {

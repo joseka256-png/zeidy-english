@@ -156,7 +156,8 @@
           "explain": "«Dessert» (postre) lleva dos s; «desert» es desierto.",
           "id": "ma-1-8"
         }
-      ]
+      ],
+      "goalEn": "Name dishes, drinks and ingredients"
     },
     {
       "id": "ma-2",
@@ -300,7 +301,8 @@
           "explain": "Preguntó: «Is there any ice in my drink?»",
           "id": "ma-2-8"
         }
-      ]
+      ],
+      "goalEn": "Use some and any with food"
     },
     {
       "id": "ma-3",
@@ -445,7 +447,8 @@
           "explain": "Dijo: «a little more water».",
           "id": "ma-3-8"
         }
-      ]
+      ],
+      "goalEn": "Talk about quantities"
     },
     {
       "id": "ma-4",
@@ -587,7 +590,8 @@
           "explain": "Resumir y confirmar: That's…, right?",
           "id": "ma-4-8"
         }
-      ]
+      ],
+      "goalEn": "Take and confirm an order"
     },
     {
       "id": "ma-5",
@@ -729,7 +733,8 @@
           "explain": "«Viene con» → It comes with.",
           "id": "ma-5-8"
         }
-      ]
+      ],
+      "goalEn": "Explain what's in a Costa Rican dish"
     },
     {
       "id": "ma-6",
@@ -872,7 +877,8 @@
           "explain": "too + adjetivo: too expensive.",
           "id": "ma-6-8"
         }
-      ]
+      ],
+      "goalEn": "Talk about too much and not enough"
     },
     {
       "id": "ma-7",
@@ -1015,7 +1021,8 @@
           "explain": "En Costa Rica se cobra 10% de servicio.",
           "id": "ma-7-8"
         }
-      ]
+      ],
+      "goalEn": "Split the bill and say whose is whose"
     },
     {
       "id": "ma-8",
@@ -1158,7 +1165,8 @@
           "explain": "Pasado → ordered.",
           "id": "ma-8-8"
         }
-      ]
+      ],
+      "goalEn": "Handle a complaint calmly"
     }
   ],
   "boss": {

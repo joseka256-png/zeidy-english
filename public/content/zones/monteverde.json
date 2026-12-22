@@ -155,7 +155,8 @@
           "explain": "«Sendero» es «trail».",
           "id": "mv-1-8"
         }
-      ]
+      ],
+      "goalEn": "Name the animals and things in the forest"
     },
     {
       "id": "mv-2",
@@ -298,7 +299,8 @@
           "explain": "Dijo: «foggy and quiet» → con neblina y silencioso.",
           "id": "mv-2-8"
         }
-      ]
+      ],
+      "goalEn": "Describe animals and places with good adjectives"
     },
     {
       "id": "mv-3",
@@ -442,7 +444,8 @@
           "explain": "Wet → wetter.",
           "id": "mv-3-8"
         }
-      ]
+      ],
+      "goalEn": "Compare animals and places"
     },
     {
       "id": "mv-4",
@@ -587,7 +590,8 @@
           "explain": "Comparativo para dos; superlativo para el grupo.",
           "id": "mv-4-8"
         }
-      ]
+      ],
+      "goalEn": "Say which one is the most… of all"
     },
     {
       "id": "mv-5",
@@ -717,7 +721,8 @@
           "explain": "Pregunta en continuo: What are… doing?",
           "id": "mv-5-8"
         }
-      ]
+      ],
+      "goalEn": "Describe what's happening now"
     },
     {
       "id": "mv-6",
@@ -866,7 +871,8 @@
           ],
           "id": "mv-6-8"
         }
-      ]
+      ],
+      "goalEn": "Tell routines apart from what's happening now"
     },
     {
       "id": "mv-7",
@@ -996,7 +1002,8 @@
           "explain": "Posibilidad → may.",
           "id": "mv-7-8"
         }
-      ]
+      ],
+      "goalEn": "Talk about what might happen with the weather"
     },
     {
       "id": "mv-8",
@@ -1138,7 +1145,8 @@
           "explain": "Imperativo negativo: Don't touch.",
           "id": "mv-8-8"
         }
-      ]
+      ],
+      "goalEn": "Talk about pollution and recycling"
     },
     {
       "id": "mv-9",
@@ -1279,7 +1287,8 @@
           "explain": "«Le recomiendo» → I recommend.",
           "id": "mv-9-8"
         }
-      ]
+      ],
+      "goalEn": "Give advice and recommendations"
     }
   ],
   "boss": {
