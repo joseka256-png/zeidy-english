@@ -7,6 +7,8 @@ import { createBuild } from './games/build.js';
 import { createError } from './games/error.js';
 import { createMatch } from './games/match.js';
 import { initArcade, showArcade } from './arcade.js';
+import { createWrite } from './games/write.js';
+import { initPulperia, pulperiaCard } from './pulperia.js';
 import { firebaseEnabled, loginRequired, currentUser, signInWithGoogle, signOut, isInvited, isCreator, startSync, sendFeedback } from './firebase.js';
 
 let world = null;
@@ -128,7 +130,7 @@ function showMap() {
   const greet = st.xp === 0
     ? `¡Hola, ${st.name}! Tu primer trabajo es en el aeropuerto. Tocá «Aeropuerto SJO» para empezar.`
     : `¡Hola de nuevo, ${st.name}! Little by little se llega lejos.`;
-  mount(topbar(), zeidySays(greet), reviewCard(), ...acts, tabbar('map'), accountFooter());
+  mount(topbar(), zeidySays(greet), reviewCard(), pulperiaCard(), ...acts, tabbar('map'), accountFooter());
 }
 
 function privacyNote() {
@@ -228,7 +230,7 @@ function zoneMetaOf(zone) {
   return allZones().find(z => z.id === zone.id);
 }
 
-const builders = { choice: createChoice, listen: createChoice, build: createBuild, error: createError, match: createMatch };
+const builders = { choice: createChoice, listen: createChoice, build: createBuild, error: createError, match: createMatch, write: createWrite };
 
 // ---------- Sesión de ejercicios (lecciones y repaso) ----------
 // Lo que se falla vuelve al final de la sesión. onFirstTry recibe el resultado del primer intento de cada ejercicio.
@@ -259,7 +261,7 @@ function runPractice({ exercises, kind, saveKey, onExit, onFirstTry, onFinish })
   function renderExercise(ex) {
     const bar = h('div', { class: 'progress', role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': String(total), 'aria-valuenow': String(doneCount) },
       h('div', { style: { width: `${(doneCount / total) * 100}%` } }));
-    const checkBtn = h('button', { class: 'btn', disabled: true }, 'Comprobar');
+    const checkBtn = h('button', { class: 'btn check-btn', disabled: true }, 'Comprobar');
     const footer = h('div', { class: 'footer' }, checkBtn);
     const ctx = {
       setReady: ready => (checkBtn.disabled = !ready),
@@ -680,6 +682,33 @@ function gamePools() {
 
 initArcade({ topbar: () => topbar(), tabbar: active => tabbar(active), pools: gamePools });
 
+let pulperiaData = null;
+
+// Palabras de las lecciones de zonas ya hechas, como tarjetas para La Pulpería.
+function zoneWords() {
+  const cards = [];
+  const seen = new Set();
+  for (const [id, m] of lessonMaterial) {
+    if (m.pulperia || !(creatorMode || S.isLessonDone(id))) continue;
+    for (const w of m.words) {
+      if (seen.has(w.en)) continue;
+      seen.add(w.en);
+      cards.push({ en: w.en, es: w.es, say: w.en.replace('…', '') });
+    }
+  }
+  return cards;
+}
+
+initPulperia({
+  topbar: opts => topbar(opts),
+  runPractice: opts => runPractice(opts),
+  showMap: () => showMap(),
+  data: () => pulperiaData,
+  creator: () => creatorMode,
+  exercise: id => exerciseIndex.get(id),
+  zoneWords
+});
+
 // ---------- Arranque ----------
 async function boot() {
   try {
@@ -692,6 +721,17 @@ async function boot() {
         lessonMaterial.set(lesson.id, {
           words: (lesson.teach?.vocab || []).map(([en, es]) => ({ en, es })),
           questions: lesson.exercises.filter(ex => ex.type === 'choice')
+        });
+      }
+    }
+    pulperiaData = await loadJSON('content/pulperia.json');
+    for (const shelf of pulperiaData.shelves) {
+      for (const batch of shelf.batches) {
+        for (const ex of batch.exercises) exerciseIndex.set(ex.id, { ex, zoneName: 'La Pulpería', lessonTitle: `${shelf.name} · ${batch.title}`, lessonId: batch.id });
+        lessonMaterial.set(batch.id, {
+          words: batch.cards.map(c => ({ en: c.en, es: c.es })),
+          questions: batch.exercises.filter(ex => ex.type === 'choice'),
+          pulperia: true
         });
       }
     }

@@ -110,6 +110,18 @@ export function currentStreak() {
 
 export function recordMistake(exerciseId) {
   state.mistakes[exerciseId] = (state.mistakes[exerciseId] || 0) + 1;
+  if (state.myListCleared) delete state.myListCleared[exerciseId];
+}
+
+// «Mi lista» en La Pulpería: lo acertado sale de la lista (el conteo de errores se guarda para el piloto).
+export function clearFromMyList(exerciseId) {
+  state.myListCleared = state.myListCleared || {};
+  state.myListCleared[exerciseId] = true;
+  persist();
+}
+
+export function inMyList(exerciseId) {
+  return !state.myListCleared?.[exerciseId];
 }
 
 // ---------- Repaso diario: 5 cajas con intervalos crecientes ----------

@@ -1,0 +1,6933 @@
+{
+ "shelves": [
+  {
+   "id": "irregulares",
+   "icon": "⚡",
+   "name": "Verbos irregulares",
+   "desc": "Los 100 más usados, en tandas de 10, con sus tres formas (go – went – gone).",
+   "batches": [
+    {
+     "id": "pu-irr-1",
+     "title": "Tanda 1 · Los indispensables",
+     "subtitle": "be, go, have, do, take, make, get, see, come, buy",
+     "cards": [
+      {
+       "es": "ser, estar",
+       "en": "be",
+       "forms": [
+        "be",
+        "was / were",
+        "been"
+       ],
+       "say": "be, was or were, been",
+       "note": null
+      },
+      {
+       "es": "ir",
+       "en": "go",
+       "forms": [
+        "go",
+        "went",
+        "gone"
+       ],
+       "say": "go, went, gone",
+       "note": null
+      },
+      {
+       "es": "tener",
+       "en": "have",
+       "forms": [
+        "have",
+        "had",
+        "had"
+       ],
+       "say": "have, had, had",
+       "note": null
+      },
+      {
+       "es": "hacer",
+       "en": "do",
+       "forms": [
+        "do",
+        "did",
+        "done"
+       ],
+       "say": "do, did, done",
+       "note": null
+      },
+      {
+       "es": "tomar, llevar",
+       "en": "take",
+       "forms": [
+        "take",
+        "took",
+        "taken"
+       ],
+       "say": "take, took, taken",
+       "note": null
+      },
+      {
+       "es": "hacer, fabricar",
+       "en": "make",
+       "forms": [
+        "make",
+        "made",
+        "made"
+       ],
+       "say": "make, made, made",
+       "note": null
+      },
+      {
+       "es": "conseguir, recibir",
+       "en": "get",
+       "forms": [
+        "get",
+        "got",
+        "gotten"
+       ],
+       "say": "get, got, gotten",
+       "note": null
+      },
+      {
+       "es": "ver",
+       "en": "see",
+       "forms": [
+        "see",
+        "saw",
+        "seen"
+       ],
+       "say": "see, saw, seen",
+       "note": null
+      },
+      {
+       "es": "venir",
+       "en": "come",
+       "forms": [
+        "come",
+        "came",
+        "come"
+       ],
+       "say": "come, came, come",
+       "note": null
+      },
+      {
+       "es": "comprar",
+       "en": "buy",
+       "forms": [
+        "buy",
+        "bought",
+        "bought"
+       ],
+       "say": "buy, bought, bought",
+       "note": null
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: be – ___ – been",
+       "options": [
+        "been",
+        "is / are",
+        "was / were"
+       ],
+       "answer": 2,
+       "explain": "be – was / were – been (ser, estar).",
+       "id": "pu-irr-1-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: go – ___ – gone",
+       "options": [
+        "went",
+        "gone",
+        "goed"
+       ],
+       "answer": 0,
+       "explain": "go – went – gone (ir).",
+       "id": "pu-irr-1-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: have – ___ – had",
+       "options": [
+        "haved",
+        "have",
+        "had"
+       ],
+       "answer": 2,
+       "explain": "have – had – had (tener).",
+       "id": "pu-irr-1-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: do – ___ – done",
+       "options": [
+        "did",
+        "done",
+        "doed"
+       ],
+       "answer": 0,
+       "explain": "do – did – done (hacer).",
+       "id": "pu-irr-1-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: They ___ a taxi to the hotel.",
+       "options": [
+        "took",
+        "taken",
+        "take"
+       ],
+       "answer": 0,
+       "explain": "take en pasado es «took» (tomar, llevar).",
+       "id": "pu-irr-1-5"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: My mom ___ tamales for Christmas.",
+       "options": [
+        "maked",
+        "make",
+        "made"
+       ],
+       "answer": 2,
+       "explain": "make en pasado es «made» (hacer, fabricar).",
+       "id": "pu-irr-1-6"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: I ___ a message from my boss.",
+       "options": [
+        "got",
+        "get",
+        "gotten"
+       ],
+       "answer": 0,
+       "explain": "get en pasado es «got» (conseguir, recibir).",
+       "id": "pu-irr-1-7"
+      },
+      {
+       "type": "choice",
+       "prompt": "«saw» es el pasado de…",
+       "options": [
+        "withdraw",
+        "see",
+        "stand"
+       ],
+       "answer": 1,
+       "explain": "see – saw – seen (ver).",
+       "id": "pu-irr-1-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "came",
+       "answer": "came",
+       "hint": "Pista: es el pasado de «come» (venir).",
+       "explain": "come – came – come.",
+       "id": "pu-irr-1-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "bought",
+       "answer": "bought",
+       "hint": "Pista: es el pasado de «buy» (comprar).",
+       "explain": "buy – bought – bought.",
+       "id": "pu-irr-1-10"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada verbo con su pasado",
+       "pairs": [
+        [
+         "be",
+         "were"
+        ],
+        [
+         "go",
+         "went"
+        ],
+        [
+         "have",
+         "had"
+        ],
+        [
+         "do",
+         "did"
+        ]
+       ],
+       "id": "pu-irr-1-11"
+      }
+     ]
+    },
+    {
+     "id": "pu-irr-2",
+     "title": "Tanda 2 · Los indispensables",
+     "subtitle": "bring, think, know, speak, write, read, find, give, eat, drink",
+     "cards": [
+      {
+       "es": "traer",
+       "en": "bring",
+       "forms": [
+        "bring",
+        "brought",
+        "brought"
+       ],
+       "say": "bring, brought, brought",
+       "note": null
+      },
+      {
+       "es": "pensar",
+       "en": "think",
+       "forms": [
+        "think",
+        "thought",
+        "thought"
+       ],
+       "say": "think, thought, thought",
+       "note": null
+      },
+      {
+       "es": "saber, conocer",
+       "en": "know",
+       "forms": [
+        "know",
+        "knew",
+        "known"
+       ],
+       "say": "know, knew, known",
+       "note": null
+      },
+      {
+       "es": "hablar",
+       "en": "speak",
+       "forms": [
+        "speak",
+        "spoke",
+        "spoken"
+       ],
+       "say": "speak, spoke, spoken",
+       "note": null
+      },
+      {
+       "es": "escribir",
+       "en": "write",
+       "forms": [
+        "write",
+        "wrote",
+        "written"
+       ],
+       "say": "write, wrote, written",
+       "note": null
+      },
+      {
+       "es": "leer",
+       "en": "read",
+       "forms": [
+        "read",
+        "read",
+        "read"
+       ],
+       "say": "read, read, read",
+       "note": "Se escribe igual, pero el pasado suena «red»."
+      },
+      {
+       "es": "encontrar",
+       "en": "find",
+       "forms": [
+        "find",
+        "found",
+        "found"
+       ],
+       "say": "find, found, found",
+       "note": null
+      },
+      {
+       "es": "dar",
+       "en": "give",
+       "forms": [
+        "give",
+        "gave",
+        "given"
+       ],
+       "say": "give, gave, given",
+       "note": null
+      },
+      {
+       "es": "comer",
+       "en": "eat",
+       "forms": [
+        "eat",
+        "ate",
+        "eaten"
+       ],
+       "say": "eat, ate, eaten",
+       "note": null
+      },
+      {
+       "es": "beber",
+       "en": "drink",
+       "forms": [
+        "drink",
+        "drank",
+        "drunk"
+       ],
+       "say": "drink, drank, drunk",
+       "note": null
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: bring – ___ – brought",
+       "options": [
+        "bringed",
+        "brought",
+        "bring"
+       ],
+       "answer": 1,
+       "explain": "bring – brought – brought (traer).",
+       "id": "pu-irr-2-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: think – ___ – thought",
+       "options": [
+        "thought",
+        "think",
+        "thinked"
+       ],
+       "answer": 0,
+       "explain": "think – thought – thought (pensar).",
+       "id": "pu-irr-2-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: know – ___ – known",
+       "options": [
+        "known",
+        "knowed",
+        "knew"
+       ],
+       "answer": 2,
+       "explain": "know – knew – known (saber, conocer).",
+       "id": "pu-irr-2-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: speak – ___ – spoken",
+       "options": [
+        "spoken",
+        "speaked",
+        "spoke"
+       ],
+       "answer": 2,
+       "explain": "speak – spoke – spoken (hablar).",
+       "id": "pu-irr-2-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: He ___ a review of the hotel.",
+       "options": [
+        "wrote",
+        "written",
+        "write"
+       ],
+       "answer": 0,
+       "explain": "write en pasado es «wrote» (escribir).",
+       "id": "pu-irr-2-5"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: I ___ the menu twice.",
+       "options": [
+        "readed",
+        "read",
+        "reads"
+       ],
+       "answer": 1,
+       "explain": "read en pasado es «read» (leer).",
+       "id": "pu-irr-2-6"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: We ___ a great restaurant downtown.",
+       "options": [
+        "found",
+        "finded",
+        "find"
+       ],
+       "answer": 0,
+       "explain": "find en pasado es «found» (encontrar).",
+       "id": "pu-irr-2-7"
+      },
+      {
+       "type": "choice",
+       "prompt": "«gave» es el pasado de…",
+       "options": [
+        "become",
+        "have",
+        "give"
+       ],
+       "answer": 2,
+       "explain": "give – gave – given (dar).",
+       "id": "pu-irr-2-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "ate",
+       "answer": "ate",
+       "hint": "Pista: es el pasado de «eat» (comer).",
+       "explain": "eat – ate – eaten.",
+       "id": "pu-irr-2-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "drank",
+       "answer": "drank",
+       "hint": "Pista: es el pasado de «drink» (beber).",
+       "explain": "drink – drank – drunk.",
+       "id": "pu-irr-2-10"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada verbo con su pasado",
+       "pairs": [
+        [
+         "bring",
+         "brought"
+        ],
+        [
+         "think",
+         "thought"
+        ],
+        [
+         "know",
+         "knew"
+        ],
+        [
+         "speak",
+         "spoke"
+        ]
+       ],
+       "id": "pu-irr-2-11"
+      }
+     ]
+    },
+    {
+     "id": "pu-irr-3",
+     "title": "Tanda 3 · Los indispensables",
+     "subtitle": "begin, understand, meet, leave, tell, say, put, feel, become, sleep",
+     "cards": [
+      {
+       "es": "empezar",
+       "en": "begin",
+       "forms": [
+        "begin",
+        "began",
+        "begun"
+       ],
+       "say": "begin, began, begun",
+       "note": null
+      },
+      {
+       "es": "entender",
+       "en": "understand",
+       "forms": [
+        "understand",
+        "understood",
+        "understood"
+       ],
+       "say": "understand, understood, understood",
+       "note": null
+      },
+      {
+       "es": "conocer, encontrarse con",
+       "en": "meet",
+       "forms": [
+        "meet",
+        "met",
+        "met"
+       ],
+       "say": "meet, met, met",
+       "note": null
+      },
+      {
+       "es": "salir, irse, dejar",
+       "en": "leave",
+       "forms": [
+        "leave",
+        "left",
+        "left"
+       ],
+       "say": "leave, left, left",
+       "note": null
+      },
+      {
+       "es": "decir, contar",
+       "en": "tell",
+       "forms": [
+        "tell",
+        "told",
+        "told"
+       ],
+       "say": "tell, told, told",
+       "note": null
+      },
+      {
+       "es": "decir",
+       "en": "say",
+       "forms": [
+        "say",
+        "said",
+        "said"
+       ],
+       "say": "say, said, said",
+       "note": null
+      },
+      {
+       "es": "poner",
+       "en": "put",
+       "forms": [
+        "put",
+        "put",
+        "put"
+       ],
+       "say": "put, put, put",
+       "note": null
+      },
+      {
+       "es": "sentir",
+       "en": "feel",
+       "forms": [
+        "feel",
+        "felt",
+        "felt"
+       ],
+       "say": "feel, felt, felt",
+       "note": null
+      },
+      {
+       "es": "convertirse en",
+       "en": "become",
+       "forms": [
+        "become",
+        "became",
+        "become"
+       ],
+       "say": "become, became, become",
+       "note": null
+      },
+      {
+       "es": "dormir",
+       "en": "sleep",
+       "forms": [
+        "sleep",
+        "slept",
+        "slept"
+       ],
+       "say": "sleep, slept, slept",
+       "note": null
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: begin – ___ – begun",
+       "options": [
+        "began",
+        "begun",
+        "begined"
+       ],
+       "answer": 0,
+       "explain": "begin – began – begun (empezar).",
+       "id": "pu-irr-3-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: understand – ___ – understood",
+       "options": [
+        "understood",
+        "understanded",
+        "understand"
+       ],
+       "answer": 0,
+       "explain": "understand – understood – understood (entender).",
+       "id": "pu-irr-3-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: meet – ___ – met",
+       "options": [
+        "met",
+        "meet",
+        "meeted"
+       ],
+       "answer": 0,
+       "explain": "meet – met – met (conocer, encontrarse con).",
+       "id": "pu-irr-3-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: leave – ___ – left",
+       "options": [
+        "leave",
+        "left",
+        "leaved"
+       ],
+       "answer": 1,
+       "explain": "leave – left – left (salir, irse, dejar).",
+       "id": "pu-irr-3-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: She ___ me a funny story.",
+       "options": [
+        "told",
+        "tell",
+        "telled"
+       ],
+       "answer": 0,
+       "explain": "tell en pasado es «told» (decir, contar).",
+       "id": "pu-irr-3-5"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: He ___ hello to everyone.",
+       "options": [
+        "say",
+        "said",
+        "sayed"
+       ],
+       "answer": 1,
+       "explain": "say en pasado es «said» (decir).",
+       "id": "pu-irr-3-6"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: I ___ my passport in the safe.",
+       "options": [
+        "put",
+        "puts",
+        "puted"
+       ],
+       "answer": 0,
+       "explain": "put en pasado es «put» (poner).",
+       "id": "pu-irr-3-7"
+      },
+      {
+       "type": "choice",
+       "prompt": "«felt» es el pasado de…",
+       "options": [
+        "feel",
+        "speak",
+        "give"
+       ],
+       "answer": 0,
+       "explain": "feel – felt – felt (sentir).",
+       "id": "pu-irr-3-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "became",
+       "answer": "became",
+       "hint": "Pista: es el pasado de «become» (convertirse en).",
+       "explain": "become – became – become.",
+       "id": "pu-irr-3-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "slept",
+       "answer": "slept",
+       "hint": "Pista: es el pasado de «sleep» (dormir).",
+       "explain": "sleep – slept – slept.",
+       "id": "pu-irr-3-10"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada verbo con su pasado",
+       "pairs": [
+        [
+         "begin",
+         "began"
+        ],
+        [
+         "understand",
+         "understood"
+        ],
+        [
+         "meet",
+         "met"
+        ],
+        [
+         "leave",
+         "left"
+        ]
+       ],
+       "id": "pu-irr-3-11"
+      }
+     ]
+    },
+    {
+     "id": "pu-irr-4",
+     "title": "Tanda 4 · Los más usados",
+     "subtitle": "pay, send, sit, stand, lose, run, swim, drive, ride, fly",
+     "cards": [
+      {
+       "es": "pagar",
+       "en": "pay",
+       "forms": [
+        "pay",
+        "paid",
+        "paid"
+       ],
+       "say": "pay, paid, paid",
+       "note": null
+      },
+      {
+       "es": "enviar",
+       "en": "send",
+       "forms": [
+        "send",
+        "sent",
+        "sent"
+       ],
+       "say": "send, sent, sent",
+       "note": null
+      },
+      {
+       "es": "sentarse",
+       "en": "sit",
+       "forms": [
+        "sit",
+        "sat",
+        "sat"
+       ],
+       "say": "sit, sat, sat",
+       "note": null
+      },
+      {
+       "es": "estar de pie",
+       "en": "stand",
+       "forms": [
+        "stand",
+        "stood",
+        "stood"
+       ],
+       "say": "stand, stood, stood",
+       "note": null
+      },
+      {
+       "es": "perder",
+       "en": "lose",
+       "forms": [
+        "lose",
+        "lost",
+        "lost"
+       ],
+       "say": "lose, lost, lost",
+       "note": null
+      },
+      {
+       "es": "correr",
+       "en": "run",
+       "forms": [
+        "run",
+        "ran",
+        "run"
+       ],
+       "say": "run, ran, run",
+       "note": null
+      },
+      {
+       "es": "nadar",
+       "en": "swim",
+       "forms": [
+        "swim",
+        "swam",
+        "swum"
+       ],
+       "say": "swim, swam, swum",
+       "note": null
+      },
+      {
+       "es": "manejar",
+       "en": "drive",
+       "forms": [
+        "drive",
+        "drove",
+        "driven"
+       ],
+       "say": "drive, drove, driven",
+       "note": null
+      },
+      {
+       "es": "andar en, montar",
+       "en": "ride",
+       "forms": [
+        "ride",
+        "rode",
+        "ridden"
+       ],
+       "say": "ride, rode, ridden",
+       "note": null
+      },
+      {
+       "es": "volar",
+       "en": "fly",
+       "forms": [
+        "fly",
+        "flew",
+        "flown"
+       ],
+       "say": "fly, flew, flown",
+       "note": null
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: pay – ___ – paid",
+       "options": [
+        "pay",
+        "paid",
+        "payed"
+       ],
+       "answer": 1,
+       "explain": "pay – paid – paid (pagar).",
+       "id": "pu-irr-4-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: send – ___ – sent",
+       "options": [
+        "sent",
+        "send",
+        "sended"
+       ],
+       "answer": 0,
+       "explain": "send – sent – sent (enviar).",
+       "id": "pu-irr-4-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: sit – sat – ___",
+       "options": [
+        "sited",
+        "siten",
+        "sat"
+       ],
+       "answer": 2,
+       "explain": "sit – sat – sat (sentarse).",
+       "id": "pu-irr-4-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: stand – stood – ___",
+       "options": [
+        "standed",
+        "stood",
+        "standen"
+       ],
+       "answer": 1,
+       "explain": "stand – stood – stood (estar de pie).",
+       "id": "pu-irr-4-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: I ___ my keys at the airport.",
+       "options": [
+        "lose",
+        "lost",
+        "losed"
+       ],
+       "answer": 1,
+       "explain": "lose en pasado es «lost» (perder).",
+       "id": "pu-irr-4-5"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: He ___ to catch the bus.",
+       "options": [
+        "ran",
+        "runed",
+        "run"
+       ],
+       "answer": 0,
+       "explain": "run en pasado es «ran» (correr).",
+       "id": "pu-irr-4-6"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: The kids ___ in the pool all afternoon.",
+       "options": [
+        "swam",
+        "swum",
+        "swim"
+       ],
+       "answer": 0,
+       "explain": "swim en pasado es «swam» (nadar).",
+       "id": "pu-irr-4-7"
+      },
+      {
+       "type": "choice",
+       "prompt": "«drove» es el pasado de…",
+       "options": [
+        "drive",
+        "swim",
+        "eat"
+       ],
+       "answer": 0,
+       "explain": "drive – drove – driven (manejar).",
+       "id": "pu-irr-4-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "rode",
+       "answer": "rode",
+       "hint": "Pista: es el pasado de «ride» (andar en, montar).",
+       "explain": "ride – rode – ridden.",
+       "id": "pu-irr-4-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "flew",
+       "answer": "flew",
+       "hint": "Pista: es el pasado de «fly» (volar).",
+       "explain": "fly – flew – flown.",
+       "id": "pu-irr-4-10"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada verbo con su pasado",
+       "pairs": [
+        [
+         "pay",
+         "paid"
+        ],
+        [
+         "send",
+         "sent"
+        ],
+        [
+         "sit",
+         "sat"
+        ],
+        [
+         "stand",
+         "stood"
+        ]
+       ],
+       "id": "pu-irr-4-11"
+      }
+     ]
+    },
+    {
+     "id": "pu-irr-5",
+     "title": "Tanda 5 · Los más usados",
+     "subtitle": "sell, teach, catch, forget, hear, hold, keep, build, break, choose",
+     "cards": [
+      {
+       "es": "vender",
+       "en": "sell",
+       "forms": [
+        "sell",
+        "sold",
+        "sold"
+       ],
+       "say": "sell, sold, sold",
+       "note": null
+      },
+      {
+       "es": "enseñar",
+       "en": "teach",
+       "forms": [
+        "teach",
+        "taught",
+        "taught"
+       ],
+       "say": "teach, taught, taught",
+       "note": null
+      },
+      {
+       "es": "atrapar",
+       "en": "catch",
+       "forms": [
+        "catch",
+        "caught",
+        "caught"
+       ],
+       "say": "catch, caught, caught",
+       "note": null
+      },
+      {
+       "es": "olvidar",
+       "en": "forget",
+       "forms": [
+        "forget",
+        "forgot",
+        "forgotten"
+       ],
+       "say": "forget, forgot, forgotten",
+       "note": null
+      },
+      {
+       "es": "oír",
+       "en": "hear",
+       "forms": [
+        "hear",
+        "heard",
+        "heard"
+       ],
+       "say": "hear, heard, heard",
+       "note": null
+      },
+      {
+       "es": "sostener",
+       "en": "hold",
+       "forms": [
+        "hold",
+        "held",
+        "held"
+       ],
+       "say": "hold, held, held",
+       "note": null
+      },
+      {
+       "es": "guardar, mantener",
+       "en": "keep",
+       "forms": [
+        "keep",
+        "kept",
+        "kept"
+       ],
+       "say": "keep, kept, kept",
+       "note": null
+      },
+      {
+       "es": "construir",
+       "en": "build",
+       "forms": [
+        "build",
+        "built",
+        "built"
+       ],
+       "say": "build, built, built",
+       "note": null
+      },
+      {
+       "es": "romper",
+       "en": "break",
+       "forms": [
+        "break",
+        "broke",
+        "broken"
+       ],
+       "say": "break, broke, broken",
+       "note": null
+      },
+      {
+       "es": "escoger",
+       "en": "choose",
+       "forms": [
+        "choose",
+        "chose",
+        "chosen"
+       ],
+       "say": "choose, chose, chosen",
+       "note": null
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: sell – ___ – sold",
+       "options": [
+        "sell",
+        "selled",
+        "sold"
+       ],
+       "answer": 2,
+       "explain": "sell – sold – sold (vender).",
+       "id": "pu-irr-5-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: teach – ___ – taught",
+       "options": [
+        "teached",
+        "taught",
+        "teach"
+       ],
+       "answer": 1,
+       "explain": "teach – taught – taught (enseñar).",
+       "id": "pu-irr-5-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: catch – caught – ___",
+       "options": [
+        "catchen",
+        "caught",
+        "catched"
+       ],
+       "answer": 1,
+       "explain": "catch – caught – caught (atrapar).",
+       "id": "pu-irr-5-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: forget – forgot – ___",
+       "options": [
+        "forgotten",
+        "forgot",
+        "forgeted"
+       ],
+       "answer": 0,
+       "explain": "forget – forgot – forgotten (olvidar).",
+       "id": "pu-irr-5-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: We ___ the monkeys in the morning.",
+       "options": [
+        "hear",
+        "heared",
+        "heard"
+       ],
+       "answer": 2,
+       "explain": "hear en pasado es «heard» (oír).",
+       "id": "pu-irr-5-5"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: She ___ the baby in her arms.",
+       "options": [
+        "hold",
+        "held",
+        "holded"
+       ],
+       "answer": 1,
+       "explain": "hold en pasado es «held» (sostener).",
+       "id": "pu-irr-5-6"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: He ___ the receipt.",
+       "options": [
+        "keeped",
+        "keep",
+        "kept"
+       ],
+       "answer": 2,
+       "explain": "keep en pasado es «kept» (guardar, mantener).",
+       "id": "pu-irr-5-7"
+      },
+      {
+       "type": "choice",
+       "prompt": "«built» es el pasado de…",
+       "options": [
+        "fight",
+        "build",
+        "fly"
+       ],
+       "answer": 1,
+       "explain": "build – built – built (construir).",
+       "id": "pu-irr-5-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "broke",
+       "answer": "broke",
+       "hint": "Pista: es el pasado de «break» (romper).",
+       "explain": "break – broke – broken.",
+       "id": "pu-irr-5-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "chose",
+       "answer": "chose",
+       "hint": "Pista: es el pasado de «choose» (escoger).",
+       "explain": "choose – chose – chosen.",
+       "id": "pu-irr-5-10"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada verbo con su pasado",
+       "pairs": [
+        [
+         "sell",
+         "sold"
+        ],
+        [
+         "teach",
+         "taught"
+        ],
+        [
+         "catch",
+         "caught"
+        ],
+        [
+         "forget",
+         "forgot"
+        ]
+       ],
+       "id": "pu-irr-5-11"
+      }
+     ]
+    },
+    {
+     "id": "pu-irr-6",
+     "title": "Tanda 6 · Los más usados",
+     "subtitle": "wear, win, spend, grow, draw, fall, cut, hit, let, set",
+     "cards": [
+      {
+       "es": "usar (ropa)",
+       "en": "wear",
+       "forms": [
+        "wear",
+        "wore",
+        "worn"
+       ],
+       "say": "wear, wore, worn",
+       "note": null
+      },
+      {
+       "es": "ganar",
+       "en": "win",
+       "forms": [
+        "win",
+        "won",
+        "won"
+       ],
+       "say": "win, won, won",
+       "note": null
+      },
+      {
+       "es": "gastar, pasar (tiempo)",
+       "en": "spend",
+       "forms": [
+        "spend",
+        "spent",
+        "spent"
+       ],
+       "say": "spend, spent, spent",
+       "note": null
+      },
+      {
+       "es": "crecer, cultivar",
+       "en": "grow",
+       "forms": [
+        "grow",
+        "grew",
+        "grown"
+       ],
+       "say": "grow, grew, grown",
+       "note": null
+      },
+      {
+       "es": "dibujar",
+       "en": "draw",
+       "forms": [
+        "draw",
+        "drew",
+        "drawn"
+       ],
+       "say": "draw, drew, drawn",
+       "note": null
+      },
+      {
+       "es": "caer",
+       "en": "fall",
+       "forms": [
+        "fall",
+        "fell",
+        "fallen"
+       ],
+       "say": "fall, fell, fallen",
+       "note": null
+      },
+      {
+       "es": "cortar",
+       "en": "cut",
+       "forms": [
+        "cut",
+        "cut",
+        "cut"
+       ],
+       "say": "cut, cut, cut",
+       "note": null
+      },
+      {
+       "es": "golpear",
+       "en": "hit",
+       "forms": [
+        "hit",
+        "hit",
+        "hit"
+       ],
+       "say": "hit, hit, hit",
+       "note": null
+      },
+      {
+       "es": "dejar, permitir",
+       "en": "let",
+       "forms": [
+        "let",
+        "let",
+        "let"
+       ],
+       "say": "let, let, let",
+       "note": null
+      },
+      {
+       "es": "poner, programar",
+       "en": "set",
+       "forms": [
+        "set",
+        "set",
+        "set"
+       ],
+       "say": "set, set, set",
+       "note": null
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: wear – ___ – worn",
+       "options": [
+        "weared",
+        "wore",
+        "worn"
+       ],
+       "answer": 1,
+       "explain": "wear – wore – worn (usar (ropa)).",
+       "id": "pu-irr-6-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: win – ___ – won",
+       "options": [
+        "won",
+        "wined",
+        "win"
+       ],
+       "answer": 0,
+       "explain": "win – won – won (ganar).",
+       "id": "pu-irr-6-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: spend – spent – ___",
+       "options": [
+        "spent",
+        "spenden",
+        "spended"
+       ],
+       "answer": 0,
+       "explain": "spend – spent – spent (gastar, pasar (tiempo)).",
+       "id": "pu-irr-6-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: grow – grew – ___",
+       "options": [
+        "grown",
+        "grew",
+        "growed"
+       ],
+       "answer": 0,
+       "explain": "grow – grew – grown (crecer, cultivar).",
+       "id": "pu-irr-6-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: The child ___ a toucan.",
+       "options": [
+        "draw",
+        "drawn",
+        "drew"
+       ],
+       "answer": 2,
+       "explain": "draw en pasado es «drew» (dibujar).",
+       "id": "pu-irr-6-5"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: A coconut ___ from the tree.",
+       "options": [
+        "fell",
+        "fallen",
+        "fall"
+       ],
+       "answer": 0,
+       "explain": "fall en pasado es «fell» (caer).",
+       "id": "pu-irr-6-6"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: She ___ the bread into pieces.",
+       "options": [
+        "cuted",
+        "cut",
+        "cuts"
+       ],
+       "answer": 1,
+       "explain": "cut en pasado es «cut» (cortar).",
+       "id": "pu-irr-6-7"
+      },
+      {
+       "type": "choice",
+       "prompt": "«hit» es el pasado de…",
+       "options": [
+        "let",
+        "feel",
+        "hit"
+       ],
+       "answer": 2,
+       "explain": "hit – hit – hit (golpear).",
+       "id": "pu-irr-6-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "let",
+       "answer": "let",
+       "hint": "Pista: es el pasado de «let» (dejar, permitir).",
+       "explain": "let – let – let.",
+       "id": "pu-irr-6-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "set",
+       "answer": "set",
+       "hint": "Pista: es el pasado de «set» (poner, programar).",
+       "explain": "set – set – set.",
+       "id": "pu-irr-6-10"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada verbo con su pasado",
+       "pairs": [
+        [
+         "wear",
+         "wore"
+        ],
+        [
+         "win",
+         "won"
+        ],
+        [
+         "spend",
+         "spent"
+        ],
+        [
+         "grow",
+         "grew"
+        ]
+       ],
+       "id": "pu-irr-6-11"
+      }
+     ]
+    },
+    {
+     "id": "pu-irr-7",
+     "title": "Tanda 7 · Los más usados",
+     "subtitle": "shut, hurt, cost, lend, lead, feed, fight, throw, show, sing",
+     "cards": [
+      {
+       "es": "cerrar",
+       "en": "shut",
+       "forms": [
+        "shut",
+        "shut",
+        "shut"
+       ],
+       "say": "shut, shut, shut",
+       "note": null
+      },
+      {
+       "es": "doler, lastimar",
+       "en": "hurt",
+       "forms": [
+        "hurt",
+        "hurt",
+        "hurt"
+       ],
+       "say": "hurt, hurt, hurt",
+       "note": null
+      },
+      {
+       "es": "costar",
+       "en": "cost",
+       "forms": [
+        "cost",
+        "cost",
+        "cost"
+       ],
+       "say": "cost, cost, cost",
+       "note": null
+      },
+      {
+       "es": "prestar",
+       "en": "lend",
+       "forms": [
+        "lend",
+        "lent",
+        "lent"
+       ],
+       "say": "lend, lent, lent",
+       "note": null
+      },
+      {
+       "es": "guiar, liderar",
+       "en": "lead",
+       "forms": [
+        "lead",
+        "led",
+        "led"
+       ],
+       "say": "lead, led, led",
+       "note": null
+      },
+      {
+       "es": "alimentar",
+       "en": "feed",
+       "forms": [
+        "feed",
+        "fed",
+        "fed"
+       ],
+       "say": "feed, fed, fed",
+       "note": null
+      },
+      {
+       "es": "pelear",
+       "en": "fight",
+       "forms": [
+        "fight",
+        "fought",
+        "fought"
+       ],
+       "say": "fight, fought, fought",
+       "note": null
+      },
+      {
+       "es": "lanzar, tirar",
+       "en": "throw",
+       "forms": [
+        "throw",
+        "threw",
+        "thrown"
+       ],
+       "say": "throw, threw, thrown",
+       "note": null
+      },
+      {
+       "es": "mostrar",
+       "en": "show",
+       "forms": [
+        "show",
+        "showed",
+        "shown"
+       ],
+       "say": "show, showed, shown",
+       "note": null
+      },
+      {
+       "es": "cantar",
+       "en": "sing",
+       "forms": [
+        "sing",
+        "sang",
+        "sung"
+       ],
+       "say": "sing, sang, sung",
+       "note": null
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: shut – ___ – shut",
+       "options": [
+        "shut",
+        "shuts",
+        "shuted"
+       ],
+       "answer": 0,
+       "explain": "shut – shut – shut (cerrar).",
+       "id": "pu-irr-7-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: hurt – ___ – hurt",
+       "options": [
+        "hurts",
+        "hurt",
+        "hurted"
+       ],
+       "answer": 1,
+       "explain": "hurt – hurt – hurt (doler, lastimar).",
+       "id": "pu-irr-7-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: cost – cost – ___",
+       "options": [
+        "costen",
+        "costed",
+        "cost"
+       ],
+       "answer": 2,
+       "explain": "cost – cost – cost (costar).",
+       "id": "pu-irr-7-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: lend – lent – ___",
+       "options": [
+        "lent",
+        "lended",
+        "lenden"
+       ],
+       "answer": 0,
+       "explain": "lend – lent – lent (prestar).",
+       "id": "pu-irr-7-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: Zeidy ___ the group to the waterfall.",
+       "options": [
+        "lead",
+        "leaded",
+        "led"
+       ],
+       "answer": 2,
+       "explain": "lead en pasado es «led» (guiar, liderar).",
+       "id": "pu-irr-7-5"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: We ___ the cat before we left.",
+       "options": [
+        "feed",
+        "fed",
+        "feeded"
+       ],
+       "answer": 1,
+       "explain": "feed en pasado es «fed» (alimentar).",
+       "id": "pu-irr-7-6"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: The two brothers ___ about the TV.",
+       "options": [
+        "fought",
+        "fight",
+        "fighted"
+       ],
+       "answer": 0,
+       "explain": "fight en pasado es «fought» (pelear).",
+       "id": "pu-irr-7-7"
+      },
+      {
+       "type": "choice",
+       "prompt": "«threw» es el pasado de…",
+       "options": [
+        "throw",
+        "forgive",
+        "hear"
+       ],
+       "answer": 0,
+       "explain": "throw – threw – thrown (lanzar, tirar).",
+       "id": "pu-irr-7-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "showed",
+       "answer": "showed",
+       "hint": "Pista: es el pasado de «show» (mostrar).",
+       "explain": "show – showed – shown.",
+       "id": "pu-irr-7-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "sang",
+       "answer": "sang",
+       "hint": "Pista: es el pasado de «sing» (cantar).",
+       "explain": "sing – sang – sung.",
+       "id": "pu-irr-7-10"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada verbo con su pasado",
+       "pairs": [
+        [
+         "lend",
+         "lent"
+        ],
+        [
+         "lead",
+         "led"
+        ],
+        [
+         "feed",
+         "fed"
+        ],
+        [
+         "fight",
+         "fought"
+        ]
+       ],
+       "id": "pu-irr-7-11"
+      }
+     ]
+    },
+    {
+     "id": "pu-irr-8",
+     "title": "Tanda 8 · Los más usados",
+     "subtitle": "ring, wake, shake, steal, hide, bite, blow, dig, forgive, freeze",
+     "cards": [
+      {
+       "es": "sonar",
+       "en": "ring",
+       "forms": [
+        "ring",
+        "rang",
+        "rung"
+       ],
+       "say": "ring, rang, rung",
+       "note": null
+      },
+      {
+       "es": "despertar(se)",
+       "en": "wake",
+       "forms": [
+        "wake",
+        "woke",
+        "woken"
+       ],
+       "say": "wake, woke, woken",
+       "note": null
+      },
+      {
+       "es": "sacudir, estrechar",
+       "en": "shake",
+       "forms": [
+        "shake",
+        "shook",
+        "shaken"
+       ],
+       "say": "shake, shook, shaken",
+       "note": null
+      },
+      {
+       "es": "robar",
+       "en": "steal",
+       "forms": [
+        "steal",
+        "stole",
+        "stolen"
+       ],
+       "say": "steal, stole, stolen",
+       "note": null
+      },
+      {
+       "es": "esconder",
+       "en": "hide",
+       "forms": [
+        "hide",
+        "hid",
+        "hidden"
+       ],
+       "say": "hide, hid, hidden",
+       "note": null
+      },
+      {
+       "es": "morder, picar",
+       "en": "bite",
+       "forms": [
+        "bite",
+        "bit",
+        "bitten"
+       ],
+       "say": "bite, bit, bitten",
+       "note": null
+      },
+      {
+       "es": "soplar",
+       "en": "blow",
+       "forms": [
+        "blow",
+        "blew",
+        "blown"
+       ],
+       "say": "blow, blew, blown",
+       "note": null
+      },
+      {
+       "es": "cavar",
+       "en": "dig",
+       "forms": [
+        "dig",
+        "dug",
+        "dug"
+       ],
+       "say": "dig, dug, dug",
+       "note": null
+      },
+      {
+       "es": "perdonar",
+       "en": "forgive",
+       "forms": [
+        "forgive",
+        "forgave",
+        "forgiven"
+       ],
+       "say": "forgive, forgave, forgiven",
+       "note": null
+      },
+      {
+       "es": "congelar",
+       "en": "freeze",
+       "forms": [
+        "freeze",
+        "froze",
+        "frozen"
+       ],
+       "say": "freeze, froze, frozen",
+       "note": null
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: ring – ___ – rung",
+       "options": [
+        "rung",
+        "ringed",
+        "rang"
+       ],
+       "answer": 2,
+       "explain": "ring – rang – rung (sonar).",
+       "id": "pu-irr-8-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: wake – ___ – woken",
+       "options": [
+        "waked",
+        "woke",
+        "woken"
+       ],
+       "answer": 1,
+       "explain": "wake – woke – woken (despertar(se)).",
+       "id": "pu-irr-8-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: shake – shook – ___",
+       "options": [
+        "shaken",
+        "shaked",
+        "shook"
+       ],
+       "answer": 0,
+       "explain": "shake – shook – shaken (sacudir, estrechar).",
+       "id": "pu-irr-8-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: steal – stole – ___",
+       "options": [
+        "stealed",
+        "stolen",
+        "stole"
+       ],
+       "answer": 1,
+       "explain": "steal – stole – stolen (robar).",
+       "id": "pu-irr-8-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: The frog ___ under a leaf.",
+       "options": [
+        "hidden",
+        "hide",
+        "hid"
+       ],
+       "answer": 2,
+       "explain": "hide en pasado es «hid» (esconder).",
+       "id": "pu-irr-8-5"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: A mosquito ___ me last night.",
+       "options": [
+        "bit",
+        "bite",
+        "bitten"
+       ],
+       "answer": 0,
+       "explain": "bite en pasado es «bit» (morder, picar).",
+       "id": "pu-irr-8-6"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: The wind ___ very hard.",
+       "options": [
+        "blow",
+        "blown",
+        "blew"
+       ],
+       "answer": 2,
+       "explain": "blow en pasado es «blew» (soplar).",
+       "id": "pu-irr-8-7"
+      },
+      {
+       "type": "choice",
+       "prompt": "«dug» es el pasado de…",
+       "options": [
+        "burn",
+        "dig",
+        "come"
+       ],
+       "answer": 1,
+       "explain": "dig – dug – dug (cavar).",
+       "id": "pu-irr-8-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "forgave",
+       "answer": "forgave",
+       "hint": "Pista: es el pasado de «forgive» (perdonar).",
+       "explain": "forgive – forgave – forgiven.",
+       "id": "pu-irr-8-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "froze",
+       "answer": "froze",
+       "hint": "Pista: es el pasado de «freeze» (congelar).",
+       "explain": "freeze – froze – frozen.",
+       "id": "pu-irr-8-10"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada verbo con su pasado",
+       "pairs": [
+        [
+         "ring",
+         "rang"
+        ],
+        [
+         "wake",
+         "woke"
+        ],
+        [
+         "shake",
+         "shook"
+        ],
+        [
+         "steal",
+         "stole"
+        ]
+       ],
+       "id": "pu-irr-8-11"
+      }
+     ]
+    },
+    {
+     "id": "pu-irr-9",
+     "title": "Tanda 9 · Los más usados",
+     "subtitle": "hang, mean, bend, burn, deal, dream, seek, sweep, sink, stick",
+     "cards": [
+      {
+       "es": "colgar",
+       "en": "hang",
+       "forms": [
+        "hang",
+        "hung",
+        "hung"
+       ],
+       "say": "hang, hung, hung",
+       "note": null
+      },
+      {
+       "es": "querer decir",
+       "en": "mean",
+       "forms": [
+        "mean",
+        "meant",
+        "meant"
+       ],
+       "say": "mean, meant, meant",
+       "note": null
+      },
+      {
+       "es": "doblar(se)",
+       "en": "bend",
+       "forms": [
+        "bend",
+        "bent",
+        "bent"
+       ],
+       "say": "bend, bent, bent",
+       "note": null
+      },
+      {
+       "es": "quemar",
+       "en": "burn",
+       "forms": [
+        "burn",
+        "burned",
+        "burned"
+       ],
+       "say": "burn, burned, burned",
+       "note": null
+      },
+      {
+       "es": "encargarse de",
+       "en": "deal",
+       "forms": [
+        "deal",
+        "dealt",
+        "dealt"
+       ],
+       "say": "deal, dealt, dealt",
+       "note": null
+      },
+      {
+       "es": "soñar",
+       "en": "dream",
+       "forms": [
+        "dream",
+        "dreamed",
+        "dreamed"
+       ],
+       "say": "dream, dreamed, dreamed",
+       "note": null
+      },
+      {
+       "es": "buscar",
+       "en": "seek",
+       "forms": [
+        "seek",
+        "sought",
+        "sought"
+       ],
+       "say": "seek, sought, sought",
+       "note": null
+      },
+      {
+       "es": "barrer",
+       "en": "sweep",
+       "forms": [
+        "sweep",
+        "swept",
+        "swept"
+       ],
+       "say": "sweep, swept, swept",
+       "note": null
+      },
+      {
+       "es": "hundirse",
+       "en": "sink",
+       "forms": [
+        "sink",
+        "sank",
+        "sunk"
+       ],
+       "say": "sink, sank, sunk",
+       "note": null
+      },
+      {
+       "es": "pegar, atascarse",
+       "en": "stick",
+       "forms": [
+        "stick",
+        "stuck",
+        "stuck"
+       ],
+       "say": "stick, stuck, stuck",
+       "note": null
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: hang – ___ – hung",
+       "options": [
+        "hang",
+        "hanged",
+        "hung"
+       ],
+       "answer": 2,
+       "explain": "hang – hung – hung (colgar).",
+       "id": "pu-irr-9-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: mean – ___ – meant",
+       "options": [
+        "meant",
+        "meaned",
+        "mean"
+       ],
+       "answer": 0,
+       "explain": "mean – meant – meant (querer decir).",
+       "id": "pu-irr-9-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: bend – bent – ___",
+       "options": [
+        "bent",
+        "benden",
+        "bended"
+       ],
+       "answer": 0,
+       "explain": "bend – bent – bent (doblar(se)).",
+       "id": "pu-irr-9-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: burn – burned – ___",
+       "options": [
+        "burnen",
+        "burned",
+        "burning"
+       ],
+       "answer": 1,
+       "explain": "burn – burned – burned (quemar).",
+       "id": "pu-irr-9-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: The manager ___ with the problem.",
+       "options": [
+        "deal",
+        "dealed",
+        "dealt"
+       ],
+       "answer": 2,
+       "explain": "deal en pasado es «dealt» (encargarse de).",
+       "id": "pu-irr-9-5"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: I ___ about Costa Rica last night.",
+       "options": [
+        "dreamed",
+        "dreams",
+        "dream"
+       ],
+       "answer": 0,
+       "explain": "dream en pasado es «dreamed» (soñar).",
+       "id": "pu-irr-9-6"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: They ___ help from the park ranger.",
+       "options": [
+        "seek",
+        "sought",
+        "seeked"
+       ],
+       "answer": 1,
+       "explain": "seek en pasado es «sought» (buscar).",
+       "id": "pu-irr-9-7"
+      },
+      {
+       "type": "choice",
+       "prompt": "«swept» es el pasado de…",
+       "options": [
+        "sweep",
+        "read",
+        "speak"
+       ],
+       "answer": 0,
+       "explain": "sweep – swept – swept (barrer).",
+       "id": "pu-irr-9-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "sank",
+       "answer": "sank",
+       "hint": "Pista: es el pasado de «sink» (hundirse).",
+       "explain": "sink – sank – sunk.",
+       "id": "pu-irr-9-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "stuck",
+       "answer": "stuck",
+       "hint": "Pista: es el pasado de «stick» (pegar, atascarse).",
+       "explain": "stick – stuck – stuck.",
+       "id": "pu-irr-9-10"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada verbo con su pasado",
+       "pairs": [
+        [
+         "hang",
+         "hung"
+        ],
+        [
+         "mean",
+         "meant"
+        ],
+        [
+         "bend",
+         "bent"
+        ],
+        [
+         "burn",
+         "burned"
+        ]
+       ],
+       "id": "pu-irr-9-11"
+      }
+     ]
+    },
+    {
+     "id": "pu-irr-10",
+     "title": "Tanda 10 · Los más usados",
+     "subtitle": "swing, tear, spread, beat, strike, slide, split, withdraw, mistake, oversleep",
+     "cards": [
+      {
+       "es": "columpiarse",
+       "en": "swing",
+       "forms": [
+        "swing",
+        "swung",
+        "swung"
+       ],
+       "say": "swing, swung, swung",
+       "note": null
+      },
+      {
+       "es": "romper (tela, papel)",
+       "en": "tear",
+       "forms": [
+        "tear",
+        "tore",
+        "torn"
+       ],
+       "say": "tear, tore, torn",
+       "note": null
+      },
+      {
+       "es": "untar, extender",
+       "en": "spread",
+       "forms": [
+        "spread",
+        "spread",
+        "spread"
+       ],
+       "say": "spread, spread, spread",
+       "note": null
+      },
+      {
+       "es": "vencer",
+       "en": "beat",
+       "forms": [
+        "beat",
+        "beat",
+        "beaten"
+       ],
+       "say": "beat, beat, beaten",
+       "note": null
+      },
+      {
+       "es": "golpear, dar (la hora)",
+       "en": "strike",
+       "forms": [
+        "strike",
+        "struck",
+        "struck"
+       ],
+       "say": "strike, struck, struck",
+       "note": null
+      },
+      {
+       "es": "deslizarse",
+       "en": "slide",
+       "forms": [
+        "slide",
+        "slid",
+        "slid"
+       ],
+       "say": "slide, slid, slid",
+       "note": null
+      },
+      {
+       "es": "dividir",
+       "en": "split",
+       "forms": [
+        "split",
+        "split",
+        "split"
+       ],
+       "say": "split, split, split",
+       "note": null
+      },
+      {
+       "es": "retirar (dinero)",
+       "en": "withdraw",
+       "forms": [
+        "withdraw",
+        "withdrew",
+        "withdrawn"
+       ],
+       "say": "withdraw, withdrew, withdrawn",
+       "note": null
+      },
+      {
+       "es": "confundir",
+       "en": "mistake",
+       "forms": [
+        "mistake",
+        "mistook",
+        "mistaken"
+       ],
+       "say": "mistake, mistook, mistaken",
+       "note": null
+      },
+      {
+       "es": "quedarse dormido",
+       "en": "oversleep",
+       "forms": [
+        "oversleep",
+        "overslept",
+        "overslept"
+       ],
+       "say": "oversleep, overslept, overslept",
+       "note": null
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: swing – ___ – swung",
+       "options": [
+        "swung",
+        "swing",
+        "swinged"
+       ],
+       "answer": 0,
+       "explain": "swing – swung – swung (columpiarse).",
+       "id": "pu-irr-10-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: tear – ___ – torn",
+       "options": [
+        "torn",
+        "tore",
+        "teared"
+       ],
+       "answer": 1,
+       "explain": "tear – tore – torn (romper (tela, papel)).",
+       "id": "pu-irr-10-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: spread – spread – ___",
+       "options": [
+        "spreaded",
+        "spreaden",
+        "spread"
+       ],
+       "answer": 2,
+       "explain": "spread – spread – spread (untar, extender).",
+       "id": "pu-irr-10-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá las tres formas: beat – beat – ___",
+       "options": [
+        "beated",
+        "beat",
+        "beaten"
+       ],
+       "answer": 2,
+       "explain": "beat – beat – beaten (vencer).",
+       "id": "pu-irr-10-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: The clock ___ twelve.",
+       "options": [
+        "struck",
+        "striked",
+        "strike"
+       ],
+       "answer": 0,
+       "explain": "strike en pasado es «struck» (golpear, dar (la hora)).",
+       "id": "pu-irr-10-5"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: The kids ___ down the water slide.",
+       "options": [
+        "slided",
+        "slide",
+        "slid"
+       ],
+       "answer": 2,
+       "explain": "slide en pasado es «slid» (deslizarse).",
+       "id": "pu-irr-10-6"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: We ___ the bill between four people.",
+       "options": [
+        "splited",
+        "split",
+        "splits"
+       ],
+       "answer": 1,
+       "explain": "split en pasado es «split» (dividir).",
+       "id": "pu-irr-10-7"
+      },
+      {
+       "type": "choice",
+       "prompt": "«withdrew» es el pasado de…",
+       "options": [
+        "shake",
+        "take",
+        "withdraw"
+       ],
+       "answer": 2,
+       "explain": "withdraw – withdrew – withdrawn (retirar (dinero)).",
+       "id": "pu-irr-10-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "mistook",
+       "answer": "mistook",
+       "hint": "Pista: es el pasado de «mistake» (confundir).",
+       "explain": "mistake – mistook – mistaken.",
+       "id": "pu-irr-10-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "overslept",
+       "answer": "overslept",
+       "hint": "Pista: es el pasado de «oversleep» (quedarse dormido).",
+       "explain": "oversleep – overslept – overslept.",
+       "id": "pu-irr-10-10"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada verbo con su pasado",
+       "pairs": [
+        [
+         "swing",
+         "swung"
+        ],
+        [
+         "tear",
+         "tore"
+        ],
+        [
+         "strike",
+         "struck"
+        ],
+        [
+         "slide",
+         "slid"
+        ]
+       ],
+       "id": "pu-irr-10-11"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "regulares",
+   "icon": "✅",
+   "name": "Verbos regulares",
+   "desc": "El pasado con -ed y cómo suena: /t/ en walked, /d/ en played, /ɪd/ en visited.",
+   "batches": [
+    {
+     "id": "pu-reg-1",
+     "title": "Tanda 1",
+     "subtitle": "walk, play, visit, work, call, want, cook, clean, need, help",
+     "cards": [
+      {
+       "es": "caminar",
+       "en": "walk",
+       "forms": [
+        "walk",
+        "walked",
+        "walked"
+       ],
+       "say": "walk, walked",
+       "note": "La -ed suena /t/"
+      },
+      {
+       "es": "jugar, tocar",
+       "en": "play",
+       "forms": [
+        "play",
+        "played",
+        "played"
+       ],
+       "say": "play, played",
+       "note": "La -ed suena /d/"
+      },
+      {
+       "es": "visitar",
+       "en": "visit",
+       "forms": [
+        "visit",
+        "visited",
+        "visited"
+       ],
+       "say": "visit, visited",
+       "note": "La -ed suena /ɪd/"
+      },
+      {
+       "es": "trabajar",
+       "en": "work",
+       "forms": [
+        "work",
+        "worked",
+        "worked"
+       ],
+       "say": "work, worked",
+       "note": "La -ed suena /t/"
+      },
+      {
+       "es": "llamar",
+       "en": "call",
+       "forms": [
+        "call",
+        "called",
+        "called"
+       ],
+       "say": "call, called",
+       "note": "La -ed suena /d/"
+      },
+      {
+       "es": "querer",
+       "en": "want",
+       "forms": [
+        "want",
+        "wanted",
+        "wanted"
+       ],
+       "say": "want, wanted",
+       "note": "La -ed suena /ɪd/"
+      },
+      {
+       "es": "cocinar",
+       "en": "cook",
+       "forms": [
+        "cook",
+        "cooked",
+        "cooked"
+       ],
+       "say": "cook, cooked",
+       "note": "La -ed suena /t/"
+      },
+      {
+       "es": "limpiar",
+       "en": "clean",
+       "forms": [
+        "clean",
+        "cleaned",
+        "cleaned"
+       ],
+       "say": "clean, cleaned",
+       "note": "La -ed suena /d/"
+      },
+      {
+       "es": "necesitar",
+       "en": "need",
+       "forms": [
+        "need",
+        "needed",
+        "needed"
+       ],
+       "say": "need, needed",
+       "note": "La -ed suena /ɪd/"
+      },
+      {
+       "es": "ayudar",
+       "en": "help",
+       "forms": [
+        "help",
+        "helped",
+        "helped"
+       ],
+       "say": "help, helped",
+       "note": "La -ed suena /t/"
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Cómo suena la -ed de «walked»?",
+       "options": [
+        "/ɪd/",
+        "/d/",
+        "/t/"
+       ],
+       "answer": 2,
+       "explain": "«walked» termina en /t/: después de sonidos sordos (p, k, s, sh, ch) la -ed suena /t/.",
+       "id": "pu-reg-1-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo suena la -ed de «played»?",
+       "options": [
+        "/ɪd/",
+        "/t/",
+        "/d/"
+       ],
+       "answer": 2,
+       "explain": "«played» termina en /d/: después de vocales y sonidos sonoros la -ed suena /d/.",
+       "id": "pu-reg-1-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo suena la -ed de «visited»?",
+       "options": [
+        "/ɪd/",
+        "/d/",
+        "/t/"
+       ],
+       "answer": 0,
+       "explain": "«visited» termina en /ɪd/: si el verbo termina en t o d, se agrega una sílaba: /ɪd/.",
+       "id": "pu-reg-1-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo suena la -ed de «worked»?",
+       "options": [
+        "/d/",
+        "/ɪd/",
+        "/t/"
+       ],
+       "answer": 2,
+       "explain": "«worked» termina en /t/: después de sonidos sordos (p, k, s, sh, ch) la -ed suena /t/.",
+       "id": "pu-reg-1-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: She ___ the front desk.",
+       "options": [
+        "call",
+        "called",
+        "calling"
+       ],
+       "answer": 1,
+       "explain": "call en pasado es «called» (llamar).",
+       "id": "pu-reg-1-5"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: He ___ a room with a view.",
+       "options": [
+        "wanted",
+        "want",
+        "wanting"
+       ],
+       "answer": 0,
+       "explain": "want en pasado es «wanted» (querer).",
+       "id": "pu-reg-1-6"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: My grandmother ___ olla de carne.",
+       "options": [
+        "cooked",
+        "cook",
+        "cooking"
+       ],
+       "answer": 0,
+       "explain": "cook en pasado es «cooked» (cocinar).",
+       "id": "pu-reg-1-7"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "clean",
+        "cleaned",
+        "cleans"
+       ],
+       "answer": 1,
+       "explain": "Dijo «cleaned», el pasado de clean.",
+       "say": "cleaned",
+       "id": "pu-reg-1-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "needed",
+       "answer": "needed",
+       "hint": "Pista: es el pasado de «need» (necesitar).",
+       "explain": "Regular: need → needed.",
+       "id": "pu-reg-1-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "helped",
+       "answer": "helped",
+       "hint": "Pista: es el pasado de «help» (ayudar).",
+       "explain": "Regular: help → helped.",
+       "id": "pu-reg-1-10"
+      }
+     ]
+    },
+    {
+     "id": "pu-reg-2",
+     "title": "Tanda 2",
+     "subtitle": "open, wait, watch, travel, start, wash, live, rent, stop, listen",
+     "cards": [
+      {
+       "es": "abrir",
+       "en": "open",
+       "forms": [
+        "open",
+        "opened",
+        "opened"
+       ],
+       "say": "open, opened",
+       "note": "La -ed suena /d/"
+      },
+      {
+       "es": "esperar",
+       "en": "wait",
+       "forms": [
+        "wait",
+        "waited",
+        "waited"
+       ],
+       "say": "wait, waited",
+       "note": "La -ed suena /ɪd/"
+      },
+      {
+       "es": "mirar",
+       "en": "watch",
+       "forms": [
+        "watch",
+        "watched",
+        "watched"
+       ],
+       "say": "watch, watched",
+       "note": "La -ed suena /t/"
+      },
+      {
+       "es": "viajar",
+       "en": "travel",
+       "forms": [
+        "travel",
+        "traveled",
+        "traveled"
+       ],
+       "say": "travel, traveled",
+       "note": "La -ed suena /d/"
+      },
+      {
+       "es": "empezar",
+       "en": "start",
+       "forms": [
+        "start",
+        "started",
+        "started"
+       ],
+       "say": "start, started",
+       "note": "La -ed suena /ɪd/"
+      },
+      {
+       "es": "lavar",
+       "en": "wash",
+       "forms": [
+        "wash",
+        "washed",
+        "washed"
+       ],
+       "say": "wash, washed",
+       "note": "La -ed suena /t/"
+      },
+      {
+       "es": "vivir",
+       "en": "live",
+       "forms": [
+        "live",
+        "lived",
+        "lived"
+       ],
+       "say": "live, lived",
+       "note": "La -ed suena /d/"
+      },
+      {
+       "es": "alquilar",
+       "en": "rent",
+       "forms": [
+        "rent",
+        "rented",
+        "rented"
+       ],
+       "say": "rent, rented",
+       "note": "La -ed suena /ɪd/"
+      },
+      {
+       "es": "parar",
+       "en": "stop",
+       "forms": [
+        "stop",
+        "stopped",
+        "stopped"
+       ],
+       "say": "stop, stopped",
+       "note": "La -ed suena /t/"
+      },
+      {
+       "es": "escuchar",
+       "en": "listen",
+       "forms": [
+        "listen",
+        "listened",
+        "listened"
+       ],
+       "say": "listen, listened",
+       "note": "La -ed suena /d/"
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Cómo suena la -ed de «opened»?",
+       "options": [
+        "/t/",
+        "/ɪd/",
+        "/d/"
+       ],
+       "answer": 2,
+       "explain": "«opened» termina en /d/: después de vocales y sonidos sonoros la -ed suena /d/.",
+       "id": "pu-reg-2-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo suena la -ed de «waited»?",
+       "options": [
+        "/t/",
+        "/ɪd/",
+        "/d/"
+       ],
+       "answer": 1,
+       "explain": "«waited» termina en /ɪd/: si el verbo termina en t o d, se agrega una sílaba: /ɪd/.",
+       "id": "pu-reg-2-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo suena la -ed de «watched»?",
+       "options": [
+        "/d/",
+        "/ɪd/",
+        "/t/"
+       ],
+       "answer": 2,
+       "explain": "«watched» termina en /t/: después de sonidos sordos (p, k, s, sh, ch) la -ed suena /t/.",
+       "id": "pu-reg-2-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo suena la -ed de «traveled»?",
+       "options": [
+        "/d/",
+        "/ɪd/",
+        "/t/"
+       ],
+       "answer": 0,
+       "explain": "«traveled» termina en /d/: después de vocales y sonidos sonoros la -ed suena /d/.",
+       "id": "pu-reg-2-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: The class ___ at seven.",
+       "options": [
+        "started",
+        "start",
+        "starting"
+       ],
+       "answer": 0,
+       "explain": "start en pasado es «started» (empezar).",
+       "id": "pu-reg-2-5"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: I ___ the dishes after dinner.",
+       "options": [
+        "washing",
+        "wash",
+        "washed"
+       ],
+       "answer": 2,
+       "explain": "wash en pasado es «washed» (lavar).",
+       "id": "pu-reg-2-6"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: We ___ in Cartago for ten years.",
+       "options": [
+        "lived",
+        "live",
+        "liveing"
+       ],
+       "answer": 0,
+       "explain": "live en pasado es «lived» (vivir).",
+       "id": "pu-reg-2-7"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "rent",
+        "rented",
+        "rents"
+       ],
+       "answer": 1,
+       "explain": "Dijo «rented», el pasado de rent.",
+       "say": "rented",
+       "id": "pu-reg-2-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "stopped",
+       "answer": "stopped",
+       "hint": "Pista: es el pasado de «stop» (parar).",
+       "explain": "Regular: stop → stopped.",
+       "id": "pu-reg-2-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "listened",
+       "answer": "listened",
+       "hint": "Pista: es el pasado de «listen» (escuchar).",
+       "explain": "Regular: listen → listened.",
+       "id": "pu-reg-2-10"
+      }
+     ]
+    },
+    {
+     "id": "pu-reg-3",
+     "title": "Tanda 3",
+     "subtitle": "decide, dance, rain, invite, like, stay, paint, ask, enjoy, count",
+     "cards": [
+      {
+       "es": "decidir",
+       "en": "decide",
+       "forms": [
+        "decide",
+        "decided",
+        "decided"
+       ],
+       "say": "decide, decided",
+       "note": "La -ed suena /ɪd/"
+      },
+      {
+       "es": "bailar",
+       "en": "dance",
+       "forms": [
+        "dance",
+        "danced",
+        "danced"
+       ],
+       "say": "dance, danced",
+       "note": "La -ed suena /t/"
+      },
+      {
+       "es": "llover",
+       "en": "rain",
+       "forms": [
+        "rain",
+        "rained",
+        "rained"
+       ],
+       "say": "rain, rained",
+       "note": "La -ed suena /d/"
+      },
+      {
+       "es": "invitar",
+       "en": "invite",
+       "forms": [
+        "invite",
+        "invited",
+        "invited"
+       ],
+       "say": "invite, invited",
+       "note": "La -ed suena /ɪd/"
+      },
+      {
+       "es": "gustar",
+       "en": "like",
+       "forms": [
+        "like",
+        "liked",
+        "liked"
+       ],
+       "say": "like, liked",
+       "note": "La -ed suena /t/"
+      },
+      {
+       "es": "quedarse",
+       "en": "stay",
+       "forms": [
+        "stay",
+        "stayed",
+        "stayed"
+       ],
+       "say": "stay, stayed",
+       "note": "La -ed suena /d/"
+      },
+      {
+       "es": "pintar",
+       "en": "paint",
+       "forms": [
+        "paint",
+        "painted",
+        "painted"
+       ],
+       "say": "paint, painted",
+       "note": "La -ed suena /ɪd/"
+      },
+      {
+       "es": "preguntar",
+       "en": "ask",
+       "forms": [
+        "ask",
+        "asked",
+        "asked"
+       ],
+       "say": "ask, asked",
+       "note": "La -ed suena /t/"
+      },
+      {
+       "es": "disfrutar",
+       "en": "enjoy",
+       "forms": [
+        "enjoy",
+        "enjoyed",
+        "enjoyed"
+       ],
+       "say": "enjoy, enjoyed",
+       "note": "La -ed suena /d/"
+      },
+      {
+       "es": "contar (números)",
+       "en": "count",
+       "forms": [
+        "count",
+        "counted",
+        "counted"
+       ],
+       "say": "count, counted",
+       "note": "La -ed suena /ɪd/"
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Cómo suena la -ed de «decided»?",
+       "options": [
+        "/t/",
+        "/d/",
+        "/ɪd/"
+       ],
+       "answer": 2,
+       "explain": "«decided» termina en /ɪd/: si el verbo termina en t o d, se agrega una sílaba: /ɪd/.",
+       "id": "pu-reg-3-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo suena la -ed de «danced»?",
+       "options": [
+        "/ɪd/",
+        "/d/",
+        "/t/"
+       ],
+       "answer": 2,
+       "explain": "«danced» termina en /t/: después de sonidos sordos (p, k, s, sh, ch) la -ed suena /t/.",
+       "id": "pu-reg-3-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo suena la -ed de «rained»?",
+       "options": [
+        "/d/",
+        "/t/",
+        "/ɪd/"
+       ],
+       "answer": 0,
+       "explain": "«rained» termina en /d/: después de vocales y sonidos sonoros la -ed suena /d/.",
+       "id": "pu-reg-3-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo suena la -ed de «invited»?",
+       "options": [
+        "/ɪd/",
+        "/t/",
+        "/d/"
+       ],
+       "answer": 0,
+       "explain": "«invited» termina en /ɪd/: si el verbo termina en t o d, se agrega una sílaba: /ɪd/.",
+       "id": "pu-reg-3-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: The tourists ___ the coffee tour.",
+       "options": [
+        "likeing",
+        "liked",
+        "like"
+       ],
+       "answer": 1,
+       "explain": "like en pasado es «liked» (gustar).",
+       "id": "pu-reg-3-5"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: We ___ at a small hotel.",
+       "options": [
+        "staying",
+        "stayed",
+        "stay"
+       ],
+       "answer": 1,
+       "explain": "stay en pasado es «stayed» (quedarse).",
+       "id": "pu-reg-3-6"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá en pasado: The artist ___ a colorful oxcart.",
+       "options": [
+        "painting",
+        "paint",
+        "painted"
+       ],
+       "answer": 2,
+       "explain": "paint en pasado es «painted» (pintar).",
+       "id": "pu-reg-3-7"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "ask",
+        "asked",
+        "asks"
+       ],
+       "answer": 1,
+       "explain": "Dijo «asked», el pasado de ask.",
+       "say": "asked",
+       "id": "pu-reg-3-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "enjoyed",
+       "answer": "enjoyed",
+       "hint": "Pista: es el pasado de «enjoy» (disfrutar).",
+       "explain": "Regular: enjoy → enjoyed.",
+       "id": "pu-reg-3-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el verbo en pasado",
+       "say": "counted",
+       "answer": "counted",
+       "hint": "Pista: es el pasado de «count» (contar (números)).",
+       "explain": "Regular: count → counted.",
+       "id": "pu-reg-3-10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phrasal-a1",
+   "icon": "🔗",
+   "name": "Phrasal verbs básicos",
+   "desc": "wake up, turn on, look for, pick up… los de todos los días.",
+   "batches": [
+    {
+     "id": "pu-ph1-1",
+     "title": "Tanda 1",
+     "subtitle": "wake up, get up, turn on, turn off, look for, look after, pick up, sit down",
+     "cards": [
+      {
+       "es": "despertarse",
+       "en": "wake up",
+       "example": "I wake up at six every day.",
+       "say": "wake up. I wake up at six every day."
+      },
+      {
+       "es": "levantarse",
+       "en": "get up",
+       "example": "We get up early to see the birds.",
+       "say": "get up. We get up early to see the birds."
+      },
+      {
+       "es": "encender",
+       "en": "turn on",
+       "example": "Please turn on the lights.",
+       "say": "turn on. Please turn on the lights."
+      },
+      {
+       "es": "apagar",
+       "en": "turn off",
+       "example": "Turn off the AC when you leave.",
+       "say": "turn off. Turn off the AC when you leave."
+      },
+      {
+       "es": "buscar",
+       "en": "look for",
+       "example": "I'm looking for my passport.",
+       "say": "look for. I'm looking for my passport."
+      },
+      {
+       "es": "cuidar",
+       "en": "look after",
+       "example": "My sister looks after my dog.",
+       "say": "look after. My sister looks after my dog."
+      },
+      {
+       "es": "recoger",
+       "en": "pick up",
+       "example": "The driver will pick you up at eight.",
+       "say": "pick up. The driver will pick you up at eight."
+      },
+      {
+       "es": "sentarse",
+       "en": "sit down",
+       "example": "Please sit down and relax.",
+       "say": "sit down. Please sit down and relax."
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «wake up»?",
+       "options": [
+        "recoger",
+        "despertarse",
+        "buscar"
+       ],
+       "answer": 1,
+       "explain": "«wake up» significa despertarse.",
+       "id": "pu-ph1-1-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «get up»?",
+       "options": [
+        "averiguar",
+        "ponerse de pie",
+        "levantarse"
+       ],
+       "answer": 2,
+       "explain": "«get up» significa levantarse.",
+       "id": "pu-ph1-1-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «turn on»?",
+       "options": [
+        "despertarse",
+        "volver",
+        "encender"
+       ],
+       "answer": 2,
+       "explain": "«turn on» significa encender.",
+       "id": "pu-ph1-1-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá: Turn ___ the AC when you leave.",
+       "options": [
+        "off",
+        "with",
+        "over"
+       ],
+       "answer": 0,
+       "explain": "«turn off» (apagar).",
+       "id": "pu-ph1-1-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá: I'm looking ___ my passport.",
+       "options": [
+        "out",
+        "to",
+        "for"
+       ],
+       "answer": 2,
+       "explain": "«look for» (buscar).",
+       "id": "pu-ph1-1-5"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá: My sister looks ___ my dog.",
+       "options": [
+        "over",
+        "after",
+        "back"
+       ],
+       "answer": 1,
+       "explain": "«look after» (cuidar).",
+       "id": "pu-ph1-1-6"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada phrasal verb con su significado",
+       "pairs": [
+        [
+         "wake up",
+         "despertarse"
+        ],
+        [
+         "get up",
+         "levantarse"
+        ],
+        [
+         "turn on",
+         "encender"
+        ],
+        [
+         "turn off",
+         "apagar"
+        ]
+       ],
+       "id": "pu-ph1-1-7"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el phrasal verb",
+       "say": "sit down",
+       "answer": "sit down",
+       "hint": "Pista: significa «sentarse».",
+       "explain": "«sit down» = sentarse.",
+       "id": "pu-ph1-1-8"
+      }
+     ]
+    },
+    {
+     "id": "pu-ph1-2",
+     "title": "Tanda 2",
+     "subtitle": "stand up, go out, come back, find out, put on, take off, grow up",
+     "cards": [
+      {
+       "es": "ponerse de pie",
+       "en": "stand up",
+       "example": "Everyone stood up for the anthem.",
+       "say": "stand up. Everyone stood up for the anthem."
+      },
+      {
+       "es": "salir",
+       "en": "go out",
+       "example": "Do you want to go out tonight?",
+       "say": "go out. Do you want to go out tonight?"
+      },
+      {
+       "es": "volver",
+       "en": "come back",
+       "example": "We'll come back next year.",
+       "say": "come back. We'll come back next year."
+      },
+      {
+       "es": "averiguar",
+       "en": "find out",
+       "example": "I need to find out the bus schedule.",
+       "say": "find out. I need to find out the bus schedule."
+      },
+      {
+       "es": "ponerse (ropa)",
+       "en": "put on",
+       "example": "Put on your jacket. It's cold.",
+       "say": "put on. Put on your jacket. It's cold."
+      },
+      {
+       "es": "quitarse; despegar",
+       "en": "take off",
+       "example": "Take off your shoes, please.",
+       "say": "take off. Take off your shoes, please."
+      },
+      {
+       "es": "crecer (una persona)",
+       "en": "grow up",
+       "example": "I grew up in Cartago.",
+       "say": "grow up. I grew up in Cartago."
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «stand up»?",
+       "options": [
+        "ponerse de pie",
+        "salir",
+        "cuidar"
+       ],
+       "answer": 0,
+       "explain": "«stand up» significa ponerse de pie.",
+       "id": "pu-ph1-2-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «go out»?",
+       "options": [
+        "ponerse de pie",
+        "salir",
+        "crecer (una persona)"
+       ],
+       "answer": 1,
+       "explain": "«go out» significa salir.",
+       "id": "pu-ph1-2-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «come back»?",
+       "options": [
+        "volver",
+        "ponerse (ropa)",
+        "ponerse de pie"
+       ],
+       "answer": 0,
+       "explain": "«come back» significa volver.",
+       "id": "pu-ph1-2-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá: I need to find ___ the bus schedule.",
+       "options": [
+        "out",
+        "over",
+        "after"
+       ],
+       "answer": 0,
+       "explain": "«find out» (averiguar).",
+       "id": "pu-ph1-2-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá: Put ___ your jacket. It's cold.",
+       "options": [
+        "on",
+        "through",
+        "into"
+       ],
+       "answer": 0,
+       "explain": "«put on» (ponerse (ropa)).",
+       "id": "pu-ph1-2-5"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá: Take ___ your shoes, please.",
+       "options": [
+        "off",
+        "into",
+        "in"
+       ],
+       "answer": 0,
+       "explain": "«take off» (quitarse; despegar).",
+       "id": "pu-ph1-2-6"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada phrasal verb con su significado",
+       "pairs": [
+        [
+         "stand up",
+         "ponerse de pie"
+        ],
+        [
+         "go out",
+         "salir"
+        ],
+        [
+         "come back",
+         "volver"
+        ],
+        [
+         "find out",
+         "averiguar"
+        ]
+       ],
+       "id": "pu-ph1-2-7"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el phrasal verb",
+       "say": "grow up",
+       "answer": "grow up",
+       "hint": "Pista: significa «crecer (una persona)».",
+       "explain": "«grow up» = crecer (una persona).",
+       "id": "pu-ph1-2-8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phrasal-b1",
+   "icon": "🧩",
+   "name": "Phrasal verbs de trabajo (B1)",
+   "desc": "carry out, deal with, figure out… los que se usan en la oficina.",
+   "unlockZone": "guanacaste",
+   "lockedText": "Se abre al llegar al Acto 2 (sello de Guanacaste).",
+   "batches": [
+    {
+     "id": "pu-ph2-1",
+     "title": "Tanda 1",
+     "subtitle": "carry out, deal with, work out, give up, set up, take over, run out of, get along with",
+     "cards": [
+      {
+       "es": "llevar a cabo",
+       "en": "carry out",
+       "example": "We carried out the survey in March.",
+       "say": "carry out. We carried out the survey in March."
+      },
+      {
+       "es": "encargarse de",
+       "en": "deal with",
+       "example": "I'll deal with the problem personally.",
+       "say": "deal with. I'll deal with the problem personally."
+      },
+      {
+       "es": "resolver; hacer ejercicio",
+       "en": "work out",
+       "example": "Don't worry, we'll work it out.",
+       "say": "work out. Don't worry, we'll work it out."
+      },
+      {
+       "es": "rendirse, dejar",
+       "en": "give up",
+       "example": "Don't give up! You're almost there.",
+       "say": "give up. Don't give up! You're almost there."
+      },
+      {
+       "es": "instalar, organizar",
+       "en": "set up",
+       "example": "The technician set up the internet.",
+       "say": "set up. The technician set up the internet."
+      },
+      {
+       "es": "hacerse cargo",
+       "en": "take over",
+       "example": "She will take over the project next month.",
+       "say": "take over. She will take over the project next month."
+      },
+      {
+       "es": "quedarse sin",
+       "en": "run out of",
+       "example": "We ran out of coffee!",
+       "say": "run out of. We ran out of coffee!"
+      },
+      {
+       "es": "llevarse bien con",
+       "en": "get along with",
+       "example": "I get along with my neighbors.",
+       "say": "get along with. I get along with my neighbors."
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «carry out»?",
+       "options": [
+        "resolver; hacer ejercicio",
+        "llevar a cabo",
+        "hacerse cargo"
+       ],
+       "answer": 1,
+       "explain": "«carry out» significa llevar a cabo.",
+       "id": "pu-ph2-1-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «deal with»?",
+       "options": [
+        "encargarse de",
+        "rechazar; bajar (volumen)",
+        "revisar"
+       ],
+       "answer": 0,
+       "explain": "«deal with» significa encargarse de.",
+       "id": "pu-ph2-1-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «work out»?",
+       "options": [
+        "encargarse de",
+        "quedarse sin",
+        "resolver; hacer ejercicio"
+       ],
+       "answer": 2,
+       "explain": "«work out» significa resolver; hacer ejercicio.",
+       "id": "pu-ph2-1-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá: Don't give ___! You're almost there.",
+       "options": [
+        "to",
+        "of",
+        "up"
+       ],
+       "answer": 2,
+       "explain": "«give up» (rendirse, dejar).",
+       "id": "pu-ph2-1-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá: The technician set ___ the internet.",
+       "options": [
+        "up",
+        "on",
+        "off"
+       ],
+       "answer": 0,
+       "explain": "«set up» (instalar, organizar).",
+       "id": "pu-ph2-1-5"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá: She will take ___ the project next month.",
+       "options": [
+        "over",
+        "through",
+        "down"
+       ],
+       "answer": 0,
+       "explain": "«take over» (hacerse cargo).",
+       "id": "pu-ph2-1-6"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada phrasal verb con su significado",
+       "pairs": [
+        [
+         "carry out",
+         "llevar a cabo"
+        ],
+        [
+         "deal with",
+         "encargarse de"
+        ],
+        [
+         "work out",
+         "resolver; hacer ejercicio"
+        ],
+        [
+         "give up",
+         "rendirse, dejar"
+        ]
+       ],
+       "id": "pu-ph2-1-7"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el phrasal verb",
+       "say": "get along with",
+       "answer": "get along with",
+       "hint": "Pista: significa «llevarse bien con».",
+       "explain": "«get along with» = llevarse bien con.",
+       "id": "pu-ph2-1-8"
+      }
+     ]
+    },
+    {
+     "id": "pu-ph2-2",
+     "title": "Tanda 2",
+     "subtitle": "come up with, figure out, go through, look forward to, keep up with, turn down, look into",
+     "cards": [
+      {
+       "es": "proponer, inventar",
+       "en": "come up with",
+       "example": "She came up with a great idea.",
+       "say": "come up with. She came up with a great idea."
+      },
+      {
+       "es": "averiguar, entender",
+       "en": "figure out",
+       "example": "I can't figure out this map.",
+       "say": "figure out. I can't figure out this map."
+      },
+      {
+       "es": "revisar",
+       "en": "go through",
+       "example": "Let's go through the plan together.",
+       "say": "go through. Let's go through the plan together."
+      },
+      {
+       "es": "esperar con ilusión",
+       "en": "look forward to",
+       "example": "I look forward to meeting you.",
+       "say": "look forward to. I look forward to meeting you."
+      },
+      {
+       "es": "mantenerse al día con",
+       "en": "keep up with",
+       "example": "It's hard to keep up with the news.",
+       "say": "keep up with. It's hard to keep up with the news."
+      },
+      {
+       "es": "rechazar; bajar (volumen)",
+       "en": "turn down",
+       "example": "He turned down the job offer.",
+       "say": "turn down. He turned down the job offer."
+      },
+      {
+       "es": "investigar",
+       "en": "look into",
+       "example": "I'll look into it right away.",
+       "say": "look into. I'll look into it right away."
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «come up with»?",
+       "options": [
+        "proponer, inventar",
+        "instalar, organizar",
+        "averiguar, entender"
+       ],
+       "answer": 0,
+       "explain": "«come up with» significa proponer, inventar.",
+       "id": "pu-ph2-2-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «figure out»?",
+       "options": [
+        "averiguar, entender",
+        "llevar a cabo",
+        "resolver; hacer ejercicio"
+       ],
+       "answer": 0,
+       "explain": "«figure out» significa averiguar, entender.",
+       "id": "pu-ph2-2-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «go through»?",
+       "options": [
+        "instalar, organizar",
+        "revisar",
+        "mantenerse al día con"
+       ],
+       "answer": 1,
+       "explain": "«go through» significa revisar.",
+       "id": "pu-ph2-2-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá: I look forward ___ meeting you.",
+       "options": [
+        "away",
+        "on",
+        "to"
+       ],
+       "answer": 2,
+       "explain": "«look forward to» (esperar con ilusión).",
+       "id": "pu-ph2-2-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá: It's hard to keep up ___ the news.",
+       "options": [
+        "in",
+        "for",
+        "with"
+       ],
+       "answer": 2,
+       "explain": "«keep up with» (mantenerse al día con).",
+       "id": "pu-ph2-2-5"
+      },
+      {
+       "type": "choice",
+       "prompt": "Completá: He turned ___ the job offer.",
+       "options": [
+        "over",
+        "after",
+        "down"
+       ],
+       "answer": 2,
+       "explain": "«turn down» (rechazar; bajar (volumen)).",
+       "id": "pu-ph2-2-6"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada phrasal verb con su significado",
+       "pairs": [
+        [
+         "come up with",
+         "proponer, inventar"
+        ],
+        [
+         "figure out",
+         "averiguar, entender"
+        ],
+        [
+         "go through",
+         "revisar"
+        ],
+        [
+         "look forward to",
+         "esperar con ilusión"
+        ]
+       ],
+       "id": "pu-ph2-2-7"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí el phrasal verb",
+       "say": "look into",
+       "answer": "look into",
+       "hint": "Pista: significa «investigar».",
+       "explain": "«look into» = investigar.",
+       "id": "pu-ph2-2-8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vocabulario",
+   "icon": "🧺",
+   "name": "Vocabulario por temas",
+   "desc": "16 temas: familia, comida, ropa, clima, viajes, salud, compras y más.",
+   "free": true,
+   "batches": [
+    {
+     "id": "pu-voc-familia",
+     "title": "La familia",
+     "subtitle": "Nivel A1 · mother, father, sister, brother…",
+     "cards": [
+      {
+       "es": "madre",
+       "en": "mother",
+       "say": "mother"
+      },
+      {
+       "es": "padre",
+       "en": "father",
+       "say": "father"
+      },
+      {
+       "es": "hermana",
+       "en": "sister",
+       "say": "sister"
+      },
+      {
+       "es": "hermano",
+       "en": "brother",
+       "say": "brother"
+      },
+      {
+       "es": "abuela",
+       "en": "grandmother",
+       "say": "grandmother"
+      },
+      {
+       "es": "abuelo",
+       "en": "grandfather",
+       "say": "grandfather"
+      },
+      {
+       "es": "tía",
+       "en": "aunt",
+       "say": "aunt"
+      },
+      {
+       "es": "tío",
+       "en": "uncle",
+       "say": "uncle"
+      },
+      {
+       "es": "primo, prima",
+       "en": "cousin",
+       "say": "cousin"
+      },
+      {
+       "es": "hija",
+       "en": "daughter",
+       "say": "daughter"
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «madre» en inglés?",
+       "options": [
+        "brother",
+        "mother",
+        "daughter"
+       ],
+       "answer": 1,
+       "explain": "«madre» es «mother».",
+       "id": "pu-voc-familia-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «padre» en inglés?",
+       "options": [
+        "grandmother",
+        "father",
+        "cousin"
+       ],
+       "answer": 1,
+       "explain": "«padre» es «father».",
+       "id": "pu-voc-familia-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «hermana» en inglés?",
+       "options": [
+        "cousin",
+        "sister",
+        "grandfather"
+       ],
+       "answer": 1,
+       "explain": "«hermana» es «sister».",
+       "id": "pu-voc-familia-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «brother»?",
+       "options": [
+        "abuelo",
+        "madre",
+        "hermano"
+       ],
+       "answer": 2,
+       "explain": "«brother» es «hermano».",
+       "id": "pu-voc-familia-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «grandmother»?",
+       "options": [
+        "madre",
+        "abuela",
+        "hermano"
+       ],
+       "answer": 1,
+       "explain": "«grandmother» es «abuela».",
+       "id": "pu-voc-familia-5"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "sister",
+        "grandfather",
+        "aunt"
+       ],
+       "answer": 1,
+       "explain": "Dijo «grandfather» (abuelo).",
+       "say": "grandfather",
+       "id": "pu-voc-familia-6"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "aunt",
+        "sister",
+        "daughter"
+       ],
+       "answer": 0,
+       "explain": "Dijo «aunt» (tía).",
+       "say": "aunt",
+       "id": "pu-voc-familia-7"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada palabra con su significado",
+       "pairs": [
+        [
+         "aunt",
+         "tía"
+        ],
+        [
+         "uncle",
+         "tío"
+        ],
+        [
+         "cousin",
+         "primo, prima"
+        ],
+        [
+         "daughter",
+         "hija"
+        ]
+       ],
+       "id": "pu-voc-familia-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "uncle",
+       "answer": "uncle",
+       "hint": "Pista: significa «tío».",
+       "explain": "«tío» = uncle.",
+       "id": "pu-voc-familia-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "cousin",
+       "answer": "cousin",
+       "hint": "Pista: significa «primo, prima».",
+       "explain": "«primo, prima» = cousin.",
+       "id": "pu-voc-familia-10"
+      }
+     ],
+     "level": "A1"
+    },
+    {
+     "id": "pu-voc-colores",
+     "title": "Colores",
+     "subtitle": "Nivel A1 · red, blue, green, yellow…",
+     "cards": [
+      {
+       "es": "rojo",
+       "en": "red",
+       "say": "red"
+      },
+      {
+       "es": "azul",
+       "en": "blue",
+       "say": "blue"
+      },
+      {
+       "es": "verde",
+       "en": "green",
+       "say": "green"
+      },
+      {
+       "es": "amarillo",
+       "en": "yellow",
+       "say": "yellow"
+      },
+      {
+       "es": "negro",
+       "en": "black",
+       "say": "black"
+      },
+      {
+       "es": "blanco",
+       "en": "white",
+       "say": "white"
+      },
+      {
+       "es": "anaranjado",
+       "en": "orange",
+       "say": "orange"
+      },
+      {
+       "es": "morado",
+       "en": "purple",
+       "say": "purple"
+      },
+      {
+       "es": "rosado",
+       "en": "pink",
+       "say": "pink"
+      },
+      {
+       "es": "café (color)",
+       "en": "brown",
+       "say": "brown"
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «rojo» en inglés?",
+       "options": [
+        "black",
+        "red",
+        "green"
+       ],
+       "answer": 1,
+       "explain": "«rojo» es «red».",
+       "id": "pu-voc-colores-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «azul» en inglés?",
+       "options": [
+        "blue",
+        "purple",
+        "brown"
+       ],
+       "answer": 0,
+       "explain": "«azul» es «blue».",
+       "id": "pu-voc-colores-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «verde» en inglés?",
+       "options": [
+        "yellow",
+        "orange",
+        "green"
+       ],
+       "answer": 2,
+       "explain": "«verde» es «green».",
+       "id": "pu-voc-colores-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «yellow»?",
+       "options": [
+        "negro",
+        "amarillo",
+        "rojo"
+       ],
+       "answer": 1,
+       "explain": "«yellow» es «amarillo».",
+       "id": "pu-voc-colores-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «black»?",
+       "options": [
+        "negro",
+        "rosado",
+        "blanco"
+       ],
+       "answer": 0,
+       "explain": "«black» es «negro».",
+       "id": "pu-voc-colores-5"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "green",
+        "pink",
+        "white"
+       ],
+       "answer": 2,
+       "explain": "Dijo «white» (blanco).",
+       "say": "white",
+       "id": "pu-voc-colores-6"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "pink",
+        "red",
+        "orange"
+       ],
+       "answer": 2,
+       "explain": "Dijo «orange» (anaranjado).",
+       "say": "orange",
+       "id": "pu-voc-colores-7"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada palabra con su significado",
+       "pairs": [
+        [
+         "orange",
+         "anaranjado"
+        ],
+        [
+         "purple",
+         "morado"
+        ],
+        [
+         "pink",
+         "rosado"
+        ],
+        [
+         "brown",
+         "café (color)"
+        ]
+       ],
+       "id": "pu-voc-colores-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "purple",
+       "answer": "purple",
+       "hint": "Pista: significa «morado».",
+       "explain": "«morado» = purple.",
+       "id": "pu-voc-colores-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "pink",
+       "answer": "pink",
+       "hint": "Pista: significa «rosado».",
+       "explain": "«rosado» = pink.",
+       "id": "pu-voc-colores-10"
+      }
+     ],
+     "level": "A1"
+    },
+    {
+     "id": "pu-voc-comida",
+     "title": "Comida y bebida",
+     "subtitle": "Nivel A1 · bread, rice, beans, chicken…",
+     "cards": [
+      {
+       "es": "pan",
+       "en": "bread",
+       "say": "bread"
+      },
+      {
+       "es": "arroz",
+       "en": "rice",
+       "say": "rice"
+      },
+      {
+       "es": "frijoles",
+       "en": "beans",
+       "say": "beans"
+      },
+      {
+       "es": "pollo",
+       "en": "chicken",
+       "say": "chicken"
+      },
+      {
+       "es": "huevo",
+       "en": "egg",
+       "say": "egg"
+      },
+      {
+       "es": "queso",
+       "en": "cheese",
+       "say": "cheese"
+      },
+      {
+       "es": "agua",
+       "en": "water",
+       "say": "water"
+      },
+      {
+       "es": "jugo",
+       "en": "juice",
+       "say": "juice"
+      },
+      {
+       "es": "leche",
+       "en": "milk",
+       "say": "milk"
+      },
+      {
+       "es": "azúcar",
+       "en": "sugar",
+       "say": "sugar"
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «pan» en inglés?",
+       "options": [
+        "cheese",
+        "bread",
+        "water"
+       ],
+       "answer": 1,
+       "explain": "«pan» es «bread».",
+       "id": "pu-voc-comida-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «arroz» en inglés?",
+       "options": [
+        "water",
+        "sugar",
+        "rice"
+       ],
+       "answer": 2,
+       "explain": "«arroz» es «rice».",
+       "id": "pu-voc-comida-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «frijoles» en inglés?",
+       "options": [
+        "chicken",
+        "beans",
+        "juice"
+       ],
+       "answer": 1,
+       "explain": "«frijoles» es «beans».",
+       "id": "pu-voc-comida-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «chicken»?",
+       "options": [
+        "pollo",
+        "leche",
+        "arroz"
+       ],
+       "answer": 0,
+       "explain": "«chicken» es «pollo».",
+       "id": "pu-voc-comida-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «egg»?",
+       "options": [
+        "huevo",
+        "azúcar",
+        "frijoles"
+       ],
+       "answer": 0,
+       "explain": "«egg» es «huevo».",
+       "id": "pu-voc-comida-5"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "milk",
+        "cheese",
+        "rice"
+       ],
+       "answer": 1,
+       "explain": "Dijo «cheese» (queso).",
+       "say": "cheese",
+       "id": "pu-voc-comida-6"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "rice",
+        "water",
+        "milk"
+       ],
+       "answer": 1,
+       "explain": "Dijo «water» (agua).",
+       "say": "water",
+       "id": "pu-voc-comida-7"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada palabra con su significado",
+       "pairs": [
+        [
+         "water",
+         "agua"
+        ],
+        [
+         "juice",
+         "jugo"
+        ],
+        [
+         "milk",
+         "leche"
+        ],
+        [
+         "sugar",
+         "azúcar"
+        ]
+       ],
+       "id": "pu-voc-comida-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "juice",
+       "answer": "juice",
+       "hint": "Pista: significa «jugo».",
+       "explain": "«jugo» = juice.",
+       "id": "pu-voc-comida-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "milk",
+       "answer": "milk",
+       "hint": "Pista: significa «leche».",
+       "explain": "«leche» = milk.",
+       "id": "pu-voc-comida-10"
+      }
+     ],
+     "level": "A1"
+    },
+    {
+     "id": "pu-voc-cuerpo",
+     "title": "El cuerpo",
+     "subtitle": "Nivel A1 · head, hand, foot, eye…",
+     "cards": [
+      {
+       "es": "cabeza",
+       "en": "head",
+       "say": "head"
+      },
+      {
+       "es": "mano",
+       "en": "hand",
+       "say": "hand"
+      },
+      {
+       "es": "pie",
+       "en": "foot",
+       "say": "foot"
+      },
+      {
+       "es": "ojo",
+       "en": "eye",
+       "say": "eye"
+      },
+      {
+       "es": "boca",
+       "en": "mouth",
+       "say": "mouth"
+      },
+      {
+       "es": "oreja",
+       "en": "ear",
+       "say": "ear"
+      },
+      {
+       "es": "nariz",
+       "en": "nose",
+       "say": "nose"
+      },
+      {
+       "es": "brazo",
+       "en": "arm",
+       "say": "arm"
+      },
+      {
+       "es": "pierna",
+       "en": "leg",
+       "say": "leg"
+      },
+      {
+       "es": "espalda",
+       "en": "back",
+       "say": "back"
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «cabeza» en inglés?",
+       "options": [
+        "ear",
+        "arm",
+        "head"
+       ],
+       "answer": 2,
+       "explain": "«cabeza» es «head».",
+       "id": "pu-voc-cuerpo-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «mano» en inglés?",
+       "options": [
+        "nose",
+        "hand",
+        "back"
+       ],
+       "answer": 1,
+       "explain": "«mano» es «hand».",
+       "id": "pu-voc-cuerpo-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «pie» en inglés?",
+       "options": [
+        "foot",
+        "eye",
+        "nose"
+       ],
+       "answer": 0,
+       "explain": "«pie» es «foot».",
+       "id": "pu-voc-cuerpo-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «eye»?",
+       "options": [
+        "ojo",
+        "mano",
+        "oreja"
+       ],
+       "answer": 0,
+       "explain": "«eye» es «ojo».",
+       "id": "pu-voc-cuerpo-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «mouth»?",
+       "options": [
+        "boca",
+        "pierna",
+        "espalda"
+       ],
+       "answer": 0,
+       "explain": "«mouth» es «boca».",
+       "id": "pu-voc-cuerpo-5"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "ear",
+        "eye",
+        "nose"
+       ],
+       "answer": 0,
+       "explain": "Dijo «ear» (oreja).",
+       "say": "ear",
+       "id": "pu-voc-cuerpo-6"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "arm",
+        "leg",
+        "nose"
+       ],
+       "answer": 2,
+       "explain": "Dijo «nose» (nariz).",
+       "say": "nose",
+       "id": "pu-voc-cuerpo-7"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada palabra con su significado",
+       "pairs": [
+        [
+         "nose",
+         "nariz"
+        ],
+        [
+         "arm",
+         "brazo"
+        ],
+        [
+         "leg",
+         "pierna"
+        ],
+        [
+         "back",
+         "espalda"
+        ]
+       ],
+       "id": "pu-voc-cuerpo-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "arm",
+       "answer": "arm",
+       "hint": "Pista: significa «brazo».",
+       "explain": "«brazo» = arm.",
+       "id": "pu-voc-cuerpo-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "leg",
+       "answer": "leg",
+       "hint": "Pista: significa «pierna».",
+       "explain": "«pierna» = leg.",
+       "id": "pu-voc-cuerpo-10"
+      }
+     ],
+     "level": "A1"
+    },
+    {
+     "id": "pu-voc-ropa",
+     "title": "La ropa",
+     "subtitle": "Nivel A1 · shirt, pants, dress, shoes…",
+     "cards": [
+      {
+       "es": "camisa",
+       "en": "shirt",
+       "say": "shirt"
+      },
+      {
+       "es": "pantalón",
+       "en": "pants",
+       "say": "pants"
+      },
+      {
+       "es": "vestido",
+       "en": "dress",
+       "say": "dress"
+      },
+      {
+       "es": "zapatos",
+       "en": "shoes",
+       "say": "shoes"
+      },
+      {
+       "es": "sombrero, gorra",
+       "en": "hat",
+       "say": "hat"
+      },
+      {
+       "es": "chaqueta",
+       "en": "jacket",
+       "say": "jacket"
+      },
+      {
+       "es": "medias",
+       "en": "socks",
+       "say": "socks"
+      },
+      {
+       "es": "enagua, falda",
+       "en": "skirt",
+       "say": "skirt"
+      },
+      {
+       "es": "suéter",
+       "en": "sweater",
+       "say": "sweater"
+      },
+      {
+       "es": "faja, cinturón",
+       "en": "belt",
+       "say": "belt"
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «camisa» en inglés?",
+       "options": [
+        "shirt",
+        "shoes",
+        "socks"
+       ],
+       "answer": 0,
+       "explain": "«camisa» es «shirt».",
+       "id": "pu-voc-ropa-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «pantalón» en inglés?",
+       "options": [
+        "shirt",
+        "socks",
+        "pants"
+       ],
+       "answer": 2,
+       "explain": "«pantalón» es «pants».",
+       "id": "pu-voc-ropa-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «vestido» en inglés?",
+       "options": [
+        "dress",
+        "shirt",
+        "belt"
+       ],
+       "answer": 0,
+       "explain": "«vestido» es «dress».",
+       "id": "pu-voc-ropa-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «shoes»?",
+       "options": [
+        "chaqueta",
+        "zapatos",
+        "pantalón"
+       ],
+       "answer": 1,
+       "explain": "«shoes» es «zapatos».",
+       "id": "pu-voc-ropa-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «hat»?",
+       "options": [
+        "sombrero, gorra",
+        "camisa",
+        "faja, cinturón"
+       ],
+       "answer": 0,
+       "explain": "«hat» es «sombrero, gorra».",
+       "id": "pu-voc-ropa-5"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "skirt",
+        "pants",
+        "jacket"
+       ],
+       "answer": 2,
+       "explain": "Dijo «jacket» (chaqueta).",
+       "say": "jacket",
+       "id": "pu-voc-ropa-6"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "socks",
+        "jacket",
+        "skirt"
+       ],
+       "answer": 0,
+       "explain": "Dijo «socks» (medias).",
+       "say": "socks",
+       "id": "pu-voc-ropa-7"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada palabra con su significado",
+       "pairs": [
+        [
+         "socks",
+         "medias"
+        ],
+        [
+         "skirt",
+         "enagua, falda"
+        ],
+        [
+         "sweater",
+         "suéter"
+        ],
+        [
+         "belt",
+         "faja, cinturón"
+        ]
+       ],
+       "id": "pu-voc-ropa-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "skirt",
+       "answer": "skirt",
+       "hint": "Pista: significa «enagua, falda».",
+       "explain": "«enagua, falda» = skirt.",
+       "id": "pu-voc-ropa-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "sweater",
+       "answer": "sweater",
+       "hint": "Pista: significa «suéter».",
+       "explain": "«suéter» = sweater.",
+       "id": "pu-voc-ropa-10"
+      }
+     ],
+     "level": "A1"
+    },
+    {
+     "id": "pu-voc-casa",
+     "title": "La casa",
+     "subtitle": "Nivel A1 · kitchen, bedroom, bathroom, living room…",
+     "cards": [
+      {
+       "es": "cocina",
+       "en": "kitchen",
+       "say": "kitchen"
+      },
+      {
+       "es": "cuarto",
+       "en": "bedroom",
+       "say": "bedroom"
+      },
+      {
+       "es": "baño",
+       "en": "bathroom",
+       "say": "bathroom"
+      },
+      {
+       "es": "sala",
+       "en": "living room",
+       "say": "living room"
+      },
+      {
+       "es": "puerta",
+       "en": "door",
+       "say": "door"
+      },
+      {
+       "es": "ventana",
+       "en": "window",
+       "say": "window"
+      },
+      {
+       "es": "mesa",
+       "en": "table",
+       "say": "table"
+      },
+      {
+       "es": "silla",
+       "en": "chair",
+       "say": "chair"
+      },
+      {
+       "es": "cama",
+       "en": "bed",
+       "say": "bed"
+      },
+      {
+       "es": "techo",
+       "en": "roof",
+       "say": "roof"
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «cocina» en inglés?",
+       "options": [
+        "roof",
+        "chair",
+        "kitchen"
+       ],
+       "answer": 2,
+       "explain": "«cocina» es «kitchen».",
+       "id": "pu-voc-casa-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «cuarto» en inglés?",
+       "options": [
+        "door",
+        "living room",
+        "bedroom"
+       ],
+       "answer": 2,
+       "explain": "«cuarto» es «bedroom».",
+       "id": "pu-voc-casa-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «baño» en inglés?",
+       "options": [
+        "bathroom",
+        "table",
+        "bedroom"
+       ],
+       "answer": 0,
+       "explain": "«baño» es «bathroom».",
+       "id": "pu-voc-casa-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «living room»?",
+       "options": [
+        "techo",
+        "puerta",
+        "sala"
+       ],
+       "answer": 2,
+       "explain": "«living room» es «sala».",
+       "id": "pu-voc-casa-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «door»?",
+       "options": [
+        "cocina",
+        "sala",
+        "puerta"
+       ],
+       "answer": 2,
+       "explain": "«door» es «puerta».",
+       "id": "pu-voc-casa-5"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "door",
+        "window",
+        "bed"
+       ],
+       "answer": 1,
+       "explain": "Dijo «window» (ventana).",
+       "say": "window",
+       "id": "pu-voc-casa-6"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "table",
+        "bathroom",
+        "door"
+       ],
+       "answer": 0,
+       "explain": "Dijo «table» (mesa).",
+       "say": "table",
+       "id": "pu-voc-casa-7"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada palabra con su significado",
+       "pairs": [
+        [
+         "table",
+         "mesa"
+        ],
+        [
+         "chair",
+         "silla"
+        ],
+        [
+         "bed",
+         "cama"
+        ],
+        [
+         "roof",
+         "techo"
+        ]
+       ],
+       "id": "pu-voc-casa-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "chair",
+       "answer": "chair",
+       "hint": "Pista: significa «silla».",
+       "explain": "«silla» = chair.",
+       "id": "pu-voc-casa-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "bed",
+       "answer": "bed",
+       "hint": "Pista: significa «cama».",
+       "explain": "«cama» = bed.",
+       "id": "pu-voc-casa-10"
+      }
+     ],
+     "level": "A1"
+    },
+    {
+     "id": "pu-voc-clima",
+     "title": "El clima",
+     "subtitle": "Nivel A1 · sunny, rainy, cloudy, windy…",
+     "cards": [
+      {
+       "es": "soleado",
+       "en": "sunny",
+       "say": "sunny"
+      },
+      {
+       "es": "lluvioso",
+       "en": "rainy",
+       "say": "rainy"
+      },
+      {
+       "es": "nublado",
+       "en": "cloudy",
+       "say": "cloudy"
+      },
+      {
+       "es": "ventoso",
+       "en": "windy",
+       "say": "windy"
+      },
+      {
+       "es": "caliente, caluroso",
+       "en": "hot",
+       "say": "hot"
+      },
+      {
+       "es": "frío",
+       "en": "cold",
+       "say": "cold"
+      },
+      {
+       "es": "tormenta",
+       "en": "storm",
+       "say": "storm"
+      },
+      {
+       "es": "lluvia",
+       "en": "rain",
+       "say": "rain"
+      },
+      {
+       "es": "neblina",
+       "en": "fog",
+       "say": "fog"
+      },
+      {
+       "es": "arcoíris",
+       "en": "rainbow",
+       "say": "rainbow"
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «soleado» en inglés?",
+       "options": [
+        "cold",
+        "fog",
+        "sunny"
+       ],
+       "answer": 2,
+       "explain": "«soleado» es «sunny».",
+       "id": "pu-voc-clima-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «lluvioso» en inglés?",
+       "options": [
+        "storm",
+        "fog",
+        "rainy"
+       ],
+       "answer": 2,
+       "explain": "«lluvioso» es «rainy».",
+       "id": "pu-voc-clima-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «nublado» en inglés?",
+       "options": [
+        "sunny",
+        "cloudy",
+        "fog"
+       ],
+       "answer": 1,
+       "explain": "«nublado» es «cloudy».",
+       "id": "pu-voc-clima-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «windy»?",
+       "options": [
+        "nublado",
+        "lluvioso",
+        "ventoso"
+       ],
+       "answer": 2,
+       "explain": "«windy» es «ventoso».",
+       "id": "pu-voc-clima-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «hot»?",
+       "options": [
+        "nublado",
+        "caliente, caluroso",
+        "neblina"
+       ],
+       "answer": 1,
+       "explain": "«hot» es «caliente, caluroso».",
+       "id": "pu-voc-clima-5"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "sunny",
+        "rainy",
+        "cold"
+       ],
+       "answer": 2,
+       "explain": "Dijo «cold» (frío).",
+       "say": "cold",
+       "id": "pu-voc-clima-6"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "storm",
+        "rainy",
+        "cloudy"
+       ],
+       "answer": 0,
+       "explain": "Dijo «storm» (tormenta).",
+       "say": "storm",
+       "id": "pu-voc-clima-7"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada palabra con su significado",
+       "pairs": [
+        [
+         "storm",
+         "tormenta"
+        ],
+        [
+         "rain",
+         "lluvia"
+        ],
+        [
+         "fog",
+         "neblina"
+        ],
+        [
+         "rainbow",
+         "arcoíris"
+        ]
+       ],
+       "id": "pu-voc-clima-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "rain",
+       "answer": "rain",
+       "hint": "Pista: significa «lluvia».",
+       "explain": "«lluvia» = rain.",
+       "id": "pu-voc-clima-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "fog",
+       "answer": "fog",
+       "hint": "Pista: significa «neblina».",
+       "explain": "«neblina» = fog.",
+       "id": "pu-voc-clima-10"
+      }
+     ],
+     "level": "A1"
+    },
+    {
+     "id": "pu-voc-animales",
+     "title": "Animales",
+     "subtitle": "Nivel A1 · dog, cat, bird, horse…",
+     "cards": [
+      {
+       "es": "perro",
+       "en": "dog",
+       "say": "dog"
+      },
+      {
+       "es": "gato",
+       "en": "cat",
+       "say": "cat"
+      },
+      {
+       "es": "pájaro",
+       "en": "bird",
+       "say": "bird"
+      },
+      {
+       "es": "caballo",
+       "en": "horse",
+       "say": "horse"
+      },
+      {
+       "es": "vaca",
+       "en": "cow",
+       "say": "cow"
+      },
+      {
+       "es": "mono",
+       "en": "monkey",
+       "say": "monkey"
+      },
+      {
+       "es": "tortuga",
+       "en": "turtle",
+       "say": "turtle"
+      },
+      {
+       "es": "serpiente",
+       "en": "snake",
+       "say": "snake"
+      },
+      {
+       "es": "mariposa",
+       "en": "butterfly",
+       "say": "butterfly"
+      },
+      {
+       "es": "pez",
+       "en": "fish",
+       "say": "fish"
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «perro» en inglés?",
+       "options": [
+        "monkey",
+        "turtle",
+        "dog"
+       ],
+       "answer": 2,
+       "explain": "«perro» es «dog».",
+       "id": "pu-voc-animales-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «gato» en inglés?",
+       "options": [
+        "turtle",
+        "cow",
+        "cat"
+       ],
+       "answer": 2,
+       "explain": "«gato» es «cat».",
+       "id": "pu-voc-animales-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «pájaro» en inglés?",
+       "options": [
+        "bird",
+        "turtle",
+        "horse"
+       ],
+       "answer": 0,
+       "explain": "«pájaro» es «bird».",
+       "id": "pu-voc-animales-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «horse»?",
+       "options": [
+        "mono",
+        "caballo",
+        "perro"
+       ],
+       "answer": 1,
+       "explain": "«horse» es «caballo».",
+       "id": "pu-voc-animales-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «cow»?",
+       "options": [
+        "vaca",
+        "tortuga",
+        "pájaro"
+       ],
+       "answer": 0,
+       "explain": "«cow» es «vaca».",
+       "id": "pu-voc-animales-5"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "horse",
+        "monkey",
+        "butterfly"
+       ],
+       "answer": 1,
+       "explain": "Dijo «monkey» (mono).",
+       "say": "monkey",
+       "id": "pu-voc-animales-6"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "butterfly",
+        "snake",
+        "turtle"
+       ],
+       "answer": 2,
+       "explain": "Dijo «turtle» (tortuga).",
+       "say": "turtle",
+       "id": "pu-voc-animales-7"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada palabra con su significado",
+       "pairs": [
+        [
+         "turtle",
+         "tortuga"
+        ],
+        [
+         "snake",
+         "serpiente"
+        ],
+        [
+         "butterfly",
+         "mariposa"
+        ],
+        [
+         "fish",
+         "pez"
+        ]
+       ],
+       "id": "pu-voc-animales-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "snake",
+       "answer": "snake",
+       "hint": "Pista: significa «serpiente».",
+       "explain": "«serpiente» = snake.",
+       "id": "pu-voc-animales-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "butterfly",
+       "answer": "butterfly",
+       "hint": "Pista: significa «mariposa».",
+       "explain": "«mariposa» = butterfly.",
+       "id": "pu-voc-animales-10"
+      }
+     ],
+     "level": "A1"
+    },
+    {
+     "id": "pu-voc-trabajos",
+     "title": "Trabajos",
+     "subtitle": "Nivel A1 · teacher, doctor, nurse, driver…",
+     "cards": [
+      {
+       "es": "maestro, maestra",
+       "en": "teacher",
+       "say": "teacher"
+      },
+      {
+       "es": "doctor, doctora",
+       "en": "doctor",
+       "say": "doctor"
+      },
+      {
+       "es": "enfermero, enfermera",
+       "en": "nurse",
+       "say": "nurse"
+      },
+      {
+       "es": "chofer",
+       "en": "driver",
+       "say": "driver"
+      },
+      {
+       "es": "cocinero, cocinera",
+       "en": "cook",
+       "say": "cook"
+      },
+      {
+       "es": "agricultor",
+       "en": "farmer",
+       "say": "farmer"
+      },
+      {
+       "es": "salonero, mesero",
+       "en": "waiter",
+       "say": "waiter"
+      },
+      {
+       "es": "policía",
+       "en": "police officer",
+       "say": "police officer"
+      },
+      {
+       "es": "ingeniero",
+       "en": "engineer",
+       "say": "engineer"
+      },
+      {
+       "es": "abogado",
+       "en": "lawyer",
+       "say": "lawyer"
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «maestro, maestra» en inglés?",
+       "options": [
+        "farmer",
+        "teacher",
+        "police officer"
+       ],
+       "answer": 1,
+       "explain": "«maestro, maestra» es «teacher».",
+       "id": "pu-voc-trabajos-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «doctor, doctora» en inglés?",
+       "options": [
+        "waiter",
+        "doctor",
+        "engineer"
+       ],
+       "answer": 1,
+       "explain": "«doctor, doctora» es «doctor».",
+       "id": "pu-voc-trabajos-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «enfermero, enfermera» en inglés?",
+       "options": [
+        "teacher",
+        "nurse",
+        "lawyer"
+       ],
+       "answer": 1,
+       "explain": "«enfermero, enfermera» es «nurse».",
+       "id": "pu-voc-trabajos-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «driver»?",
+       "options": [
+        "policía",
+        "chofer",
+        "agricultor"
+       ],
+       "answer": 1,
+       "explain": "«driver» es «chofer».",
+       "id": "pu-voc-trabajos-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «cook»?",
+       "options": [
+        "cocinero, cocinera",
+        "ingeniero",
+        "abogado"
+       ],
+       "answer": 0,
+       "explain": "«cook» es «cocinero, cocinera».",
+       "id": "pu-voc-trabajos-5"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "lawyer",
+        "doctor",
+        "farmer"
+       ],
+       "answer": 2,
+       "explain": "Dijo «farmer» (agricultor).",
+       "say": "farmer",
+       "id": "pu-voc-trabajos-6"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "farmer",
+        "engineer",
+        "waiter"
+       ],
+       "answer": 2,
+       "explain": "Dijo «waiter» (salonero, mesero).",
+       "say": "waiter",
+       "id": "pu-voc-trabajos-7"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada palabra con su significado",
+       "pairs": [
+        [
+         "waiter",
+         "salonero, mesero"
+        ],
+        [
+         "police officer",
+         "policía"
+        ],
+        [
+         "engineer",
+         "ingeniero"
+        ],
+        [
+         "lawyer",
+         "abogado"
+        ]
+       ],
+       "id": "pu-voc-trabajos-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "police officer",
+       "answer": "police officer",
+       "hint": "Pista: significa «policía».",
+       "explain": "«policía» = police officer.",
+       "id": "pu-voc-trabajos-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "engineer",
+       "answer": "engineer",
+       "hint": "Pista: significa «ingeniero».",
+       "explain": "«ingeniero» = engineer.",
+       "id": "pu-voc-trabajos-10"
+      }
+     ],
+     "level": "A1"
+    },
+    {
+     "id": "pu-voc-dias-meses",
+     "title": "Días y meses",
+     "subtitle": "Nivel A1 · Monday, Tuesday, Wednesday, Thursday…",
+     "cards": [
+      {
+       "es": "lunes",
+       "en": "Monday",
+       "say": "Monday"
+      },
+      {
+       "es": "martes",
+       "en": "Tuesday",
+       "say": "Tuesday"
+      },
+      {
+       "es": "miércoles",
+       "en": "Wednesday",
+       "say": "Wednesday"
+      },
+      {
+       "es": "jueves",
+       "en": "Thursday",
+       "say": "Thursday"
+      },
+      {
+       "es": "viernes",
+       "en": "Friday",
+       "say": "Friday"
+      },
+      {
+       "es": "sábado",
+       "en": "Saturday",
+       "say": "Saturday"
+      },
+      {
+       "es": "domingo",
+       "en": "Sunday",
+       "say": "Sunday"
+      },
+      {
+       "es": "enero",
+       "en": "January",
+       "say": "January"
+      },
+      {
+       "es": "julio",
+       "en": "July",
+       "say": "July"
+      },
+      {
+       "es": "diciembre",
+       "en": "December",
+       "say": "December"
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «lunes» en inglés?",
+       "options": [
+        "Tuesday",
+        "Monday",
+        "July"
+       ],
+       "answer": 1,
+       "explain": "«lunes» es «Monday».",
+       "id": "pu-voc-dias-meses-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «martes» en inglés?",
+       "options": [
+        "January",
+        "Tuesday",
+        "Sunday"
+       ],
+       "answer": 1,
+       "explain": "«martes» es «Tuesday».",
+       "id": "pu-voc-dias-meses-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «miércoles» en inglés?",
+       "options": [
+        "December",
+        "Friday",
+        "Wednesday"
+       ],
+       "answer": 2,
+       "explain": "«miércoles» es «Wednesday».",
+       "id": "pu-voc-dias-meses-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «Thursday»?",
+       "options": [
+        "lunes",
+        "jueves",
+        "viernes"
+       ],
+       "answer": 1,
+       "explain": "«Thursday» es «jueves».",
+       "id": "pu-voc-dias-meses-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «Friday»?",
+       "options": [
+        "viernes",
+        "lunes",
+        "miércoles"
+       ],
+       "answer": 0,
+       "explain": "«Friday» es «viernes».",
+       "id": "pu-voc-dias-meses-5"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "Saturday",
+        "Monday",
+        "Thursday"
+       ],
+       "answer": 0,
+       "explain": "Dijo «Saturday» (sábado).",
+       "say": "Saturday",
+       "id": "pu-voc-dias-meses-6"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "Sunday",
+        "July",
+        "January"
+       ],
+       "answer": 0,
+       "explain": "Dijo «Sunday» (domingo).",
+       "say": "Sunday",
+       "id": "pu-voc-dias-meses-7"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada palabra con su significado",
+       "pairs": [
+        [
+         "Sunday",
+         "domingo"
+        ],
+        [
+         "January",
+         "enero"
+        ],
+        [
+         "July",
+         "julio"
+        ],
+        [
+         "December",
+         "diciembre"
+        ]
+       ],
+       "id": "pu-voc-dias-meses-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "January",
+       "answer": "January",
+       "hint": "Pista: significa «enero».",
+       "explain": "«enero» = January.",
+       "id": "pu-voc-dias-meses-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "July",
+       "answer": "July",
+       "hint": "Pista: significa «julio».",
+       "explain": "«julio» = July.",
+       "id": "pu-voc-dias-meses-10"
+      }
+     ],
+     "level": "A1"
+    },
+    {
+     "id": "pu-voc-viajes",
+     "title": "Viajes",
+     "subtitle": "Nivel A2 · ticket, passport, luggage, flight…",
+     "cards": [
+      {
+       "es": "boleto, tiquete",
+       "en": "ticket",
+       "say": "ticket"
+      },
+      {
+       "es": "pasaporte",
+       "en": "passport",
+       "say": "passport"
+      },
+      {
+       "es": "equipaje",
+       "en": "luggage",
+       "say": "luggage"
+      },
+      {
+       "es": "vuelo",
+       "en": "flight",
+       "say": "flight"
+      },
+      {
+       "es": "atraso",
+       "en": "delay",
+       "say": "delay"
+      },
+      {
+       "es": "mapa",
+       "en": "map",
+       "say": "map"
+      },
+      {
+       "es": "guía turístico",
+       "en": "tour guide",
+       "say": "tour guide"
+      },
+      {
+       "es": "reservación",
+       "en": "reservation",
+       "say": "reservation"
+      },
+      {
+       "es": "recuerdo",
+       "en": "souvenir",
+       "say": "souvenir"
+      },
+      {
+       "es": "frontera",
+       "en": "border",
+       "say": "border"
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «boleto, tiquete» en inglés?",
+       "options": [
+        "ticket",
+        "delay",
+        "souvenir"
+       ],
+       "answer": 0,
+       "explain": "«boleto, tiquete» es «ticket».",
+       "id": "pu-voc-viajes-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «pasaporte» en inglés?",
+       "options": [
+        "flight",
+        "passport",
+        "map"
+       ],
+       "answer": 1,
+       "explain": "«pasaporte» es «passport».",
+       "id": "pu-voc-viajes-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «equipaje» en inglés?",
+       "options": [
+        "border",
+        "luggage",
+        "map"
+       ],
+       "answer": 1,
+       "explain": "«equipaje» es «luggage».",
+       "id": "pu-voc-viajes-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «flight»?",
+       "options": [
+        "vuelo",
+        "boleto, tiquete",
+        "recuerdo"
+       ],
+       "answer": 0,
+       "explain": "«flight» es «vuelo».",
+       "id": "pu-voc-viajes-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «delay»?",
+       "options": [
+        "equipaje",
+        "frontera",
+        "atraso"
+       ],
+       "answer": 2,
+       "explain": "«delay» es «atraso».",
+       "id": "pu-voc-viajes-5"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "delay",
+        "reservation",
+        "map"
+       ],
+       "answer": 2,
+       "explain": "Dijo «map» (mapa).",
+       "say": "map",
+       "id": "pu-voc-viajes-6"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "reservation",
+        "delay",
+        "tour guide"
+       ],
+       "answer": 2,
+       "explain": "Dijo «tour guide» (guía turístico).",
+       "say": "tour guide",
+       "id": "pu-voc-viajes-7"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada palabra con su significado",
+       "pairs": [
+        [
+         "tour guide",
+         "guía turístico"
+        ],
+        [
+         "reservation",
+         "reservación"
+        ],
+        [
+         "souvenir",
+         "recuerdo"
+        ],
+        [
+         "border",
+         "frontera"
+        ]
+       ],
+       "id": "pu-voc-viajes-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "reservation",
+       "answer": "reservation",
+       "hint": "Pista: significa «reservación».",
+       "explain": "«reservación» = reservation.",
+       "id": "pu-voc-viajes-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "souvenir",
+       "answer": "souvenir",
+       "hint": "Pista: significa «recuerdo».",
+       "explain": "«recuerdo» = souvenir.",
+       "id": "pu-voc-viajes-10"
+      }
+     ],
+     "level": "A2"
+    },
+    {
+     "id": "pu-voc-salud",
+     "title": "La salud",
+     "subtitle": "Nivel A2 · headache, fever, cough, medicine…",
+     "cards": [
+      {
+       "es": "dolor de cabeza",
+       "en": "headache",
+       "say": "headache"
+      },
+      {
+       "es": "fiebre",
+       "en": "fever",
+       "say": "fever"
+      },
+      {
+       "es": "tos",
+       "en": "cough",
+       "say": "cough"
+      },
+      {
+       "es": "medicina",
+       "en": "medicine",
+       "say": "medicine"
+      },
+      {
+       "es": "farmacia",
+       "en": "pharmacy",
+       "say": "pharmacy"
+      },
+      {
+       "es": "cita",
+       "en": "appointment",
+       "say": "appointment"
+      },
+      {
+       "es": "dolor",
+       "en": "pain",
+       "say": "pain"
+      },
+      {
+       "es": "resfrío",
+       "en": "cold (illness)",
+       "say": "cold"
+      },
+      {
+       "es": "saludable",
+       "en": "healthy",
+       "say": "healthy"
+      },
+      {
+       "es": "descansar",
+       "en": "rest",
+       "say": "rest"
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «dolor de cabeza» en inglés?",
+       "options": [
+        "cough",
+        "rest",
+        "headache"
+       ],
+       "answer": 2,
+       "explain": "«dolor de cabeza» es «headache».",
+       "id": "pu-voc-salud-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «fiebre» en inglés?",
+       "options": [
+        "rest",
+        "cough",
+        "fever"
+       ],
+       "answer": 2,
+       "explain": "«fiebre» es «fever».",
+       "id": "pu-voc-salud-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «tos» en inglés?",
+       "options": [
+        "headache",
+        "cough",
+        "pharmacy"
+       ],
+       "answer": 1,
+       "explain": "«tos» es «cough».",
+       "id": "pu-voc-salud-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «medicine»?",
+       "options": [
+        "medicina",
+        "cita",
+        "dolor de cabeza"
+       ],
+       "answer": 0,
+       "explain": "«medicine» es «medicina».",
+       "id": "pu-voc-salud-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «pharmacy»?",
+       "options": [
+        "saludable",
+        "farmacia",
+        "tos"
+       ],
+       "answer": 1,
+       "explain": "«pharmacy» es «farmacia».",
+       "id": "pu-voc-salud-5"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "appointment",
+        "cold (illness)",
+        "cough"
+       ],
+       "answer": 0,
+       "explain": "Dijo «appointment» (cita).",
+       "say": "appointment",
+       "id": "pu-voc-salud-6"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "healthy",
+        "pain",
+        "headache"
+       ],
+       "answer": 1,
+       "explain": "Dijo «pain» (dolor).",
+       "say": "pain",
+       "id": "pu-voc-salud-7"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada palabra con su significado",
+       "pairs": [
+        [
+         "pain",
+         "dolor"
+        ],
+        [
+         "cold (illness)",
+         "resfrío"
+        ],
+        [
+         "healthy",
+         "saludable"
+        ],
+        [
+         "rest",
+         "descansar"
+        ]
+       ],
+       "id": "pu-voc-salud-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "cold",
+       "answer": "cold",
+       "hint": "Pista: significa «resfrío».",
+       "explain": "«resfrío» = cold (illness).",
+       "id": "pu-voc-salud-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "healthy",
+       "answer": "healthy",
+       "hint": "Pista: significa «saludable».",
+       "explain": "«saludable» = healthy.",
+       "id": "pu-voc-salud-10"
+      }
+     ],
+     "level": "A2"
+    },
+    {
+     "id": "pu-voc-compras",
+     "title": "De compras",
+     "subtitle": "Nivel A2 · cheap, expensive, discount, receipt…",
+     "cards": [
+      {
+       "es": "barato",
+       "en": "cheap",
+       "say": "cheap"
+      },
+      {
+       "es": "caro",
+       "en": "expensive",
+       "say": "expensive"
+      },
+      {
+       "es": "descuento",
+       "en": "discount",
+       "say": "discount"
+      },
+      {
+       "es": "recibo, factura",
+       "en": "receipt",
+       "say": "receipt"
+      },
+      {
+       "es": "efectivo",
+       "en": "cash",
+       "say": "cash"
+      },
+      {
+       "es": "vuelto",
+       "en": "change",
+       "say": "change"
+      },
+      {
+       "es": "talla",
+       "en": "size",
+       "say": "size"
+      },
+      {
+       "es": "precio",
+       "en": "price",
+       "say": "price"
+      },
+      {
+       "es": "oferta",
+       "en": "sale",
+       "say": "sale"
+      },
+      {
+       "es": "probador",
+       "en": "fitting room",
+       "say": "fitting room"
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «barato» en inglés?",
+       "options": [
+        "change",
+        "cheap",
+        "price"
+       ],
+       "answer": 1,
+       "explain": "«barato» es «cheap».",
+       "id": "pu-voc-compras-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «caro» en inglés?",
+       "options": [
+        "fitting room",
+        "cash",
+        "expensive"
+       ],
+       "answer": 2,
+       "explain": "«caro» es «expensive».",
+       "id": "pu-voc-compras-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «descuento» en inglés?",
+       "options": [
+        "fitting room",
+        "price",
+        "discount"
+       ],
+       "answer": 2,
+       "explain": "«descuento» es «discount».",
+       "id": "pu-voc-compras-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «receipt»?",
+       "options": [
+        "precio",
+        "recibo, factura",
+        "efectivo"
+       ],
+       "answer": 1,
+       "explain": "«receipt» es «recibo, factura».",
+       "id": "pu-voc-compras-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «cash»?",
+       "options": [
+        "precio",
+        "efectivo",
+        "barato"
+       ],
+       "answer": 1,
+       "explain": "«cash» es «efectivo».",
+       "id": "pu-voc-compras-5"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "discount",
+        "cash",
+        "change"
+       ],
+       "answer": 2,
+       "explain": "Dijo «change» (vuelto).",
+       "say": "change",
+       "id": "pu-voc-compras-6"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "size",
+        "price",
+        "cash"
+       ],
+       "answer": 0,
+       "explain": "Dijo «size» (talla).",
+       "say": "size",
+       "id": "pu-voc-compras-7"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada palabra con su significado",
+       "pairs": [
+        [
+         "size",
+         "talla"
+        ],
+        [
+         "price",
+         "precio"
+        ],
+        [
+         "sale",
+         "oferta"
+        ],
+        [
+         "fitting room",
+         "probador"
+        ]
+       ],
+       "id": "pu-voc-compras-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "price",
+       "answer": "price",
+       "hint": "Pista: significa «precio».",
+       "explain": "«precio» = price.",
+       "id": "pu-voc-compras-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "sale",
+       "answer": "sale",
+       "hint": "Pista: significa «oferta».",
+       "explain": "«oferta» = sale.",
+       "id": "pu-voc-compras-10"
+      }
+     ],
+     "level": "A2"
+    },
+    {
+     "id": "pu-voc-ciudad",
+     "title": "La ciudad",
+     "subtitle": "Nivel A2 · street, corner, bank, hospital…",
+     "cards": [
+      {
+       "es": "calle",
+       "en": "street",
+       "say": "street"
+      },
+      {
+       "es": "esquina",
+       "en": "corner",
+       "say": "corner"
+      },
+      {
+       "es": "banco",
+       "en": "bank",
+       "say": "bank"
+      },
+      {
+       "es": "hospital",
+       "en": "hospital",
+       "say": "hospital"
+      },
+      {
+       "es": "iglesia",
+       "en": "church",
+       "say": "church"
+      },
+      {
+       "es": "parque",
+       "en": "park",
+       "say": "park"
+      },
+      {
+       "es": "parada de bus",
+       "en": "bus stop",
+       "say": "bus stop"
+      },
+      {
+       "es": "semáforo",
+       "en": "traffic light",
+       "say": "traffic light"
+      },
+      {
+       "es": "puente",
+       "en": "bridge",
+       "say": "bridge"
+      },
+      {
+       "es": "plaza",
+       "en": "square",
+       "say": "square"
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «calle» en inglés?",
+       "options": [
+        "church",
+        "street",
+        "bridge"
+       ],
+       "answer": 1,
+       "explain": "«calle» es «street».",
+       "id": "pu-voc-ciudad-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «esquina» en inglés?",
+       "options": [
+        "traffic light",
+        "bus stop",
+        "corner"
+       ],
+       "answer": 2,
+       "explain": "«esquina» es «corner».",
+       "id": "pu-voc-ciudad-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «banco» en inglés?",
+       "options": [
+        "bus stop",
+        "bridge",
+        "bank"
+       ],
+       "answer": 2,
+       "explain": "«banco» es «bank».",
+       "id": "pu-voc-ciudad-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «hospital»?",
+       "options": [
+        "banco",
+        "calle",
+        "hospital"
+       ],
+       "answer": 2,
+       "explain": "«hospital» es «hospital».",
+       "id": "pu-voc-ciudad-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «church»?",
+       "options": [
+        "iglesia",
+        "puente",
+        "banco"
+       ],
+       "answer": 0,
+       "explain": "«church» es «iglesia».",
+       "id": "pu-voc-ciudad-5"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "bridge",
+        "park",
+        "church"
+       ],
+       "answer": 1,
+       "explain": "Dijo «park» (parque).",
+       "say": "park",
+       "id": "pu-voc-ciudad-6"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "bank",
+        "bus stop",
+        "street"
+       ],
+       "answer": 1,
+       "explain": "Dijo «bus stop» (parada de bus).",
+       "say": "bus stop",
+       "id": "pu-voc-ciudad-7"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada palabra con su significado",
+       "pairs": [
+        [
+         "bus stop",
+         "parada de bus"
+        ],
+        [
+         "traffic light",
+         "semáforo"
+        ],
+        [
+         "bridge",
+         "puente"
+        ],
+        [
+         "square",
+         "plaza"
+        ]
+       ],
+       "id": "pu-voc-ciudad-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "traffic light",
+       "answer": "traffic light",
+       "hint": "Pista: significa «semáforo».",
+       "explain": "«semáforo» = traffic light.",
+       "id": "pu-voc-ciudad-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "bridge",
+       "answer": "bridge",
+       "hint": "Pista: significa «puente».",
+       "explain": "«puente» = bridge.",
+       "id": "pu-voc-ciudad-10"
+      }
+     ],
+     "level": "A2"
+    },
+    {
+     "id": "pu-voc-sentimientos",
+     "title": "Sentimientos",
+     "subtitle": "Nivel A2 · happy, sad, angry, tired…",
+     "cards": [
+      {
+       "es": "feliz",
+       "en": "happy",
+       "say": "happy"
+      },
+      {
+       "es": "triste",
+       "en": "sad",
+       "say": "sad"
+      },
+      {
+       "es": "enojado",
+       "en": "angry",
+       "say": "angry"
+      },
+      {
+       "es": "cansado",
+       "en": "tired",
+       "say": "tired"
+      },
+      {
+       "es": "preocupado",
+       "en": "worried",
+       "say": "worried"
+      },
+      {
+       "es": "emocionado",
+       "en": "excited",
+       "say": "excited"
+      },
+      {
+       "es": "asustado",
+       "en": "scared",
+       "say": "scared"
+      },
+      {
+       "es": "orgulloso",
+       "en": "proud",
+       "say": "proud"
+      },
+      {
+       "es": "aburrido",
+       "en": "bored",
+       "say": "bored"
+      },
+      {
+       "es": "nervioso",
+       "en": "nervous",
+       "say": "nervous"
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «feliz» en inglés?",
+       "options": [
+        "nervous",
+        "happy",
+        "worried"
+       ],
+       "answer": 1,
+       "explain": "«feliz» es «happy».",
+       "id": "pu-voc-sentimientos-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «triste» en inglés?",
+       "options": [
+        "proud",
+        "nervous",
+        "sad"
+       ],
+       "answer": 2,
+       "explain": "«triste» es «sad».",
+       "id": "pu-voc-sentimientos-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «enojado» en inglés?",
+       "options": [
+        "happy",
+        "angry",
+        "scared"
+       ],
+       "answer": 1,
+       "explain": "«enojado» es «angry».",
+       "id": "pu-voc-sentimientos-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «tired»?",
+       "options": [
+        "asustado",
+        "enojado",
+        "cansado"
+       ],
+       "answer": 2,
+       "explain": "«tired» es «cansado».",
+       "id": "pu-voc-sentimientos-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «worried»?",
+       "options": [
+        "triste",
+        "preocupado",
+        "emocionado"
+       ],
+       "answer": 1,
+       "explain": "«worried» es «preocupado».",
+       "id": "pu-voc-sentimientos-5"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "angry",
+        "scared",
+        "excited"
+       ],
+       "answer": 2,
+       "explain": "Dijo «excited» (emocionado).",
+       "say": "excited",
+       "id": "pu-voc-sentimientos-6"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "excited",
+        "worried",
+        "scared"
+       ],
+       "answer": 2,
+       "explain": "Dijo «scared» (asustado).",
+       "say": "scared",
+       "id": "pu-voc-sentimientos-7"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada palabra con su significado",
+       "pairs": [
+        [
+         "scared",
+         "asustado"
+        ],
+        [
+         "proud",
+         "orgulloso"
+        ],
+        [
+         "bored",
+         "aburrido"
+        ],
+        [
+         "nervous",
+         "nervioso"
+        ]
+       ],
+       "id": "pu-voc-sentimientos-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "proud",
+       "answer": "proud",
+       "hint": "Pista: significa «orgulloso».",
+       "explain": "«orgulloso» = proud.",
+       "id": "pu-voc-sentimientos-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "bored",
+       "answer": "bored",
+       "hint": "Pista: significa «aburrido».",
+       "explain": "«aburrido» = bored.",
+       "id": "pu-voc-sentimientos-10"
+      }
+     ],
+     "level": "A2"
+    },
+    {
+     "id": "pu-voc-tecnologia",
+     "title": "Tecnología",
+     "subtitle": "Nivel A2 · phone, charger, password, screen…",
+     "cards": [
+      {
+       "es": "teléfono, celular",
+       "en": "phone",
+       "say": "phone"
+      },
+      {
+       "es": "cargador",
+       "en": "charger",
+       "say": "charger"
+      },
+      {
+       "es": "contraseña",
+       "en": "password",
+       "say": "password"
+      },
+      {
+       "es": "pantalla",
+       "en": "screen",
+       "say": "screen"
+      },
+      {
+       "es": "descargar",
+       "en": "download",
+       "say": "download"
+      },
+      {
+       "es": "batería",
+       "en": "battery",
+       "say": "battery"
+      },
+      {
+       "es": "teclado",
+       "en": "keyboard",
+       "say": "keyboard"
+      },
+      {
+       "es": "aplicación",
+       "en": "app",
+       "say": "app"
+      },
+      {
+       "es": "mensaje",
+       "en": "message",
+       "say": "message"
+      },
+      {
+       "es": "sitio web",
+       "en": "website",
+       "say": "website"
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «teléfono, celular» en inglés?",
+       "options": [
+        "phone",
+        "screen",
+        "download"
+       ],
+       "answer": 0,
+       "explain": "«teléfono, celular» es «phone».",
+       "id": "pu-voc-tecnologia-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «cargador» en inglés?",
+       "options": [
+        "charger",
+        "download",
+        "keyboard"
+       ],
+       "answer": 0,
+       "explain": "«cargador» es «charger».",
+       "id": "pu-voc-tecnologia-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «contraseña» en inglés?",
+       "options": [
+        "phone",
+        "message",
+        "password"
+       ],
+       "answer": 2,
+       "explain": "«contraseña» es «password».",
+       "id": "pu-voc-tecnologia-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «screen»?",
+       "options": [
+        "teléfono, celular",
+        "pantalla",
+        "teclado"
+       ],
+       "answer": 1,
+       "explain": "«screen» es «pantalla».",
+       "id": "pu-voc-tecnologia-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «download»?",
+       "options": [
+        "pantalla",
+        "aplicación",
+        "descargar"
+       ],
+       "answer": 2,
+       "explain": "«download» es «descargar».",
+       "id": "pu-voc-tecnologia-5"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "website",
+        "phone",
+        "battery"
+       ],
+       "answer": 2,
+       "explain": "Dijo «battery» (batería).",
+       "say": "battery",
+       "id": "pu-voc-tecnologia-6"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "download",
+        "battery",
+        "keyboard"
+       ],
+       "answer": 2,
+       "explain": "Dijo «keyboard» (teclado).",
+       "say": "keyboard",
+       "id": "pu-voc-tecnologia-7"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada palabra con su significado",
+       "pairs": [
+        [
+         "keyboard",
+         "teclado"
+        ],
+        [
+         "app",
+         "aplicación"
+        ],
+        [
+         "message",
+         "mensaje"
+        ],
+        [
+         "website",
+         "sitio web"
+        ]
+       ],
+       "id": "pu-voc-tecnologia-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "app",
+       "answer": "app",
+       "hint": "Pista: significa «aplicación».",
+       "explain": "«aplicación» = app.",
+       "id": "pu-voc-tecnologia-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "message",
+       "answer": "message",
+       "hint": "Pista: significa «mensaje».",
+       "explain": "«mensaje» = message.",
+       "id": "pu-voc-tecnologia-10"
+      }
+     ],
+     "level": "A2"
+    }
+   ]
+  }
+ ]
+}

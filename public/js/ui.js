@@ -42,5 +42,5 @@ export function shuffle(list) {
 
 // Normaliza una respuesta para comparar sin depender de mayúsculas ni puntuación final.
 export function normalize(text) {
-  return text.toLowerCase().replace(/[.,!?¿¡]/g, '').replace(/\s+/g, ' ').trim();
+  return text.toLowerCase().replace(/[’‘`´]/g, "'").replace(/[.,!?¿¡]/g, '').replace(/\s+/g, ' ').trim();
 }
