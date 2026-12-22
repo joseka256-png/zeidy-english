@@ -1,0 +1,1236 @@
+{
+  "id": "manuel-antonio",
+  "name": "Manuel Antonio",
+  "place": "Restaurante frente a la playa de Manuel Antonio",
+  "level": "A2",
+  "intro": "¡Hoy trabajamos en un restaurante frente al mar! Vas a tomar órdenes, explicar platos ticos y resolver quejas con una sonrisa.",
+  "lessons": [
+    {
+      "id": "ma-1",
+      "title": "Comidas y bebidas",
+      "goal": "Nombrar platos, bebidas e ingredientes",
+      "teach": {
+        "zeidy": "¡Ahora trabajamos en un restaurante frente a la playa! Primero, el vocabulario de la comida que piden los turistas.",
+        "points": [
+          "rice, beans, chicken, fish, shrimp, salad, fries",
+          "drinks: fruit juice, smoothie, soda, iced tea",
+          "breakfast, lunch, dinner, dessert",
+          "Is it spicy? Is it vegetarian?"
+        ],
+        "vocab": [
+          [
+            "shrimp",
+            "camarones"
+          ],
+          [
+            "fried fish",
+            "pescado frito"
+          ],
+          [
+            "smoothie",
+            "batido"
+          ],
+          [
+            "dessert",
+            "postre"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada comida con su significado",
+          "pairs": [
+            [
+              "rice",
+              "arroz"
+            ],
+            [
+              "beans",
+              "frijoles"
+            ],
+            [
+              "shrimp",
+              "camarones"
+            ],
+            [
+              "chicken",
+              "pollo"
+            ]
+          ],
+          "id": "ma-1-1"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada bebida o comida con su significado",
+          "pairs": [
+            [
+              "smoothie",
+              "batido"
+            ],
+            [
+              "dessert",
+              "postre"
+            ],
+            [
+              "fries",
+              "papas fritas"
+            ],
+            [
+              "salad",
+              "ensalada"
+            ]
+          ],
+          "id": "ma-1-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Un turista no come carne. ¿Qué pregunta?",
+          "options": [
+            "Is it vegetarian?",
+            "Is it vegetable?",
+            "Has it meat no?"
+          ],
+          "answer": 0,
+          "explain": "«Vegetarian» = sin carne.",
+          "id": "ma-1-3"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué pidió",
+          "say": "I'd like the fried fish with salad, please.",
+          "options": [
+            "Pescado frito con ensalada",
+            "Pollo frito con ensalada",
+            "Pescado frito con papas"
+          ],
+          "answer": 0,
+          "explain": "Pidió «fried fish with salad».",
+          "id": "ma-1-4"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Es picante?",
+          "answer": "Is it spicy?",
+          "extra": [
+            "hot food"
+          ],
+          "explain": "«Picante» es «spicy».",
+          "id": "ma-1-5"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo se dice «un batido de mango»?",
+          "options": [
+            "a mango smoothie",
+            "a smoothie of mango",
+            "a smoothie mango"
+          ],
+          "answer": 0,
+          "explain": "El sabor va antes: a mango smoothie.",
+          "id": "ma-1-6"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "We",
+            "have",
+            "fresh",
+            "fishes",
+            "today"
+          ],
+          "wrong": 3,
+          "fix": "fish",
+          "explain": "«Fish» como comida no lleva plural.",
+          "id": "ma-1-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Qué hay de postre?",
+          "answer": "What's for dessert?",
+          "extra": [
+            "desert"
+          ],
+          "explain": "«Dessert» (postre) lleva dos s; «desert» es desierto.",
+          "id": "ma-1-8"
+        }
+      ]
+    },
+    {
+      "id": "ma-2",
+      "title": "Contables e incontables: some y any",
+      "goal": "Usar some y any con la comida",
+      "teach": {
+        "zeidy": "Algunas cosas se cuentan (an egg, two eggs) y otras no (rice, water). «Some» va en frases afirmativas y ofrecimientos; «any» en preguntas y negativas.",
+        "points": [
+          "Contables: an apple, two apples · Incontables: rice, milk, bread",
+          "We have some fresh juice. (afirmativa)",
+          "Do you have any coconut water? · We don't have any shrimp today.",
+          "Ofrecer: Would you like some coffee? (some)"
+        ],
+        "vocab": [
+          [
+            "some",
+            "algo de / unos"
+          ],
+          [
+            "any",
+            "algo de (preguntas) / ninguno"
+          ],
+          [
+            "bread",
+            "pan"
+          ],
+          [
+            "coconut water",
+            "agua de pipa"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: We have ___ fresh pineapple today.",
+          "options": [
+            "some",
+            "any",
+            "a"
+          ],
+          "answer": 0,
+          "explain": "Afirmativa con incontable → some.",
+          "id": "ma-2-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Do you have ___ coconut water?",
+          "options": [
+            "any",
+            "some",
+            "a"
+          ],
+          "answer": 0,
+          "explain": "Pregunta → any.",
+          "id": "ma-2-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Sorry, we don't have ___ shrimp today.",
+          "options": [
+            "any",
+            "some",
+            "no"
+          ],
+          "answer": 0,
+          "explain": "Negativa → any.",
+          "id": "ma-2-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Would you like ___ coffee?",
+          "options": [
+            "some",
+            "any",
+            "a few"
+          ],
+          "answer": 0,
+          "explain": "Al ofrecer se usa some.",
+          "id": "ma-2-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Can",
+            "I",
+            "have",
+            "a",
+            "rice",
+            "please?"
+          ],
+          "wrong": 3,
+          "fix": "some",
+          "explain": "«Rice» no se cuenta: some rice.",
+          "id": "ma-2-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su tipo",
+          "pairs": [
+            [
+              "apple",
+              "contable"
+            ],
+            [
+              "rice",
+              "incontable"
+            ],
+            [
+              "egg",
+              "se cuenta"
+            ],
+            [
+              "milk",
+              "no se cuenta"
+            ]
+          ],
+          "id": "ma-2-6"
+        },
+        {
+          "type": "build",
+          "prompt": "No tenemos pan hoy",
+          "answer": "We don't have any bread today",
+          "extra": [
+            "some"
+          ],
+          "explain": "Negativa → any.",
+          "id": "ma-2-7"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Is there any ice in my drink?",
+          "options": [
+            "Is there any ice in my drink?",
+            "Is there any rice in my drink?",
+            "Is there some ice on my drink?"
+          ],
+          "answer": 0,
+          "explain": "Preguntó: «Is there any ice in my drink?»",
+          "id": "ma-2-8"
+        }
+      ]
+    },
+    {
+      "id": "ma-3",
+      "title": "Much, many, a lot of, a few, a little",
+      "goal": "Hablar de cantidades",
+      "teach": {
+        "zeidy": "«Many» y «a few» van con cosas que se cuentan; «much» y «a little» con las que no. «A lot of» sirve para las dos.",
+        "points": [
+          "How many people? · How much sugar?",
+          "a few minutes · a little salt",
+          "a lot of tourists · a lot of rice",
+          "There isn't much time. There aren't many tables."
+        ],
+        "vocab": [
+          [
+            "a few",
+            "unos pocos"
+          ],
+          [
+            "a little",
+            "un poco"
+          ],
+          [
+            "a lot of",
+            "mucho / muchos"
+          ],
+          [
+            "not much",
+            "no mucho"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: The food will be ready in a ___ minutes.",
+          "options": [
+            "few",
+            "little",
+            "much"
+          ],
+          "answer": 0,
+          "explain": "Minutos se cuentan → a few.",
+          "id": "ma-3-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Just a ___ sugar, please.",
+          "options": [
+            "little",
+            "few",
+            "many"
+          ],
+          "answer": 0,
+          "explain": "El azúcar no se cuenta → a little.",
+          "id": "ma-3-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: There aren't ___ tables free.",
+          "options": [
+            "many",
+            "much",
+            "little"
+          ],
+          "answer": 0,
+          "explain": "Mesas se cuentan → many.",
+          "id": "ma-3-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: There are ___ tourists today.",
+          "options": [
+            "a lot of",
+            "much",
+            "a little"
+          ],
+          "answer": 0,
+          "explain": "«A lot of» sirve con contables e incontables.",
+          "id": "ma-3-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "How",
+            "much",
+            "people",
+            "are",
+            "in",
+            "your",
+            "group?"
+          ],
+          "wrong": 1,
+          "fix": "many",
+          "explain": "Personas se cuentan → How many.",
+          "id": "ma-3-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con lo que acompaña",
+          "pairs": [
+            [
+              "many",
+              "contables"
+            ],
+            [
+              "much",
+              "incontables"
+            ],
+            [
+              "a few",
+              "pocos que se cuentan"
+            ],
+            [
+              "a little",
+              "poco que no se cuenta"
+            ]
+          ],
+          "id": "ma-3-6"
+        },
+        {
+          "type": "build",
+          "prompt": "No tenemos mucho tiempo",
+          "answer": "We don't have much time",
+          "extra": [
+            "many"
+          ],
+          "explain": "El tiempo no se cuenta → much.",
+          "id": "ma-3-7"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Can I have a little more water, please?",
+          "options": [
+            "Can I have a little more water, please?",
+            "Can I have a few more water, please?",
+            "Can I have a little more butter, please?"
+          ],
+          "answer": 0,
+          "explain": "Dijo: «a little more water».",
+          "id": "ma-3-8"
+        }
+      ]
+    },
+    {
+      "id": "ma-4",
+      "title": "Tomar la orden: Can I have",
+      "goal": "Tomar y confirmar un pedido",
+      "teach": {
+        "zeidy": "Ya sabés la comida; ahora a atender la mesa. Los clientes piden con «Can I have…?» o «I'll have…», y vos confirmás con cortesía.",
+        "points": [
+          "Are you ready to order? · What would you like to drink?",
+          "Can I have the casado, please? · I'll have a beer.",
+          "Anything else? · How would you like your steak?",
+          "So, that's one fish and two salads, right?"
+        ],
+        "vocab": [
+          [
+            "Are you ready to order?",
+            "¿Listos para ordenar?"
+          ],
+          [
+            "Anything else?",
+            "¿Algo más?"
+          ],
+          [
+            "I'll have…",
+            "Voy a pedir…"
+          ],
+          [
+            "right away",
+            "enseguida"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "¿Cómo preguntás si la mesa está lista para ordenar?",
+          "options": [
+            "Are you ready to order?",
+            "You are ready order?",
+            "Is ready your order?"
+          ],
+          "answer": 0,
+          "explain": "Pregunta con to be: Are you ready to order?",
+          "id": "ma-4-1"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Me trae un casado, por favor?",
+          "answer": "Can I have a casado, please?",
+          "extra": [
+            "give"
+          ],
+          "explain": "Para pedir: Can I have…?",
+          "id": "ma-4-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Después de anotar, preguntás:",
+          "options": [
+            "Anything else?",
+            "Something more else?",
+            "Other thing?"
+          ],
+          "answer": 0,
+          "explain": "«Anything else?» es lo natural.",
+          "id": "ma-4-3"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí el pedido",
+          "say": "I'll have the shrimp rice and a lemonade.",
+          "options": [
+            "Arroz con camarones y limonada",
+            "Arroz con pollo y limonada",
+            "Camarones y agua"
+          ],
+          "answer": 0,
+          "explain": "Pidió «the shrimp rice and a lemonade».",
+          "id": "ma-4-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Can",
+            "I",
+            "has",
+            "the",
+            "menu,",
+            "please?"
+          ],
+          "wrong": 2,
+          "fix": "have",
+          "explain": "Después de «can» va el verbo base: have.",
+          "id": "ma-4-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase con su significado",
+          "pairs": [
+            [
+              "right away",
+              "enseguida"
+            ],
+            [
+              "Enjoy your meal",
+              "Buen provecho"
+            ],
+            [
+              "Anything else?",
+              "¿Algo más?"
+            ],
+            [
+              "Here you are",
+              "Aquí tiene"
+            ]
+          ],
+          "id": "ma-4-6"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Qué desean tomar?",
+          "answer": "What would you like to drink?",
+          "extra": [
+            "want"
+          ],
+          "explain": "Cortés: What would you like to drink?",
+          "id": "ma-4-7"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo confirmás el pedido?",
+          "options": [
+            "So, that's two casados and one salad, right?",
+            "So, is two casados and one salad, yes?",
+            "Two casados one salad, okay you?"
+          ],
+          "answer": 0,
+          "explain": "Resumir y confirmar: That's…, right?",
+          "id": "ma-4-8"
+        }
+      ]
+    },
+    {
+      "id": "ma-5",
+      "title": "Explicar platos típicos",
+      "goal": "Explicar qué lleva un plato de Costa Rica",
+      "teach": {
+        "zeidy": "Los turistas preguntan «What is a casado?». Para explicar se usa «It's made with…», «It comes with…» y «It's a kind of…».",
+        "points": [
+          "A casado comes with rice, beans, salad and meat.",
+          "Gallo pinto is made with rice and beans.",
+          "Patacones are a kind of fried plantain.",
+          "It tastes sweet / salty / sour."
+        ],
+        "vocab": [
+          [
+            "It comes with…",
+            "Viene con…"
+          ],
+          [
+            "It's made with…",
+            "Está hecho con…"
+          ],
+          [
+            "plantain",
+            "plátano"
+          ],
+          [
+            "It tastes…",
+            "Sabe…"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: Gallo pinto is ___ with rice and beans.",
+          "options": [
+            "made",
+            "make",
+            "making"
+          ],
+          "answer": 0,
+          "explain": "«Está hecho con» → is made with.",
+          "id": "ma-5-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: The casado ___ with salad and fried plantain.",
+          "options": [
+            "comes",
+            "come",
+            "coming"
+          ],
+          "answer": 0,
+          "explain": "«The casado» (it) → comes.",
+          "id": "ma-5-2"
+        },
+        {
+          "type": "build",
+          "prompt": "Es un tipo de plátano frito",
+          "answer": "It's a kind of fried plantain",
+          "extra": [
+            "kinds"
+          ],
+          "explain": "«Un tipo de» → a kind of.",
+          "id": "ma-5-3"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada sabor con su significado",
+          "pairs": [
+            [
+              "sweet",
+              "dulce"
+            ],
+            [
+              "salty",
+              "salado"
+            ],
+            [
+              "sour",
+              "ácido"
+            ],
+            [
+              "bitter",
+              "amargo"
+            ]
+          ],
+          "id": "ma-5-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Ceviche",
+            "is",
+            "make",
+            "with",
+            "fresh",
+            "fish"
+          ],
+          "wrong": 2,
+          "fix": "made",
+          "explain": "Pasiva: is made with.",
+          "id": "ma-5-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Tres leches is a very sweet cake.",
+          "options": [
+            "Tres leches is a very sweet cake.",
+            "Tres leches is a very salty cake.",
+            "Tres leches is a very soft cake."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «a very sweet cake» → un queque muy dulce.",
+          "id": "ma-5-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "Un turista pregunta «What does it taste like?». ¿Qué responde un buen mesero?",
+          "options": [
+            "It tastes a little sour, like lemon.",
+            "It taste a little sour, like lemon.",
+            "It is tasting sour like lemon."
+          ],
+          "answer": 0,
+          "explain": "«It» → tastes.",
+          "id": "ma-5-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Viene con arroz y frijoles",
+          "answer": "It comes with rice and beans",
+          "extra": [
+            "come"
+          ],
+          "explain": "«Viene con» → It comes with.",
+          "id": "ma-5-8"
+        }
+      ]
+    },
+    {
+      "id": "ma-6",
+      "title": "Too y enough",
+      "goal": "Hablar de lo que sobra o falta",
+      "teach": {
+        "zeidy": "Cuando algo no le gusta al cliente: «It's too spicy» (demasiado) o «It's not hot enough» (no suficiente). Ojo: «enough» va DESPUÉS del adjetivo y ANTES del sustantivo.",
+        "points": [
+          "too + adjetivo: too salty, too cold, too expensive",
+          "adjetivo + enough: not hot enough, big enough",
+          "enough + sustantivo: enough chairs, enough time",
+          "Error típico: «enough hot» ✗ → «hot enough» ✓"
+        ],
+        "vocab": [
+          [
+            "too spicy",
+            "demasiado picante"
+          ],
+          [
+            "not hot enough",
+            "no está suficientemente caliente"
+          ],
+          [
+            "enough chairs",
+            "suficientes sillas"
+          ],
+          [
+            "too much",
+            "demasiado"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: This soup is ___ salty. I can't eat it.",
+          "options": [
+            "too",
+            "enough",
+            "very enough"
+          ],
+          "answer": 0,
+          "explain": "Demasiado → too.",
+          "id": "ma-6-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: The coffee isn't hot ___.",
+          "options": [
+            "enough",
+            "too",
+            "much"
+          ],
+          "answer": 0,
+          "explain": "Adjetivo + enough: hot enough.",
+          "id": "ma-6-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Do we have ___ chairs for ten people?",
+          "options": [
+            "enough",
+            "too",
+            "too much"
+          ],
+          "answer": 0,
+          "explain": "enough + sustantivo.",
+          "id": "ma-6-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "The",
+            "rice",
+            "isn't",
+            "enough",
+            "hot"
+          ],
+          "wrong": 3,
+          "fix": "hot enough",
+          "explain": "El orden es «hot enough».",
+          "id": "ma-6-4"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase con su significado",
+          "pairs": [
+            [
+              "too cold",
+              "demasiado frío"
+            ],
+            [
+              "warm enough",
+              "suficientemente tibio"
+            ],
+            [
+              "too much salt",
+              "demasiada sal"
+            ],
+            [
+              "enough time",
+              "suficiente tiempo"
+            ]
+          ],
+          "id": "ma-6-5"
+        },
+        {
+          "type": "build",
+          "prompt": "La música está demasiado fuerte",
+          "answer": "The music is too loud",
+          "extra": [
+            "enough"
+          ],
+          "explain": "Demasiado → too loud.",
+          "id": "ma-6-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Sorry, but the steak isn't cooked enough.",
+          "options": [
+            "Sorry, but the steak isn't cooked enough.",
+            "Sorry, but the steak is too cooked.",
+            "Sorry, but the steak isn't cold enough."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «isn't cooked enough» → no está bien cocido.",
+          "id": "ma-6-7"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cuál está bien?",
+          "options": [
+            "It's too expensive for us.",
+            "It's enough expensive for us.",
+            "It's too much expensive for us."
+          ],
+          "answer": 0,
+          "explain": "too + adjetivo: too expensive.",
+          "id": "ma-6-8"
+        }
+      ]
+    },
+    {
+      "id": "ma-7",
+      "title": "La cuenta: whose, 's, mine, yours",
+      "goal": "Dividir la cuenta y decir de quién es cada cosa",
+      "teach": {
+        "zeidy": "Al final, la cuenta: ¿de quién es cada plato? Se pregunta con «Whose…?» y se responde con 's o con mine, yours, his, hers, ours, theirs.",
+        "points": [
+          "Whose fish is this? → It's Laura's. / It's mine.",
+          "my → mine · your → yours · his → his · her → hers · our → ours",
+          "Can we have the bill, please? · Can we pay separately?",
+          "Is service included? (en Costa Rica: 10% de servicio)"
+        ],
+        "vocab": [
+          [
+            "the bill / the check",
+            "la cuenta"
+          ],
+          [
+            "pay separately",
+            "pagar por aparte"
+          ],
+          [
+            "Whose…?",
+            "¿De quién…?"
+          ],
+          [
+            "tip",
+            "propina"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: ___ salad is this?",
+          "options": [
+            "Whose",
+            "Who's",
+            "Who"
+          ],
+          "answer": 0,
+          "explain": "Posesión → Whose.",
+          "id": "ma-7-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: This juice is ___ (de mí).",
+          "options": [
+            "mine",
+            "my",
+            "me"
+          ],
+          "answer": 0,
+          "explain": "Sin sustantivo después → mine.",
+          "id": "ma-7-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: That's ___ pizza (de Ana).",
+          "options": [
+            "Ana's",
+            "Ana",
+            "of Ana"
+          ],
+          "answer": 0,
+          "explain": "Posesivo con nombre: Ana's.",
+          "id": "ma-7-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "The",
+            "shrimp",
+            "rice",
+            "is",
+            "her"
+          ],
+          "wrong": 4,
+          "fix": "hers",
+          "explain": "Sin sustantivo después → hers.",
+          "id": "ma-7-4"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada posesivo con su pronombre",
+          "pairs": [
+            [
+              "my",
+              "mine"
+            ],
+            [
+              "your",
+              "yours"
+            ],
+            [
+              "her",
+              "hers"
+            ],
+            [
+              "our",
+              "ours"
+            ]
+          ],
+          "id": "ma-7-5"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Nos trae la cuenta, por favor?",
+          "answer": "Can we have the bill, please?",
+          "extra": [
+            "account"
+          ],
+          "explain": "«La cuenta» en restaurante es «the bill» (o «the check»).",
+          "id": "ma-7-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Can we pay separately, please?",
+          "options": [
+            "Can we pay separately, please?",
+            "Can we pay with card, please?",
+            "Can we pay later, please?"
+          ],
+          "answer": 0,
+          "explain": "Preguntó si pueden pagar por aparte.",
+          "id": "ma-7-7"
+        },
+        {
+          "type": "choice",
+          "prompt": "«Is the tip included?» ¿Qué responde el mesero tico?",
+          "options": [
+            "Yes, a ten percent service charge is included.",
+            "Yes, the tip includes ten percent.",
+            "Yes, it's include ten percent."
+          ],
+          "answer": 0,
+          "explain": "En Costa Rica se cobra 10% de servicio.",
+          "id": "ma-7-8"
+        }
+      ]
+    },
+    {
+      "id": "ma-8",
+      "title": "Quejas amables",
+      "goal": "Recibir una queja y resolverla con calma",
+      "teach": {
+        "zeidy": "Un buen mesero escucha la queja, se disculpa y ofrece una solución. Frases como «I'm so sorry about that» y «Let me fix it» calman a cualquiera.",
+        "points": [
+          "Excuse me, I ordered the fish, not the chicken.",
+          "I'm so sorry about that. Let me fix it right away.",
+          "Would you like me to change it?",
+          "Can I offer you a free dessert?"
+        ],
+        "vocab": [
+          [
+            "I ordered…",
+            "Yo pedí…"
+          ],
+          [
+            "I'm so sorry",
+            "Lo siento mucho"
+          ],
+          [
+            "Let me fix it",
+            "Déjeme arreglarlo"
+          ],
+          [
+            "free",
+            "gratis"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "El cliente se queja. ¿Qué decís primero?",
+          "options": [
+            "I'm so sorry about that.",
+            "It's not my problem.",
+            "Sorry, the cook did it."
+          ],
+          "answer": 0,
+          "explain": "Primero disculparse.",
+          "id": "ma-8-1"
+        },
+        {
+          "type": "build",
+          "prompt": "Déjeme arreglarlo enseguida",
+          "answer": "Let me fix it right away",
+          "extra": [
+            "to"
+          ],
+          "explain": "«Let me» + verbo sin to.",
+          "id": "ma-8-2"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Excuse me, this soup is cold.",
+          "options": [
+            "Excuse me, this soup is cold.",
+            "Excuse me, this soap is cold.",
+            "Excuse me, this soup is old."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «this soup is cold» → la sopa está fría.",
+          "id": "ma-8-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Would you like me ___ it?",
+          "options": [
+            "to change",
+            "change",
+            "changing"
+          ],
+          "answer": 0,
+          "explain": "Would you like me + to + verbo.",
+          "id": "ma-8-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "order",
+            "the",
+            "fish",
+            "twenty",
+            "minutes",
+            "ago"
+          ],
+          "wrong": 1,
+          "fix": "ordered",
+          "explain": "Ya pasó → ordered.",
+          "id": "ma-8-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase con su significado",
+          "pairs": [
+            [
+              "I apologize",
+              "Me disculpo"
+            ],
+            [
+              "It's on the house",
+              "Va por la casa"
+            ],
+            [
+              "Let me check",
+              "Déjeme revisar"
+            ],
+            [
+              "right away",
+              "enseguida"
+            ]
+          ],
+          "id": "ma-8-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Qué ofrecés para compensar?",
+          "options": [
+            "Can I offer you a free dessert?",
+            "Can I offer you a dessert of free?",
+            "You want free dessert, okay?"
+          ],
+          "answer": 0,
+          "explain": "Ofrecer con «Can I offer you…?».",
+          "id": "ma-8-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Yo pedí el pescado, no el pollo",
+          "answer": "I ordered the fish, not the chicken",
+          "extra": [
+            "order"
+          ],
+          "explain": "Pasado → ordered.",
+          "id": "ma-8-8"
+        }
+      ]
+    }
+  ],
+  "boss": {
+    "title": "Jefe final: atender una mesa difícil",
+    "character": "Mrs. Patterson",
+    "intro": "La señora Patterson llega con hambre, sin paciencia y con muchas preguntas. Atendela con calma y cortesía.",
+    "turns": [
+      {
+        "say": "I'm hungry. What do you recommend?",
+        "options": [
+          "I recommend the casado. It comes with rice, beans, salad and fish.",
+          "I recommend the casado. It come with rice, beans, salad and fishes.",
+          "I recommend you the casado. It's coming with rice and beans."
+        ],
+        "answer": 0,
+        "explain": "«It comes with» y «fish» sin plural."
+      },
+      {
+        "say": "Do you have any vegetarian food?",
+        "options": [
+          "Yes, we do. We have some delicious vegetable rice.",
+          "Yes, we do. We have any delicious vegetable rice.",
+          "Yes, we have. We have a vegetables rice delicious."
+        ],
+        "answer": 0,
+        "explain": "Afirmativa → some; el adjetivo antes."
+      },
+      {
+        "say": "Can I have a little sugar for my coffee?",
+        "options": [
+          "Of course. Here you are. Would you like some milk too?",
+          "Of course. Here you are. Would you like any milk too?",
+          "Of course. Here is. You want a few milk too?"
+        ],
+        "answer": 0,
+        "explain": "Ofrecer → some milk; milk no se cuenta."
+      },
+      {
+        "say": "Excuse me! This rice is too salty and the coffee isn't hot enough.",
+        "options": [
+          "I'm so sorry about that. Let me change them right away.",
+          "I'm so sorry about that. Let me to change them right away.",
+          "Sorry. The rice is enough salty for me."
+        ],
+        "answer": 0,
+        "explain": "Disculpa + let me + verbo."
+      },
+      {
+        "say": "Whose shrimp is this? I didn't order shrimp!",
+        "options": [
+          "I'm sorry, it's not yours. It's for the next table.",
+          "I'm sorry, it's not your. It's for the next table.",
+          "I'm sorry, it's not you. Is for the next table."
+        ],
+        "answer": 0,
+        "explain": "Sin sustantivo después → yours."
+      },
+      {
+        "say": "Fine. Can I have the bill? Is service included?",
+        "options": [
+          "Here you are. Yes, a ten percent service charge is included.",
+          "Here you are. Yes, the service is include in ten percent.",
+          "Here is. Yes, ten percent includes."
+        ],
+        "answer": 0,
+        "explain": "Pasiva: is included."
+      }
+    ],
+    "id": "ma-boss"
+  },
+  "stamp": {
+    "name": "MAN",
+    "label": "Restaurante",
+    "zeidy": "¡Hasta la señora Patterson se fue sonriendo! Atendiste una mesa difícil en inglés. Very good!"
+  }
+}

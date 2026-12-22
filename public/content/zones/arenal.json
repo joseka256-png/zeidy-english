@@ -1,0 +1,1222 @@
+{
+  "id": "arenal",
+  "name": "Arenal",
+  "place": "La Fortuna, volcán Arenal y aguas termales",
+  "level": "A2",
+  "intro": "¡Llegamos a La Fortuna! Aquí vendemos tours: aguas termales, canopy y rafting. Para vender bien hay que ofrecer, comparar y explicar las reglas. ¡Vamos!",
+  "lessons": [
+    {
+      "id": "ar-1",
+      "title": "Rutinas y frecuencia",
+      "goal": "Contar la rutina de un día de tour",
+      "teach": {
+        "zeidy": "¡Bienvenido a La Fortuna! Aquí todo empieza temprano. Para contar rutinas se usa el presente simple con palabras de frecuencia, que van ANTES del verbo pero DESPUÉS de «to be».",
+        "points": [
+          "always 100% · usually · often · sometimes · never 0%",
+          "I always wake up at 5. We usually get up early.",
+          "Con to be va después: The volcano is often cloudy.",
+          "How often do you…? → Every day / Twice a week"
+        ],
+        "vocab": [
+          [
+            "wake up",
+            "despertarse"
+          ],
+          [
+            "get up",
+            "levantarse"
+          ],
+          [
+            "have breakfast",
+            "desayunar"
+          ],
+          [
+            "How often…?",
+            "¿Con qué frecuencia…?"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "always",
+              "siempre"
+            ],
+            [
+              "usually",
+              "normalmente"
+            ],
+            [
+              "sometimes",
+              "a veces"
+            ],
+            [
+              "never",
+              "nunca"
+            ]
+          ],
+          "id": "ar-1-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I ___ at five every day.",
+          "options": [
+            "wake up",
+            "wakes up",
+            "waking up"
+          ],
+          "answer": 0,
+          "explain": "Con «I» el verbo va sin -s: I wake up.",
+          "id": "ar-1-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Dónde va «always»? Elegí la correcta:",
+          "options": [
+            "We always start the tour at 7.",
+            "We start always the tour at 7.",
+            "Always we start the tour at 7."
+          ],
+          "answer": 0,
+          "explain": "La frecuencia va antes del verbo principal: We always start.",
+          "id": "ar-1-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cuál está bien?",
+          "options": [
+            "The volcano is often cloudy.",
+            "The volcano often is cloudy.",
+            "Often the volcano cloudy is."
+          ],
+          "answer": 0,
+          "explain": "Con «to be», la frecuencia va después: is often cloudy.",
+          "id": "ar-1-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "She",
+            "never",
+            "eat",
+            "breakfast",
+            "before",
+            "the",
+            "tour"
+          ],
+          "wrong": 2,
+          "fix": "eats",
+          "explain": "Con «she» el verbo lleva -s: She never eats breakfast.",
+          "id": "ar-1-5"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Con qué frecuencia hacés este tour?",
+          "answer": "How often do you do this tour?",
+          "extra": [
+            "does"
+          ],
+          "explain": "«¿Con qué frecuencia?» es «How often».",
+          "id": "ar-1-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "We usually get up at six.",
+          "options": [
+            "We usually get up at six.",
+            "We usually get up at seven.",
+            "We never get up at six."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «We usually get up at six.» → Normalmente nos levantamos a las seis.",
+          "id": "ar-1-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Desayunamos a las seis y media",
+          "answer": "We have breakfast at half past six",
+          "extra": [
+            "has"
+          ],
+          "explain": "«Desayunar» es «have breakfast».",
+          "id": "ar-1-8"
+        }
+      ]
+    },
+    {
+      "id": "ar-2",
+      "title": "Can y can't: actividades",
+      "goal": "Decir qué se puede y qué no se puede hacer",
+      "teach": {
+        "zeidy": "Los turistas preguntan qué pueden hacer: canopy, rafting, caminar al volcán. «Can» sirve para habilidad y posibilidad, y el verbo que sigue va sin «to» y sin -s.",
+        "points": [
+          "You can see the volcano from here.",
+          "You can't climb to the crater: it's dangerous.",
+          "Can you swim? → Yes, I can. / No, I can't.",
+          "Error típico: «She cans swim» ✗ → «She can swim» ✓"
+        ],
+        "vocab": [
+          [
+            "zip-lining",
+            "canopy"
+          ],
+          [
+            "rafting",
+            "rafting"
+          ],
+          [
+            "hot springs",
+            "aguas termales"
+          ],
+          [
+            "hike",
+            "caminata / caminar"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada actividad con su significado",
+          "pairs": [
+            [
+              "zip-lining",
+              "canopy"
+            ],
+            [
+              "hot springs",
+              "aguas termales"
+            ],
+            [
+              "waterfall",
+              "catarata"
+            ],
+            [
+              "hike",
+              "caminata"
+            ]
+          ],
+          "id": "ar-2-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: You ___ swim in the hot springs. It's fun!",
+          "options": [
+            "can",
+            "cans",
+            "can to"
+          ],
+          "answer": 0,
+          "explain": "Después de «can» el verbo va solo: can swim.",
+          "id": "ar-2-2"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "My",
+            "son",
+            "cans",
+            "ride",
+            "a",
+            "horse"
+          ],
+          "wrong": 2,
+          "fix": "can",
+          "explain": "«Can» nunca lleva -s: My son can ride a horse.",
+          "id": "ar-2-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "«Can you swim?» Respondé que no:",
+          "options": [
+            "No, I can't.",
+            "No, I don't.",
+            "No, I can't swim it."
+          ],
+          "answer": 0,
+          "explain": "La respuesta corta es «No, I can't».",
+          "id": "ar-2-4"
+        },
+        {
+          "type": "build",
+          "prompt": "No se puede subir al cráter",
+          "answer": "You can't climb to the crater",
+          "extra": [
+            "don't"
+          ],
+          "explain": "Negación de «can»: can't + verbo.",
+          "id": "ar-2-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "You can see the volcano from the hotel.",
+          "options": [
+            "You can see the volcano from the hotel.",
+            "You can't see the volcano from the hotel.",
+            "Can you see the volcano from the hotel?"
+          ],
+          "answer": 0,
+          "explain": "Dijo: «You can see…» → Se puede ver el volcán desde el hotel.",
+          "id": "ar-2-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: ___ I take photos at the waterfall?",
+          "options": [
+            "Can",
+            "Do",
+            "Am"
+          ],
+          "answer": 0,
+          "explain": "Para pedir permiso: Can I take photos?",
+          "id": "ar-2-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Sabe usted nadar?",
+          "answer": "Can you swim?",
+          "extra": [
+            "do"
+          ],
+          "explain": "Habilidad → Can you swim?",
+          "id": "ar-2-8"
+        }
+      ]
+    },
+    {
+      "id": "ar-3",
+      "title": "Have got y qué hay que llevar",
+      "goal": "Decir qué tiene uno y qué debe llevar",
+      "teach": {
+        "zeidy": "Antes de un tour hay que revisar la mochila. «Have got» es otra forma de decir «have» para cosas que uno tiene. Con he, she, it se usa «has got».",
+        "points": [
+          "I've got a raincoat. She's got a hat.",
+          "Have you got sunscreen? → Yes, I have. / No, I haven't.",
+          "Bring: water, sunscreen, insect repellent, a towel",
+          "Don't forget your swimsuit!"
+        ],
+        "vocab": [
+          [
+            "sunscreen",
+            "bloqueador"
+          ],
+          [
+            "insect repellent",
+            "repelente"
+          ],
+          [
+            "raincoat",
+            "capa / impermeable"
+          ],
+          [
+            "swimsuit",
+            "vestido de baño"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada objeto con su significado",
+          "pairs": [
+            [
+              "sunscreen",
+              "bloqueador"
+            ],
+            [
+              "towel",
+              "toalla"
+            ],
+            [
+              "raincoat",
+              "impermeable"
+            ],
+            [
+              "swimsuit",
+              "vestido de baño"
+            ]
+          ],
+          "id": "ar-3-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: ___ you got a towel?",
+          "options": [
+            "Have",
+            "Has",
+            "Do"
+          ],
+          "answer": 0,
+          "explain": "Con «you» se pregunta «Have you got…?».",
+          "id": "ar-3-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: My wife ___ got sunscreen.",
+          "options": [
+            "has",
+            "have",
+            "is"
+          ],
+          "answer": 0,
+          "explain": "Con «she» (my wife) va «has got».",
+          "id": "ar-3-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "«Have you got insect repellent?» Respondé que no:",
+          "options": [
+            "No, I haven't.",
+            "No, I don't got.",
+            "No, I haven't got it repellent."
+          ],
+          "answer": 0,
+          "explain": "La respuesta corta es «No, I haven't».",
+          "id": "ar-3-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "He",
+            "have",
+            "got",
+            "a",
+            "raincoat"
+          ],
+          "wrong": 1,
+          "fix": "has",
+          "explain": "Con «he» va «has got».",
+          "id": "ar-3-5"
+        },
+        {
+          "type": "build",
+          "prompt": "No olvide su vestido de baño",
+          "answer": "Don't forget your swimsuit",
+          "extra": [
+            "no"
+          ],
+          "explain": "Para recordar algo: Don't forget…",
+          "id": "ar-3-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Bring water, sunscreen and a towel.",
+          "options": [
+            "Bring water, sunscreen and a towel.",
+            "Bring water, sunglasses and a towel.",
+            "Buy water, sunscreen and a towel."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «Bring water, sunscreen and a towel.» → Traiga agua, bloqueador y una toalla.",
+          "id": "ar-3-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Tengo una capa en la mochila",
+          "answer": "I've got a raincoat in my backpack",
+          "extra": [
+            "has"
+          ],
+          "explain": "«Tengo» → I've got.",
+          "id": "ar-3-8"
+        }
+      ]
+    },
+    {
+      "id": "ar-4",
+      "title": "Ofrecer con would you like",
+      "goal": "Ofrecer cosas y tours con cortesía",
+      "teach": {
+        "zeidy": "Para vender un tour con elegancia se usa «Would you like…?». Es más amable que «Do you want…?». Después va un sustantivo o «to» + verbo.",
+        "points": [
+          "Would you like a coffee? → Yes, please. / No, thank you.",
+          "Would you like to visit the hot springs?",
+          "I'd like a table for two. (I'd = I would)",
+          "Error típico: «Would you like visit…?» ✗ → «to visit» ✓"
+        ],
+        "vocab": [
+          [
+            "Would you like…?",
+            "¿Le gustaría…?"
+          ],
+          [
+            "I'd like…",
+            "Me gustaría…"
+          ],
+          [
+            "Yes, please",
+            "Sí, por favor"
+          ],
+          [
+            "No, thank you",
+            "No, gracias"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: Would you like ___ the waterfall?",
+          "options": [
+            "to see",
+            "see",
+            "seeing"
+          ],
+          "answer": 0,
+          "explain": "Después de «would like» va «to» + verbo.",
+          "id": "ar-4-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cuál es la forma más amable de ofrecer café?",
+          "options": [
+            "Would you like a coffee?",
+            "Do you want coffee?",
+            "You want a coffee?"
+          ],
+          "answer": 0,
+          "explain": "«Would you like…?» es la forma cortés.",
+          "id": "ar-4-2"
+        },
+        {
+          "type": "build",
+          "prompt": "Me gustaría reservar un tour",
+          "answer": "I'd like to book a tour",
+          "extra": [
+            "want"
+          ],
+          "explain": "«Me gustaría» → I'd like to…",
+          "id": "ar-4-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Would",
+            "you",
+            "like",
+            "visit",
+            "the",
+            "hot",
+            "springs?"
+          ],
+          "wrong": 3,
+          "fix": "to visit",
+          "explain": "Falta «to»: Would you like to visit…?",
+          "id": "ar-4-4"
+        },
+        {
+          "type": "choice",
+          "prompt": "«Would you like some water?» Aceptá con cortesía:",
+          "options": [
+            "Yes, please.",
+            "Yes, I would like.",
+            "Yes, give me."
+          ],
+          "answer": 0,
+          "explain": "La respuesta natural es «Yes, please».",
+          "id": "ar-4-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Would you like to try zip-lining tomorrow?",
+          "options": [
+            "Would you like to try zip-lining tomorrow?",
+            "Would you like to try rafting tomorrow?",
+            "Do you like zip-lining?"
+          ],
+          "answer": 0,
+          "explain": "Preguntó: «Would you like to try zip-lining tomorrow?».",
+          "id": "ar-4-6"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase con su significado",
+          "pairs": [
+            [
+              "Would you like…?",
+              "¿Le gustaría…?"
+            ],
+            [
+              "I'd like…",
+              "Me gustaría…"
+            ],
+            [
+              "Do you like…?",
+              "¿Le gusta…?"
+            ],
+            [
+              "No, thank you",
+              "No, gracias"
+            ]
+          ],
+          "id": "ar-4-7"
+        },
+        {
+          "type": "choice",
+          "prompt": "Diferencia: «Do you like coffee?» pregunta…",
+          "options": [
+            "si le gusta el café en general",
+            "si quiere un café ahora",
+            "si tiene café"
+          ],
+          "answer": 0,
+          "explain": "«Do you like» pregunta gustos; «Would you like» ofrece algo ahora.",
+          "id": "ar-4-8"
+        }
+      ]
+    },
+    {
+      "id": "ar-5",
+      "title": "Comparar paquetes",
+      "goal": "Comparar dos tours para ayudar a decidir",
+      "teach": {
+        "zeidy": "Los turistas siempre preguntan cuál paquete es mejor. Para comparar: palabras cortas + -er + than; palabras largas: more + than. Y hay irregulares: good → better, bad → worse.",
+        "points": [
+          "cheap → cheaper than · big → bigger than",
+          "expensive → more expensive than · exciting → more exciting",
+          "good → better · bad → worse · far → farther",
+          "Package A is as long as package B. (igual de)"
+        ],
+        "vocab": [
+          [
+            "package",
+            "paquete"
+          ],
+          [
+            "cheaper than",
+            "más barato que"
+          ],
+          [
+            "more exciting",
+            "más emocionante"
+          ],
+          [
+            "better / worse",
+            "mejor / peor"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: The rafting tour is ___ than the hike.",
+          "options": [
+            "more exciting",
+            "excitinger",
+            "more excitinger"
+          ],
+          "answer": 0,
+          "explain": "Palabra larga → more exciting than.",
+          "id": "ar-5-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Package B is ___ than package A.",
+          "options": [
+            "cheaper",
+            "more cheap",
+            "cheapest"
+          ],
+          "answer": 0,
+          "explain": "Palabra corta → cheaper than.",
+          "id": "ar-5-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: This hotel is ___ than the other one.",
+          "options": [
+            "better",
+            "gooder",
+            "more good"
+          ],
+          "answer": 0,
+          "explain": "«Good» es irregular: better.",
+          "id": "ar-5-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "The",
+            "hot",
+            "springs",
+            "are",
+            "more",
+            "relaxing",
+            "that",
+            "the",
+            "pool"
+          ],
+          "wrong": 6,
+          "fix": "than",
+          "explain": "Para comparar se usa «than», no «that».",
+          "id": "ar-5-4"
+        },
+        {
+          "type": "build",
+          "prompt": "El tour de la mañana es más largo",
+          "answer": "The morning tour is longer",
+          "extra": [
+            "more"
+          ],
+          "explain": "Palabra corta → longer.",
+          "id": "ar-5-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada adjetivo con su comparativo",
+          "pairs": [
+            [
+              "big",
+              "bigger"
+            ],
+            [
+              "good",
+              "better"
+            ],
+            [
+              "bad",
+              "worse"
+            ],
+            [
+              "expensive",
+              "more expensive"
+            ]
+          ],
+          "id": "ar-5-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "The night tour is cheaper than the day tour.",
+          "options": [
+            "The night tour is cheaper than the day tour.",
+            "The night tour is cheaper than the boat tour.",
+            "The night tour is more expensive than the day tour."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «The night tour is cheaper than the day tour.»",
+          "id": "ar-5-7"
+        },
+        {
+          "type": "build",
+          "prompt": "El paquete A es tan largo como el B",
+          "answer": "Package A is as long as package B",
+          "extra": [
+            "than"
+          ],
+          "explain": "Igualdad → as + adjetivo + as.",
+          "id": "ar-5-8"
+        }
+      ]
+    },
+    {
+      "id": "ar-6",
+      "title": "Reglas de seguridad",
+      "goal": "Explicar reglas con must, have to y adverbios",
+      "teach": {
+        "zeidy": "La seguridad es primero. «Must» y «have to» son obligación; «mustn't» es prohibido; «don't have to» es que NO es necesario. Y los adverbios de modo dicen cómo hacer algo: slowly, carefully.",
+        "points": [
+          "You must wear a helmet. You have to sign this form.",
+          "You mustn't touch the animals. (prohibido)",
+          "You don't have to bring food. (no hace falta)",
+          "quick → quickly · careful → carefully · good → well"
+        ],
+        "vocab": [
+          [
+            "helmet",
+            "casco"
+          ],
+          [
+            "life jacket",
+            "chaleco salvavidas"
+          ],
+          [
+            "carefully",
+            "con cuidado"
+          ],
+          [
+            "slowly",
+            "despacio"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "En el rafting todos deben usar chaleco. Completá: You ___ wear a life jacket.",
+          "options": [
+            "must",
+            "mustn't",
+            "don't have to"
+          ],
+          "answer": 0,
+          "explain": "Obligación → must.",
+          "id": "ar-6-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Está prohibido darle comida a los monos. Completá: You ___ feed the monkeys.",
+          "options": [
+            "mustn't",
+            "don't have to",
+            "must"
+          ],
+          "answer": 0,
+          "explain": "Prohibido → mustn't.",
+          "id": "ar-6-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "El almuerzo está incluido. Completá: You ___ bring lunch.",
+          "options": [
+            "don't have to",
+            "mustn't",
+            "must"
+          ],
+          "answer": 0,
+          "explain": "No es necesario → don't have to.",
+          "id": "ar-6-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Walk ___ on the bridge.",
+          "options": [
+            "carefully",
+            "careful",
+            "care"
+          ],
+          "answer": 0,
+          "explain": "Para decir cómo se hace algo se usa el adverbio: carefully.",
+          "id": "ar-6-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "He",
+            "has",
+            "to",
+            "drives",
+            "slowly"
+          ],
+          "wrong": 3,
+          "fix": "drive",
+          "explain": "Después de «has to» el verbo va en forma base: has to drive.",
+          "id": "ar-6-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada adjetivo con su adverbio",
+          "pairs": [
+            [
+              "slow",
+              "slowly"
+            ],
+            [
+              "careful",
+              "carefully"
+            ],
+            [
+              "quick",
+              "quickly"
+            ],
+            [
+              "good",
+              "well"
+            ]
+          ],
+          "id": "ar-6-6"
+        },
+        {
+          "type": "build",
+          "prompt": "Tienen que usar casco",
+          "answer": "You have to wear a helmet",
+          "extra": [
+            "must"
+          ],
+          "explain": "Obligación → have to + verbo.",
+          "id": "ar-6-7"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué significa",
+          "say": "You mustn't swim in the river today.",
+          "options": [
+            "No se puede nadar hoy en el río",
+            "No hace falta nadar hoy en el río",
+            "Hay que nadar hoy en el río"
+          ],
+          "answer": 0,
+          "explain": "«Mustn't» significa prohibido.",
+          "id": "ar-6-8"
+        }
+      ]
+    },
+    {
+      "id": "ar-7",
+      "title": "Salud en el tour",
+      "goal": "Entender y ayudar cuando alguien se siente mal",
+      "teach": {
+        "zeidy": "A veces un turista se siente mal: calor, cansancio o un golpe. Hay que entender qué le pasa y saber ofrecer ayuda. Se usa «I have a…» para dolores y «I feel…» para cómo se siente.",
+        "points": [
+          "I have a headache / a stomachache / a sore throat",
+          "I feel dizzy / tired / sick",
+          "Do you need some medicine? You should drink water.",
+          "What's wrong? / What's the matter?"
+        ],
+        "vocab": [
+          [
+            "headache",
+            "dolor de cabeza"
+          ],
+          [
+            "dizzy",
+            "mareado"
+          ],
+          [
+            "medicine",
+            "medicina"
+          ],
+          [
+            "What's wrong?",
+            "¿Qué le pasa?"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada malestar con su significado",
+          "pairs": [
+            [
+              "headache",
+              "dolor de cabeza"
+            ],
+            [
+              "stomachache",
+              "dolor de estómago"
+            ],
+            [
+              "sore throat",
+              "dolor de garganta"
+            ],
+            [
+              "dizzy",
+              "mareado"
+            ]
+          ],
+          "id": "ar-7-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo preguntás «¿Qué le pasa?»",
+          "options": [
+            "What's wrong?",
+            "What's bad?",
+            "What happens you?"
+          ],
+          "answer": 0,
+          "explain": "«What's wrong?» o «What's the matter?».",
+          "id": "ar-7-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I ___ a headache.",
+          "options": [
+            "have",
+            "am",
+            "feel"
+          ],
+          "answer": 0,
+          "explain": "Los dolores van con «have»: I have a headache.",
+          "id": "ar-7-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "She",
+            "is",
+            "a",
+            "stomachache"
+          ],
+          "wrong": 1,
+          "fix": "has",
+          "explain": "Dolor → have/has: She has a stomachache.",
+          "id": "ar-7-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Me siento mareado",
+          "answer": "I feel dizzy",
+          "extra": [
+            "am"
+          ],
+          "explain": "«Me siento…» → I feel…",
+          "id": "ar-7-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "My daughter feels sick. Is there a pharmacy near here?",
+          "options": [
+            "My daughter feels sick. Is there a pharmacy near here?",
+            "My daughter feels tired. Is there a pharmacy near here?",
+            "My daughter is sick. Is there a hospital near here?"
+          ],
+          "answer": 0,
+          "explain": "Dijo: «My daughter feels sick. Is there a pharmacy near here?»",
+          "id": "ar-7-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "Un turista tiene calor y está cansado. ¿Qué le recomendás?",
+          "options": [
+            "You should drink some water and rest.",
+            "You should to drink water and rest.",
+            "You drink some water and rest, should."
+          ],
+          "answer": 0,
+          "explain": "Consejo → should + verbo.",
+          "id": "ar-7-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Necesita medicina?",
+          "answer": "Do you need some medicine?",
+          "extra": [
+            "medicines"
+          ],
+          "explain": "«Medicine» casi siempre va en singular: some medicine.",
+          "id": "ar-7-8"
+        }
+      ]
+    },
+    {
+      "id": "ar-8",
+      "title": "Reservar por teléfono",
+      "goal": "Tomar una reserva por teléfono sin perder datos",
+      "teach": {
+        "zeidy": "Por teléfono no se ve nada, así que hay que confirmar todo: nombre, fecha, cuántas personas y deletrear. Estas frases te hacen sonar profesional.",
+        "points": [
+          "Good morning, Arenal Tours. How can I help you?",
+          "Can I have your name, please? Could you spell that?",
+          "For how many people? For what date?",
+          "Let me check… · Your booking is confirmed."
+        ],
+        "vocab": [
+          [
+            "booking",
+            "reserva"
+          ],
+          [
+            "Could you spell that?",
+            "¿Me lo deletrea?"
+          ],
+          [
+            "Hold on, please",
+            "Un momento, por favor"
+          ],
+          [
+            "confirmed",
+            "confirmada"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "¿Cómo contestás el teléfono de la agencia?",
+          "options": [
+            "Good morning, Arenal Tours. How can I help you?",
+            "Hello, who is?",
+            "Yes? What do you want?"
+          ],
+          "answer": 0,
+          "explain": "Saludo, nombre de la empresa y ofrecer ayuda.",
+          "id": "ar-8-1"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Para cuántas personas?",
+          "answer": "For how many people?",
+          "extra": [
+            "much"
+          ],
+          "explain": "Personas se cuentan → how many.",
+          "id": "ar-8-2"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí el apellido",
+          "say": "My name is Rachel Grant. G, R, A, N, T.",
+          "options": [
+            "GRANT",
+            "GRAND",
+            "GRAHAM"
+          ],
+          "answer": 0,
+          "explain": "Deletreó G-R-A-N-T: Grant.",
+          "id": "ar-8-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "No entendiste el apellido. ¿Qué decís?",
+          "options": [
+            "Could you spell that, please?",
+            "Repeat!",
+            "What you say?"
+          ],
+          "answer": 0,
+          "explain": "«Could you spell that, please?» es lo más cortés.",
+          "id": "ar-8-4"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí la reserva",
+          "say": "For four people on March twentieth.",
+          "options": [
+            "4 personas, 20 de marzo",
+            "14 personas, 20 de marzo",
+            "4 personas, 12 de marzo"
+          ],
+          "answer": 0,
+          "explain": "Dijo «four people on March twentieth».",
+          "id": "ar-8-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase con su significado",
+          "pairs": [
+            [
+              "Hold on, please",
+              "Un momento, por favor"
+            ],
+            [
+              "Let me check",
+              "Déjeme revisar"
+            ],
+            [
+              "booking",
+              "reserva"
+            ],
+            [
+              "confirmed",
+              "confirmada"
+            ]
+          ],
+          "id": "ar-8-6"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Your",
+            "booking",
+            "are",
+            "confirmed"
+          ],
+          "wrong": 2,
+          "fix": "is",
+          "explain": "«Booking» es singular: Your booking is confirmed.",
+          "id": "ar-8-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Déjeme revisar la fecha",
+          "answer": "Let me check the date",
+          "extra": [
+            "to"
+          ],
+          "explain": "Después de «let me» el verbo va sin «to».",
+          "id": "ar-8-8"
+        }
+      ]
+    }
+  ],
+  "boss": {
+    "title": "Jefe final: vender el tour de aguas termales",
+    "character": "Mike Rivera",
+    "intro": "Mike y su pareja llegan a la agencia sin saber qué hacer. Convencelo de tomar el tour de aguas termales.",
+    "turns": [
+      {
+        "say": "Hi! We have one free day. What can we do here?",
+        "options": [
+          "You can visit the hot springs or go zip-lining. Would you like to see the packages?",
+          "You can visiting the hot springs or go zip-lining. Would you like see the packages?",
+          "You cans visit the hot springs. You like see the packages?"
+        ],
+        "answer": 0,
+        "explain": "«Can» + verbo base y «Would you like to…?»."
+      },
+      {
+        "say": "Which package is better, the hot springs or the rafting?",
+        "options": [
+          "The hot springs are more relaxing, and the rafting is more exciting.",
+          "The hot springs are relaxinger, and the rafting is more excitinger.",
+          "The hot springs are more relaxing that the rafting."
+        ],
+        "answer": 0,
+        "explain": "Palabras largas → more relaxing, more exciting."
+      },
+      {
+        "say": "Is the hot springs tour more expensive?",
+        "options": [
+          "No, it's cheaper. It's sixty dollars, and dinner is included.",
+          "No, it's more cheap. It's sixty dollars, and dinner is include.",
+          "No, it's cheapest. It's sixty dollar, and dinner included is."
+        ],
+        "answer": 0,
+        "explain": "Palabra corta → cheaper; «dinner is included»."
+      },
+      {
+        "say": "What do we have to bring?",
+        "options": [
+          "You have to bring a swimsuit and a towel. You don't have to bring food.",
+          "You must to bring a swimsuit and a towel. You mustn't bring food.",
+          "You have bring a swimsuit and a towel. You don't must bring food."
+        ],
+        "answer": 0,
+        "explain": "«Have to» + verbo; «don't have to» = no hace falta."
+      },
+      {
+        "say": "My wife sometimes gets dizzy in the heat. Is that a problem?",
+        "options": [
+          "She should drink a lot of water. There's also a nurse at the hot springs.",
+          "She should to drink a lot of water. There are a nurse at the hot springs.",
+          "She drink a lot of water should. There's a nurse at the hot springs."
+        ],
+        "answer": 0,
+        "explain": "«Should» + verbo base; «there's a nurse», singular."
+      },
+      {
+        "say": "Sounds great! Can we book it for tomorrow?",
+        "options": [
+          "Of course! Can I have your name, please? Could you spell it?",
+          "Of course! Can I have you name, please? Could you spelling it?",
+          "Of course! What is your name? Spell!"
+        ],
+        "answer": 0,
+        "explain": "Pedir datos con cortesía: Can I have your name…? Could you spell it?"
+      }
+    ],
+    "id": "ar-boss"
+  },
+  "stamp": {
+    "name": "FOR",
+    "label": "Ventas",
+    "zeidy": "¡Vendiste tu primer tour en inglés! Mike y su esposa se van felices a las aguas termales. Very good!"
+  }
+}

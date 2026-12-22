@@ -1,0 +1,1502 @@
+{
+  "id": "guanacaste",
+  "name": "Guanacaste",
+  "place": "Hotel de playa en Tamarindo, Guanacaste",
+  "level": "A2",
+  "intro": "¡Última zona de Costa Rica! Ahora estás en la recepción de un hotel de playa. Check-in, problemas, recados y despedidas: todo en inglés.",
+  "lessons": [
+    {
+      "id": "gu-1",
+      "title": "Check-in y la habitación",
+      "goal": "Recibir al huésped y explicar la habitación",
+      "teach": {
+        "zeidy": "Ahora trabajás en la recepción de un hotel en Guanacaste. Primero, el check-in. Para cosas que se prenden y apagan: turn on / turn off. Y ojo: «there is» presenta algo nuevo; «it» habla de algo ya mencionado.",
+        "points": [
+          "Welcome! Do you have a reservation? · Can I see your passport?",
+          "Your room is on the second floor. Here's your key card.",
+          "There's a safe in the closet. It's easy to use.",
+          "turn on / turn off the AC · Breakfast is from 6 to 10."
+        ],
+        "vocab": [
+          [
+            "key card",
+            "tarjeta de la habitación"
+          ],
+          [
+            "safe",
+            "caja fuerte"
+          ],
+          [
+            "turn on / turn off",
+            "encender / apagar"
+          ],
+          [
+            "AC",
+            "aire acondicionado"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "¿Cómo empezás el check-in?",
+          "options": [
+            "Welcome! Do you have a reservation?",
+            "Hello! You have reservation?",
+            "Welcome! Are you reservation?"
+          ],
+          "answer": 0,
+          "explain": "Pregunta con do: Do you have a reservation?",
+          "id": "gu-1-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: ___ a minibar in your room. ___ has drinks and snacks.",
+          "options": [
+            "There's / It",
+            "It's / There",
+            "There's / There"
+          ],
+          "answer": 0,
+          "explain": "There's presenta algo nuevo; it habla de lo ya mencionado.",
+          "id": "gu-1-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Please turn ___ the lights when you leave.",
+          "options": [
+            "off",
+            "on",
+            "out of"
+          ],
+          "answer": 0,
+          "explain": "Apagar → turn off.",
+          "id": "gu-1-3"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada objeto con su significado",
+          "pairs": [
+            [
+              "key card",
+              "tarjeta de la habitación"
+            ],
+            [
+              "safe",
+              "caja fuerte"
+            ],
+            [
+              "towel",
+              "toalla"
+            ],
+            [
+              "pillow",
+              "almohada"
+            ]
+          ],
+          "id": "gu-1-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Your",
+            "room",
+            "is",
+            "in",
+            "the",
+            "second",
+            "floor"
+          ],
+          "wrong": 3,
+          "fix": "on",
+          "explain": "Pisos → on the second floor.",
+          "id": "gu-1-5"
+        },
+        {
+          "type": "build",
+          "prompt": "Así se enciende el aire acondicionado",
+          "answer": "This is how you turn on the AC",
+          "extra": [
+            "open"
+          ],
+          "explain": "Encender aparatos → turn on.",
+          "id": "gu-1-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí el horario",
+          "say": "Breakfast is from six to ten in the restaurant.",
+          "options": [
+            "Desayuno de 6 a 10",
+            "Desayuno de 7 a 10",
+            "Desayuno de 6 a 12"
+          ],
+          "answer": 0,
+          "explain": "Dijo «from six to ten».",
+          "id": "gu-1-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Me permite su pasaporte?",
+          "answer": "Can I see your passport?",
+          "extra": [
+            "give"
+          ],
+          "explain": "Pedir documento: Can I see your passport?",
+          "id": "gu-1-8"
+        }
+      ]
+    },
+    {
+      "id": "gu-2",
+      "title": "Will para ofrecer y prometer",
+      "goal": "Ofrecer ayuda y hacer promesas al momento",
+      "teach": {
+        "zeidy": "Cuando decidís algo en el momento, o prometés algo, se usa «will»: «I'll call housekeeping right now». Es la palabra favorita de un buen recepcionista.",
+        "points": [
+          "I'll carry your bags. (ofrecer)",
+          "I'll send someone right away. (prometer)",
+          "Don't worry, it won't happen again.",
+          "Shall I call a taxi for you? (ofrecer, formal)"
+        ],
+        "vocab": [
+          [
+            "I'll…",
+            "Yo voy a… (ahora)"
+          ],
+          [
+            "won't",
+            "no (futuro)"
+          ],
+          [
+            "right away",
+            "enseguida"
+          ],
+          [
+            "Shall I…?",
+            "¿Quiere que yo…?"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "El huésped tiene muchas maletas. Ofrecé ayuda:",
+          "options": [
+            "I'll carry them for you.",
+            "I'm carry them for you.",
+            "I carry them for you tomorrow."
+          ],
+          "answer": 0,
+          "explain": "Decisión al momento → I'll.",
+          "id": "gu-2-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Don't worry. It ___ happen again.",
+          "options": [
+            "won't",
+            "willn't",
+            "doesn't will"
+          ],
+          "answer": 0,
+          "explain": "Negativo de will → won't.",
+          "id": "gu-2-2"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "will",
+            "to",
+            "call",
+            "housekeeping",
+            "now"
+          ],
+          "wrong": 2,
+          "fix": "call",
+          "explain": "Después de will va el verbo base, sin to.",
+          "id": "gu-2-3"
+        },
+        {
+          "type": "build",
+          "prompt": "Le mando a alguien enseguida",
+          "answer": "I'll send someone right away",
+          "extra": [
+            "will to"
+          ],
+          "explain": "Promesa → I'll + verbo.",
+          "id": "gu-2-4"
+        },
+        {
+          "type": "choice",
+          "prompt": "Forma formal de ofrecer:",
+          "options": [
+            "Shall I call a taxi for you?",
+            "Will I call a taxi for you?",
+            "Do I call a taxi for you?"
+          ],
+          "answer": 0,
+          "explain": "Ofrecer formalmente → Shall I…?",
+          "id": "gu-2-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "I'll check the room and call you back.",
+          "options": [
+            "I'll check the room and call you back.",
+            "I'll clean the room and call you back.",
+            "I check the room and call you back."
+          ],
+          "answer": 0,
+          "explain": "Dijo «I'll check the room and call you back».",
+          "id": "gu-2-6"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase con su significado",
+          "pairs": [
+            [
+              "I'll",
+              "yo voy a"
+            ],
+            [
+              "won't",
+              "no va a"
+            ],
+            [
+              "Shall I…?",
+              "¿Quiere que…?"
+            ],
+            [
+              "call back",
+              "devolver la llamada"
+            ]
+          ],
+          "id": "gu-2-7"
+        },
+        {
+          "type": "build",
+          "prompt": "No se preocupe, lo arreglaré",
+          "answer": "Don't worry, I'll fix it",
+          "extra": [
+            "fixed"
+          ],
+          "explain": "Promesa → I'll fix it.",
+          "id": "gu-2-8"
+        }
+      ]
+    },
+    {
+      "id": "gu-3",
+      "title": "Primer condicional",
+      "goal": "Decir qué pasa si se cumple algo",
+      "teach": {
+        "zeidy": "Para condiciones reales: If + presente, will + verbo. «If you need anything, I'll help you». ¡Ojo! Después de «if» NO va will.",
+        "points": [
+          "If you need anything, call the front desk.",
+          "If it rains, we'll move the dinner inside.",
+          "If you arrive late, I'll leave your key with security.",
+          "Error típico: «If it will rain…» ✗ → «If it rains…» ✓"
+        ],
+        "vocab": [
+          [
+            "If…",
+            "Si…"
+          ],
+          [
+            "front desk",
+            "recepción"
+          ],
+          [
+            "need anything",
+            "necesitar algo"
+          ],
+          [
+            "unless",
+            "a menos que"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: If you ___ anything, call me.",
+          "options": [
+            "need",
+            "will need",
+            "needs"
+          ],
+          "answer": 0,
+          "explain": "Después de if → presente.",
+          "id": "gu-3-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: If it rains, we ___ the dinner inside.",
+          "options": [
+            "will move",
+            "move will",
+            "moved"
+          ],
+          "answer": 0,
+          "explain": "Resultado → will + verbo.",
+          "id": "gu-3-2"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "If",
+            "you",
+            "will",
+            "be",
+            "late,",
+            "call",
+            "us"
+          ],
+          "wrong": 2,
+          "fix": "are",
+          "explain": "Después de if no va will: If you are late…",
+          "id": "gu-3-3"
+        },
+        {
+          "type": "build",
+          "prompt": "Si necesita algo, llame a recepción",
+          "answer": "If you need anything, call the front desk",
+          "extra": [
+            "will"
+          ],
+          "explain": "If + presente, imperativo.",
+          "id": "gu-3-4"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "If you want a late checkout, I'll ask my manager.",
+          "options": [
+            "If you want a late checkout, I'll ask my manager.",
+            "If you want an early checkout, I'll ask my manager.",
+            "If you want a late checkout, I ask my manager."
+          ],
+          "answer": 0,
+          "explain": "Dijo «I'll ask my manager».",
+          "id": "gu-3-5"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: If the guests ___ early, they will get a better room.",
+          "options": [
+            "book",
+            "will book",
+            "books"
+          ],
+          "answer": 0,
+          "explain": "Después de if → presente: book.",
+          "id": "gu-3-6"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada condición con su resultado",
+          "pairs": [
+            [
+              "If you're hungry,",
+              "the restaurant is open."
+            ],
+            [
+              "If it's sunny,",
+              "we'll go to the beach."
+            ],
+            [
+              "If you lose your key,",
+              "we'll make a new one."
+            ],
+            [
+              "If you need help,",
+              "call me."
+            ]
+          ],
+          "id": "gu-3-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Si llueve, nos quedaremos en el hotel",
+          "answer": "If it rains, we'll stay at the hotel",
+          "extra": [
+            "will rain"
+          ],
+          "explain": "If + presente, will + verbo.",
+          "id": "gu-3-8"
+        }
+      ]
+    },
+    {
+      "id": "gu-4",
+      "title": "Resolver problemas",
+      "goal": "Entender una queja de habitación y resolverla",
+      "teach": {
+        "zeidy": "Los huéspedes dicen «There's a problem with…», «The… doesn't work» o «The… is broken». Tu trabajo: entender, disculparte y ofrecer la solución.",
+        "points": [
+          "There's a problem with the shower. The water is cold.",
+          "The AC doesn't work. · The TV is broken.",
+          "I'm sorry for the inconvenience. I'll send maintenance.",
+          "Would you like to change rooms?"
+        ],
+        "vocab": [
+          [
+            "doesn't work",
+            "no funciona"
+          ],
+          [
+            "broken",
+            "dañado"
+          ],
+          [
+            "maintenance",
+            "mantenimiento"
+          ],
+          [
+            "inconvenience",
+            "molestia"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: The air conditioner ___ work.",
+          "options": [
+            "doesn't",
+            "don't",
+            "isn't"
+          ],
+          "answer": 0,
+          "explain": "The AC (it) → doesn't work.",
+          "id": "gu-4-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: There's a problem ___ the shower.",
+          "options": [
+            "with",
+            "of",
+            "in the"
+          ],
+          "answer": 0,
+          "explain": "a problem with…",
+          "id": "gu-4-2"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada problema con su significado",
+          "pairs": [
+            [
+              "broken",
+              "dañado"
+            ],
+            [
+              "noisy",
+              "ruidoso"
+            ],
+            [
+              "dirty",
+              "sucio"
+            ],
+            [
+              "leaking",
+              "goteando"
+            ]
+          ],
+          "id": "gu-4-3"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí el problema",
+          "say": "The Wi-Fi doesn't work in my room.",
+          "options": [
+            "El wifi no funciona",
+            "La TV no funciona",
+            "El wifi es lento"
+          ],
+          "answer": 0,
+          "explain": "Dijo «The Wi-Fi doesn't work».",
+          "id": "gu-4-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Disculpe la molestia",
+          "answer": "I'm sorry for the inconvenience",
+          "extra": [
+            "problem"
+          ],
+          "explain": "Disculpa formal: sorry for the inconvenience.",
+          "id": "gu-4-5"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "The",
+            "TV",
+            "are",
+            "broken"
+          ],
+          "wrong": 2,
+          "fix": "is",
+          "explain": "The TV → is broken.",
+          "id": "gu-4-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Qué ofrecés si no se puede arreglar rápido?",
+          "options": [
+            "Would you like to change rooms?",
+            "You want change room?",
+            "Would you like changing rooms?"
+          ],
+          "answer": 0,
+          "explain": "Would you like to + verbo.",
+          "id": "gu-4-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Mando a mantenimiento ahora mismo",
+          "answer": "I'll send maintenance right now",
+          "extra": [
+            "sending"
+          ],
+          "explain": "Promesa → I'll send.",
+          "id": "gu-4-8"
+        }
+      ]
+    },
+    {
+      "id": "gu-5",
+      "title": "Qué pasó: pasado continuo",
+      "goal": "Contar qué estaba pasando cuando ocurrió algo",
+      "teach": {
+        "zeidy": "Cuando un huésped cuenta un incidente: «I was sleeping when the alarm rang». La acción larga va en pasado continuo (was/were + -ing) y la interrupción en pasado simple.",
+        "points": [
+          "I was sleeping when the alarm rang.",
+          "We were having dinner when the lights went out.",
+          "What were you doing when it happened?",
+          "while + continuo: While I was swimming, someone took my towel."
+        ],
+        "vocab": [
+          [
+            "was sleeping",
+            "estaba durmiendo"
+          ],
+          [
+            "went out (lights)",
+            "se fue la luz"
+          ],
+          [
+            "while",
+            "mientras"
+          ],
+          [
+            "What happened?",
+            "¿Qué pasó?"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: I ___ a shower when the water stopped.",
+          "options": [
+            "was taking",
+            "took",
+            "were taking"
+          ],
+          "answer": 0,
+          "explain": "Acción larga → was taking.",
+          "id": "gu-5-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: We were eating when the lights ___ out.",
+          "options": [
+            "went",
+            "were going",
+            "go"
+          ],
+          "answer": 0,
+          "explain": "Interrupción → pasado simple: went.",
+          "id": "gu-5-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: What ___ you doing at 10 p.m.?",
+          "options": [
+            "were",
+            "did",
+            "was"
+          ],
+          "answer": 0,
+          "explain": "You → were doing.",
+          "id": "gu-5-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "They",
+            "was",
+            "swimming",
+            "when",
+            "it",
+            "started",
+            "to",
+            "rain"
+          ],
+          "wrong": 1,
+          "fix": "were",
+          "explain": "They → were swimming.",
+          "id": "gu-5-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Mientras yo dormía, alguien tocó la puerta",
+          "answer": "While I was sleeping, someone knocked on the door",
+          "extra": [
+            "slept"
+          ],
+          "explain": "While + pasado continuo.",
+          "id": "gu-5-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "I was reading by the pool when my phone fell in the water.",
+          "options": [
+            "I was reading by the pool when my phone fell in the water.",
+            "I was relaxing by the pool when my phone fell in the water.",
+            "I read by the pool when my phone fell in the water."
+          ],
+          "answer": 0,
+          "explain": "Dijo «I was reading by the pool…».",
+          "id": "gu-5-6"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada verbo con su pasado continuo",
+          "pairs": [
+            [
+              "sleep",
+              "was sleeping"
+            ],
+            [
+              "eat",
+              "was eating"
+            ],
+            [
+              "swim",
+              "was swimming"
+            ],
+            [
+              "have",
+              "was having"
+            ]
+          ],
+          "id": "gu-5-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Qué pasó anoche?",
+          "answer": "What happened last night?",
+          "extra": [
+            "did happen"
+          ],
+          "explain": "Pregunta de sujeto: What happened?",
+          "id": "gu-5-8"
+        }
+      ]
+    },
+    {
+      "id": "gu-6",
+      "title": "Disculparse bien",
+      "goal": "Pedir disculpas de manera profesional",
+      "teach": {
+        "zeidy": "Una buena disculpa tiene tres partes: reconocer, disculparse y ofrecer algo. Y para aceptar una disculpa: «Don't worry about it» o «That's okay».",
+        "points": [
+          "I'm really sorry about the noise last night.",
+          "I apologize for the mistake with your booking.",
+          "To make up for it, we'd like to offer you a free dinner.",
+          "That's okay. / Don't worry about it. / No problem."
+        ],
+        "vocab": [
+          [
+            "I apologize",
+            "Me disculpo"
+          ],
+          [
+            "make up for it",
+            "compensarlo"
+          ],
+          [
+            "mistake",
+            "error"
+          ],
+          [
+            "Don't worry about it",
+            "No se preocupe"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: I apologize ___ the mistake.",
+          "options": [
+            "for",
+            "of",
+            "about of"
+          ],
+          "answer": 0,
+          "explain": "apologize for…",
+          "id": "gu-6-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo aceptás una disculpa?",
+          "options": [
+            "Don't worry about it.",
+            "Don't worry for it.",
+            "No worry it."
+          ],
+          "answer": 0,
+          "explain": "Don't worry about it.",
+          "id": "gu-6-2"
+        },
+        {
+          "type": "build",
+          "prompt": "Lo siento mucho por el ruido",
+          "answer": "I'm really sorry about the noise",
+          "extra": [
+            "sound"
+          ],
+          "explain": "sorry about + cosa.",
+          "id": "gu-6-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "We",
+            "would",
+            "like",
+            "offer",
+            "you",
+            "a",
+            "free",
+            "breakfast"
+          ],
+          "wrong": 3,
+          "fix": "to offer",
+          "explain": "would like + to + verbo.",
+          "id": "gu-6-4"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "We're very sorry. To make up for it, dinner is on us tonight.",
+          "options": [
+            "We're very sorry. To make up for it, dinner is on us tonight.",
+            "We're very sorry. To make up for it, dinner is on time tonight.",
+            "We're very sorry. To make it up, breakfast is on us tonight."
+          ],
+          "answer": 0,
+          "explain": "Dijo «dinner is on us» → la cena va por cuenta del hotel.",
+          "id": "gu-6-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase con su significado",
+          "pairs": [
+            [
+              "It's on us",
+              "Va por cuenta nuestra"
+            ],
+            [
+              "mistake",
+              "error"
+            ],
+            [
+              "I apologize",
+              "Me disculpo"
+            ],
+            [
+              "make up for it",
+              "compensarlo"
+            ]
+          ],
+          "id": "gu-6-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Qué disculpa suena más profesional?",
+          "options": [
+            "I'm very sorry. I'll fix it right away.",
+            "Sorry, it's not my fault.",
+            "Okay, sorry, whatever."
+          ],
+          "answer": 0,
+          "explain": "Reconocer y ofrecer solución.",
+          "id": "gu-6-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Fue un error nuestro",
+          "answer": "It was our mistake",
+          "extra": [
+            "us"
+          ],
+          "explain": "Posesivo → our mistake.",
+          "id": "gu-6-8"
+        }
+      ]
+    },
+    {
+      "id": "gu-7",
+      "title": "Have you ever…?",
+      "goal": "Preguntar por experiencias de vida",
+      "teach": {
+        "zeidy": "Para preguntar por experiencias (sin importar cuándo) se usa el present perfect: «Have you ever been to Costa Rica?». Es have/has + participio.",
+        "points": [
+          "Have you ever been to Costa Rica? → Yes, I have. / No, never.",
+          "I've visited Tamarindo twice.",
+          "She has never seen a turtle.",
+          "been, seen, tried, eaten, done, gone"
+        ],
+        "vocab": [
+          [
+            "Have you ever…?",
+            "¿Alguna vez ha…?"
+          ],
+          [
+            "I've been…",
+            "He estado…"
+          ],
+          [
+            "never",
+            "nunca"
+          ],
+          [
+            "twice",
+            "dos veces"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: Have you ever ___ a sea turtle?",
+          "options": [
+            "seen",
+            "saw",
+            "see"
+          ],
+          "answer": 0,
+          "explain": "Present perfect → participio: seen.",
+          "id": "gu-7-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: She ___ never tried surfing.",
+          "options": [
+            "has",
+            "have",
+            "is"
+          ],
+          "answer": 0,
+          "explain": "She → has.",
+          "id": "gu-7-2"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada verbo con su participio",
+          "pairs": [
+            [
+              "see",
+              "seen"
+            ],
+            [
+              "eat",
+              "eaten"
+            ],
+            [
+              "go",
+              "gone / been"
+            ],
+            [
+              "do",
+              "done"
+            ]
+          ],
+          "id": "gu-7-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Have",
+            "you",
+            "ever",
+            "eat",
+            "gallo",
+            "pinto?"
+          ],
+          "wrong": 3,
+          "fix": "eaten",
+          "explain": "Present perfect → eaten.",
+          "id": "gu-7-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Nunca he estado en Guanacaste",
+          "answer": "I've never been to Guanacaste",
+          "extra": [
+            "was"
+          ],
+          "explain": "Experiencia → I've never been to…",
+          "id": "gu-7-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "We've been to Costa Rica three times.",
+          "options": [
+            "We've been to Costa Rica three times.",
+            "We've been to Costa Rica two times.",
+            "We went to Costa Rica three times."
+          ],
+          "answer": 0,
+          "explain": "Dijo «three times».",
+          "id": "gu-7-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "«Have you ever surfed?» Respondé que sí:",
+          "options": [
+            "Yes, I have.",
+            "Yes, I did.",
+            "Yes, I surfed ever."
+          ],
+          "answer": 0,
+          "explain": "Respuesta corta: Yes, I have.",
+          "id": "gu-7-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Alguna vez ha probado el ceviche?",
+          "answer": "Have you ever tried ceviche?",
+          "extra": [
+            "try"
+          ],
+          "explain": "Have you ever + participio.",
+          "id": "gu-7-8"
+        }
+      ]
+    },
+    {
+      "id": "gu-8",
+      "title": "Recados: preguntas de sujeto y objeto",
+      "goal": "Tomar y dar recados correctamente",
+      "teach": {
+        "zeidy": "En la recepción tomás recados. Ojo con la diferencia: «Who called?» (quién llamó, sin did) y «Who did you call?» (a quién llamó usted, con did).",
+        "points": [
+          "Who called? → Mr. Smith called.",
+          "Who did you call? → I called the taxi company.",
+          "What happened? (sujeto, sin did)",
+          "Can I take a message? · I'll give her the message."
+        ],
+        "vocab": [
+          [
+            "Can I take a message?",
+            "¿Le dejo un recado?"
+          ],
+          [
+            "Who called?",
+            "¿Quién llamó?"
+          ],
+          [
+            "Who did you call?",
+            "¿A quién llamó?"
+          ],
+          [
+            "give the message",
+            "dar el recado"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Querés saber quién llamó. ¿Cómo preguntás?",
+          "options": [
+            "Who called?",
+            "Who did call?",
+            "Who did you call?"
+          ],
+          "answer": 0,
+          "explain": "Pregunta de sujeto → sin did: Who called?",
+          "id": "gu-8-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Querés saber a quién llamó el huésped:",
+          "options": [
+            "Who did you call?",
+            "Who called you?",
+            "Who you called?"
+          ],
+          "answer": 0,
+          "explain": "Pregunta de objeto → con did.",
+          "id": "gu-8-2"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Who",
+            "call",
+            "you",
+            "this",
+            "morning?"
+          ],
+          "wrong": 1,
+          "fix": "called",
+          "explain": "Pregunta de sujeto en pasado: Who called you this morning?",
+          "id": "gu-8-3"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Desea dejar un recado?",
+          "answer": "Would you like to leave a message?",
+          "extra": [
+            "let"
+          ],
+          "explain": "Dejar un recado → leave a message.",
+          "id": "gu-8-4"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Can you tell Mrs. Brown that her driver is waiting?",
+          "options": [
+            "Can you tell Mrs. Brown that her driver is waiting?",
+            "Can you tell Mrs. Brown that her daughter is waiting?",
+            "Can you call Mrs. Brown? Her driver is waiting."
+          ],
+          "answer": 0,
+          "explain": "Recado: el chofer de la señora Brown la espera.",
+          "id": "gu-8-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada pregunta con su respuesta",
+          "pairs": [
+            [
+              "Who called?",
+              "Mr. Lee called."
+            ],
+            [
+              "Who did you call?",
+              "I called a taxi."
+            ],
+            [
+              "What happened?",
+              "The AC broke."
+            ],
+            [
+              "What did you see?",
+              "I saw a monkey."
+            ]
+          ],
+          "id": "gu-8-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: What ___ in room 204? There was a lot of noise.",
+          "options": [
+            "happened",
+            "did happen",
+            "did it happened"
+          ],
+          "answer": 0,
+          "explain": "Pregunta de sujeto → happened.",
+          "id": "gu-8-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Le daré el recado",
+          "answer": "I'll give her the message",
+          "extra": [
+            "say"
+          ],
+          "explain": "give + persona + the message.",
+          "id": "gu-8-8"
+        }
+      ]
+    },
+    {
+      "id": "gu-9",
+      "title": "Reseñas y emociones",
+      "goal": "Entender opiniones y emociones de los huéspedes",
+      "teach": {
+        "zeidy": "Los huéspedes escriben reseñas: unas felices, otras decepcionadas. Hay que entender sus emociones y responder bien: surprised, disappointed, impressed, satisfied.",
+        "points": [
+          "We were impressed by the view.",
+          "I was disappointed with the breakfast.",
+          "The staff were very helpful.",
+          "Thank you for your review. We're glad you enjoyed your stay."
+        ],
+        "vocab": [
+          [
+            "disappointed",
+            "decepcionado"
+          ],
+          [
+            "impressed",
+            "impresionado"
+          ],
+          [
+            "surprised",
+            "sorprendido"
+          ],
+          [
+            "helpful",
+            "servicial"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada emoción con su significado",
+          "pairs": [
+            [
+              "disappointed",
+              "decepcionado"
+            ],
+            [
+              "impressed",
+              "impresionado"
+            ],
+            [
+              "surprised",
+              "sorprendido"
+            ],
+            [
+              "satisfied",
+              "satisfecho"
+            ]
+          ],
+          "id": "gu-9-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: We were ___ by the beautiful sunset.",
+          "options": [
+            "impressed",
+            "impressing",
+            "impress"
+          ],
+          "answer": 0,
+          "explain": "Cómo se sintieron → -ed: impressed.",
+          "id": "gu-9-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: The service was ___. (decepcionante)",
+          "options": [
+            "disappointing",
+            "disappointed",
+            "disappoint"
+          ],
+          "answer": 0,
+          "explain": "Lo que causa la emoción → -ing.",
+          "id": "gu-9-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "The",
+            "staff",
+            "was",
+            "very",
+            "help"
+          ],
+          "wrong": 4,
+          "fix": "helpful",
+          "explain": "Adjetivo: helpful.",
+          "id": "gu-9-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Nos alegra que disfrutara su estadía",
+          "answer": "We're glad you enjoyed your stay",
+          "extra": [
+            "enjoy"
+          ],
+          "explain": "Pasado → enjoyed.",
+          "id": "gu-9-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué dice la reseña",
+          "say": "Great location, but I was disappointed with the pool.",
+          "options": [
+            "Buena ubicación, pero la piscina decepcionó",
+            "Mala ubicación y la piscina decepcionó",
+            "Buena ubicación y una piscina increíble"
+          ],
+          "answer": 0,
+          "explain": "La reseña elogia la ubicación pero no la piscina.",
+          "id": "gu-9-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo respondés a una reseña negativa?",
+          "options": [
+            "Thank you for your feedback. We're sorry, and we will improve.",
+            "You are wrong about the pool.",
+            "Thank you for your feedback. We will improving."
+          ],
+          "answer": 0,
+          "explain": "Agradecer, disculparse y prometer mejorar.",
+          "id": "gu-9-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Fue una sorpresa maravillosa",
+          "answer": "It was a wonderful surprise",
+          "extra": [
+            "surprised"
+          ],
+          "explain": "Sustantivo → a surprise.",
+          "id": "gu-9-8"
+        }
+      ]
+    },
+    {
+      "id": "gu-10",
+      "title": "La despedida",
+      "goal": "Hacer el check-out y despedir al huésped",
+      "teach": {
+        "zeidy": "Último día del huésped. Check-out, cuentas, taxi al aeropuerto y una despedida que lo haga querer volver.",
+        "points": [
+          "How was your stay? · Did you enjoy your stay?",
+          "Here's your receipt. Your taxi will be here at 10.",
+          "Have a safe trip! We hope to see you again.",
+          "Don't forget your passport in the safe!"
+        ],
+        "vocab": [
+          [
+            "check-out",
+            "salida del hotel"
+          ],
+          [
+            "receipt",
+            "recibo"
+          ],
+          [
+            "Have a safe trip!",
+            "¡Buen viaje!"
+          ],
+          [
+            "We hope to see you again",
+            "Esperamos verlo de nuevo"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "¿Cómo preguntás por la estadía?",
+          "options": [
+            "How was your stay?",
+            "How is your stay was?",
+            "How did be your stay?"
+          ],
+          "answer": 0,
+          "explain": "Pasado → How was your stay?",
+          "id": "gu-10-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Your taxi ___ be here at ten.",
+          "options": [
+            "will",
+            "is",
+            "does"
+          ],
+          "answer": 0,
+          "explain": "Futuro → will be.",
+          "id": "gu-10-2"
+        },
+        {
+          "type": "build",
+          "prompt": "Esperamos verlo de nuevo",
+          "answer": "We hope to see you again",
+          "extra": [
+            "seeing"
+          ],
+          "explain": "hope + to + verbo.",
+          "id": "gu-10-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Have",
+            "a",
+            "safety",
+            "trip!"
+          ],
+          "wrong": 2,
+          "fix": "safe",
+          "explain": "Adjetivo: a safe trip.",
+          "id": "gu-10-4"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Don't forget your passport in the safe!",
+          "options": [
+            "Don't forget your passport in the safe!",
+            "Don't forget your passport at the desk!",
+            "Don't forget your phone in the safe!"
+          ],
+          "answer": 0,
+          "explain": "Recordatorio: el pasaporte en la caja fuerte.",
+          "id": "gu-10-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase con su significado",
+          "pairs": [
+            [
+              "receipt",
+              "recibo"
+            ],
+            [
+              "check-out",
+              "salida del hotel"
+            ],
+            [
+              "Have a safe trip!",
+              "¡Buen viaje!"
+            ],
+            [
+              "Come back soon!",
+              "¡Vuelva pronto!"
+            ]
+          ],
+          "id": "gu-10-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "El huésped dice «Thank you for everything!». ¿Qué respondés?",
+          "options": [
+            "It was a pleasure. Come back soon!",
+            "It was pleasure. Come soon back!",
+            "Of nothing. Come back soon!"
+          ],
+          "answer": 0,
+          "explain": "It was a pleasure.",
+          "id": "gu-10-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Disfrutó su estadía?",
+          "answer": "Did you enjoy your stay?",
+          "extra": [
+            "enjoyed"
+          ],
+          "explain": "Después de did → enjoy.",
+          "id": "gu-10-8"
+        }
+      ]
+    }
+  ],
+  "boss": {
+    "title": "Jefe final: recepción en temporada alta",
+    "character": "Mr. & Mrs. Daniels",
+    "intro": "Es Semana Santa, el hotel está lleno y los Daniels llegan cansados después de un vuelo largo. Atendelos de principio a fin.",
+    "turns": [
+      {
+        "say": "Hi, we have a reservation under Daniels. We're exhausted!",
+        "options": [
+          "Welcome! Can I see your passports, please? Your room is on the third floor.",
+          "Welcome! Can I see your passports, please? Your room is in the third floor.",
+          "Welcome! I see your passports? Your room is on third floor."
+        ],
+        "answer": 0,
+        "explain": "on the third floor."
+      },
+      {
+        "say": "Our room is very hot. The air conditioner doesn't work.",
+        "options": [
+          "I'm so sorry for the inconvenience. I'll send maintenance right away.",
+          "I'm so sorry for the inconvenience. I send maintenance tomorrow maybe.",
+          "Sorry. I will to send maintenance right away."
+        ],
+        "answer": 0,
+        "explain": "Disculpa + I'll + verbo."
+      },
+      {
+        "say": "What if they can't fix it tonight?",
+        "options": [
+          "If they can't fix it, we'll move you to another room.",
+          "If they won't fix it, we move you to another room.",
+          "If they can't fix it, we moving you to another room."
+        ],
+        "answer": 0,
+        "explain": "Primer condicional: if + presente, will."
+      },
+      {
+        "say": "Also, someone called our room. Who called?",
+        "options": [
+          "Your tour guide called. He'll pick you up at 8 tomorrow.",
+          "Your tour guide did call. He picks up you at 8 tomorrow.",
+          "Your tour guide calling. He'll picked you up at 8 tomorrow."
+        ],
+        "answer": 0,
+        "explain": "Pregunta de sujeto → called; pick you up."
+      },
+      {
+        "say": "Thanks. Have you ever seen the turtles at Ostional?",
+        "options": [
+          "Yes, I have. It's an amazing experience. You should go!",
+          "Yes, I did. It's an amazed experience. You should to go!",
+          "Yes, I've saw. It's amazing experience."
+        ],
+        "answer": 0,
+        "explain": "Yes, I have; amazing; should + verbo."
+      },
+      {
+        "say": "We had a wonderful stay. Thank you!",
+        "options": [
+          "It was a pleasure. Have a safe trip, and we hope to see you again!",
+          "It was pleasure. Have a safety trip, and we hope see you again!",
+          "Of nothing. Have safe trip and hope seeing you again!"
+        ],
+        "answer": 0,
+        "explain": "It was a pleasure; safe trip; hope to see."
+      }
+    ],
+    "id": "gu-boss"
+  },
+  "stamp": {
+    "name": "GTE",
+    "label": "Hotel",
+    "zeidy": "¡Sobreviviste a la temporada alta en la recepción! Terminaste Costa Rica: ya podés con el viaje grande. Very good!"
+  }
+}

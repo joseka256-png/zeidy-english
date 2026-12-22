@@ -1,0 +1,1360 @@
+{
+  "id": "monteverde",
+  "name": "Monteverde",
+  "place": "Bosque nuboso, puentes colgantes y tour de noche",
+  "level": "A2",
+  "intro": "¡Bienvenido al bosque nuboso! Aquí guiamos familias entre puentes colgantes, perezosos y colibríes. Vamos a describir, comparar y recomendar en inglés.",
+  "lessons": [
+    {
+      "id": "mv-1",
+      "title": "Animales y naturaleza",
+      "goal": "Nombrar los animales y lo que hay en el bosque",
+      "teach": {
+        "zeidy": "¡Monteverde es un bosque nuboso! Los turistas quieren ver animales. Primero aprendamos sus nombres y lo que hay en el bosque.",
+        "points": [
+          "sloth, toucan, monkey, hummingbird, frog, snake",
+          "tree, leaf (leaves), branch, bridge, trail",
+          "There's a sloth in that tree! Look at its long arms.",
+          "Plurales raros: leaf → leaves · mouse → mice"
+        ],
+        "vocab": [
+          [
+            "sloth",
+            "perezoso"
+          ],
+          [
+            "hummingbird",
+            "colibrí"
+          ],
+          [
+            "trail",
+            "sendero"
+          ],
+          [
+            "hanging bridge",
+            "puente colgante"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada animal con su significado",
+          "pairs": [
+            [
+              "sloth",
+              "perezoso"
+            ],
+            [
+              "toucan",
+              "tucán"
+            ],
+            [
+              "hummingbird",
+              "colibrí"
+            ],
+            [
+              "frog",
+              "rana"
+            ]
+          ],
+          "id": "mv-1-1"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra del bosque con su significado",
+          "pairs": [
+            [
+              "tree",
+              "árbol"
+            ],
+            [
+              "leaves",
+              "hojas"
+            ],
+            [
+              "branch",
+              "rama"
+            ],
+            [
+              "trail",
+              "sendero"
+            ]
+          ],
+          "id": "mv-1-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cuál es el plural de «leaf»?",
+          "options": [
+            "leaves",
+            "leafs",
+            "leafes"
+          ],
+          "answer": 0,
+          "explain": "Es irregular: one leaf → two leaves.",
+          "id": "mv-1-3"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Look! There's a toucan on that branch.",
+          "options": [
+            "Look! There's a toucan on that branch.",
+            "Look! There's a monkey on that branch.",
+            "Look! There's a toucan on that bridge."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «There's a toucan on that branch.»",
+          "id": "mv-1-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Hay un perezoso en ese árbol",
+          "answer": "There's a sloth in that tree",
+          "extra": [
+            "on"
+          ],
+          "explain": "En un árbol → in the tree.",
+          "id": "mv-1-5"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "We",
+            "saw",
+            "three",
+            "monkey",
+            "today"
+          ],
+          "wrong": 3,
+          "fix": "monkeys",
+          "explain": "Tres monos → plural: monkeys.",
+          "id": "mv-1-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo se dice «puente colgante»?",
+          "options": [
+            "hanging bridge",
+            "bridge hanging",
+            "hang bridge"
+          ],
+          "answer": 0,
+          "explain": "El adjetivo va antes: hanging bridge.",
+          "id": "mv-1-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Siga el sendero",
+          "answer": "Follow the trail",
+          "extra": [
+            "street"
+          ],
+          "explain": "«Sendero» es «trail».",
+          "id": "mv-1-8"
+        }
+      ]
+    },
+    {
+      "id": "mv-2",
+      "title": "Adjetivos para describir",
+      "goal": "Describir animales y lugares con buenos adjetivos",
+      "teach": {
+        "zeidy": "Un buen guía describe. Los adjetivos van antes del sustantivo y nunca llevan plural. ¡Y hay muchos más que «nice»!",
+        "points": [
+          "a tiny frog · a huge tree · colorful birds",
+          "Los adjetivos no cambian: two green frogs (no «greens»)",
+          "-ed para cómo me siento / -ing para lo que causa: I'm bored / The tour is boring",
+          "beautiful, amazing, quiet, wet, foggy, dangerous"
+        ],
+        "vocab": [
+          [
+            "tiny",
+            "diminuto"
+          ],
+          [
+            "huge",
+            "enorme"
+          ],
+          [
+            "colorful",
+            "colorido"
+          ],
+          [
+            "foggy",
+            "con neblina"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: Look at those ___ birds!",
+          "options": [
+            "colorful",
+            "colorfuls",
+            "colorfully"
+          ],
+          "answer": 0,
+          "explain": "Los adjetivos no llevan plural: colorful birds.",
+          "id": "mv-2-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cuál está bien?",
+          "options": [
+            "a tiny red frog",
+            "a frog tiny red",
+            "a red frog tiny"
+          ],
+          "answer": 0,
+          "explain": "Los adjetivos van antes del sustantivo.",
+          "id": "mv-2-2"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada adjetivo con su significado",
+          "pairs": [
+            [
+              "tiny",
+              "diminuto"
+            ],
+            [
+              "huge",
+              "enorme"
+            ],
+            [
+              "quiet",
+              "silencioso"
+            ],
+            [
+              "wet",
+              "mojado"
+            ]
+          ],
+          "id": "mv-2-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: The kids are ___. They want to go home.",
+          "options": [
+            "bored",
+            "boring",
+            "bore"
+          ],
+          "answer": 0,
+          "explain": "Cómo se sienten → -ed: bored.",
+          "id": "mv-2-4"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: The night tour was ___! We saw a snake.",
+          "options": [
+            "amazing",
+            "amazed",
+            "amaze"
+          ],
+          "answer": 0,
+          "explain": "Lo que causa la sensación → -ing: amazing.",
+          "id": "mv-2-5"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "The",
+            "trail",
+            "is",
+            "very",
+            "dangerous",
+            "and",
+            "wets"
+          ],
+          "wrong": 6,
+          "fix": "wet",
+          "explain": "Los adjetivos no llevan -s: wet.",
+          "id": "mv-2-6"
+        },
+        {
+          "type": "build",
+          "prompt": "Es un árbol enorme",
+          "answer": "It's a huge tree",
+          "extra": [
+            "tree huge"
+          ],
+          "explain": "Adjetivo antes del sustantivo: a huge tree.",
+          "id": "mv-2-7"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "The forest is very foggy and quiet today.",
+          "options": [
+            "The forest is very foggy and quiet today.",
+            "The forest is very funny and quiet today.",
+            "The forest is very foggy and quite today."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «foggy and quiet» → con neblina y silencioso.",
+          "id": "mv-2-8"
+        }
+      ]
+    },
+    {
+      "id": "mv-3",
+      "title": "Comparativos en el bosque",
+      "goal": "Comparar animales y lugares",
+      "teach": {
+        "zeidy": "Ya comparaste paquetes en Arenal; ahora comparemos animales. Recordá: -er para palabras cortas, more para largas, y ojo con las que terminan en -y: heavy → heavier.",
+        "points": [
+          "small → smaller · big → bigger (se dobla la consonante)",
+          "heavy → heavier · noisy → noisier",
+          "dangerous → more dangerous",
+          "less + adjetivo: This trail is less difficult."
+        ],
+        "vocab": [
+          [
+            "heavier",
+            "más pesado"
+          ],
+          [
+            "noisier",
+            "más ruidoso"
+          ],
+          [
+            "less difficult",
+            "menos difícil"
+          ],
+          [
+            "than",
+            "que"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: A monkey is ___ than a sloth.",
+          "options": [
+            "faster",
+            "more fast",
+            "fastest"
+          ],
+          "answer": 0,
+          "explain": "Palabra corta → faster.",
+          "id": "mv-3-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Howler monkeys are ___ than spider monkeys.",
+          "options": [
+            "noisier",
+            "noisyer",
+            "more noisy"
+          ],
+          "answer": 0,
+          "explain": "Terminada en -y → noisier.",
+          "id": "mv-3-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: A toucan is ___ than a hummingbird.",
+          "options": [
+            "bigger",
+            "biger",
+            "more big"
+          ],
+          "answer": 0,
+          "explain": "«Big» dobla la g: bigger.",
+          "id": "mv-3-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "This",
+            "trail",
+            "is",
+            "more",
+            "easy",
+            "than",
+            "the",
+            "other"
+          ],
+          "wrong": 3,
+          "fix": "easier",
+          "explain": "Easy → easier (sin more).",
+          "id": "mv-3-4"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada adjetivo con su comparativo",
+          "pairs": [
+            [
+              "heavy",
+              "heavier"
+            ],
+            [
+              "big",
+              "bigger"
+            ],
+            [
+              "far",
+              "farther"
+            ],
+            [
+              "beautiful",
+              "more beautiful"
+            ]
+          ],
+          "id": "mv-3-5"
+        },
+        {
+          "type": "build",
+          "prompt": "Este sendero es menos difícil",
+          "answer": "This trail is less difficult",
+          "extra": [
+            "more"
+          ],
+          "explain": "Menos → less + adjetivo.",
+          "id": "mv-3-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "The snake is more dangerous than the frog.",
+          "options": [
+            "The snake is more dangerous than the frog.",
+            "The snake is less dangerous than the frog.",
+            "The snake is more dangerous than the fog."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «more dangerous than the frog».",
+          "id": "mv-3-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Hoy está más húmedo que ayer",
+          "answer": "Today is wetter than yesterday",
+          "extra": [
+            "more"
+          ],
+          "explain": "Wet → wetter.",
+          "id": "mv-3-8"
+        }
+      ]
+    },
+    {
+      "id": "mv-4",
+      "title": "Superlativos",
+      "goal": "Decir cuál es el más… de todos",
+      "teach": {
+        "zeidy": "Para el «más… de todos» se usa the + -est, o the most para palabras largas. Siempre lleva «the».",
+        "points": [
+          "the tallest tree · the biggest bridge",
+          "the most beautiful bird · the most dangerous snake",
+          "good → the best · bad → the worst",
+          "It's the best tour in Costa Rica. (in + lugar)"
+        ],
+        "vocab": [
+          [
+            "the tallest",
+            "el más alto"
+          ],
+          [
+            "the best",
+            "el mejor"
+          ],
+          [
+            "the most beautiful",
+            "el más hermoso"
+          ],
+          [
+            "in the world",
+            "en el mundo"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: This is ___ tree in the forest.",
+          "options": [
+            "the tallest",
+            "the most tall",
+            "tallest"
+          ],
+          "answer": 0,
+          "explain": "Superlativo corto: the tallest.",
+          "id": "mv-4-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: The quetzal is ___ bird here.",
+          "options": [
+            "the most beautiful",
+            "the beautifulest",
+            "most beautiful"
+          ],
+          "answer": 0,
+          "explain": "Palabra larga → the most beautiful.",
+          "id": "mv-4-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: This is ___ view in Monteverde!",
+          "options": [
+            "the best",
+            "the goodest",
+            "the most good"
+          ],
+          "answer": 0,
+          "explain": "Good → the best.",
+          "id": "mv-4-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "It's",
+            "the",
+            "longer",
+            "bridge",
+            "in",
+            "the",
+            "park"
+          ],
+          "wrong": 2,
+          "fix": "longest",
+          "explain": "El de todos → superlativo: the longest.",
+          "id": "mv-4-4"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada adjetivo con su superlativo",
+          "pairs": [
+            [
+              "good",
+              "the best"
+            ],
+            [
+              "bad",
+              "the worst"
+            ],
+            [
+              "big",
+              "the biggest"
+            ],
+            [
+              "happy",
+              "the happiest"
+            ]
+          ],
+          "id": "mv-4-5"
+        },
+        {
+          "type": "build",
+          "prompt": "Es el mejor tour de Costa Rica",
+          "answer": "It's the best tour in Costa Rica",
+          "extra": [
+            "of"
+          ],
+          "explain": "Con un lugar se usa «in»: in Costa Rica.",
+          "id": "mv-4-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "This is the oldest tree in the reserve.",
+          "options": [
+            "This is the oldest tree in the reserve.",
+            "This is the older tree in the reserve.",
+            "This is the oldest tree in the river."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «the oldest tree in the reserve».",
+          "id": "mv-4-7"
+        },
+        {
+          "type": "choice",
+          "prompt": "Diferencia: «bigger» vs «the biggest»",
+          "options": [
+            "bigger compara dos; the biggest es el de todos",
+            "son iguales",
+            "the biggest compara dos"
+          ],
+          "answer": 0,
+          "explain": "Comparativo para dos; superlativo para el grupo.",
+          "id": "mv-4-8"
+        }
+      ]
+    },
+    {
+      "id": "mv-5",
+      "title": "Presente continuo: ¡mirá!",
+      "goal": "Describir lo que está pasando ahora",
+      "teach": {
+        "zeidy": "En el bosque las cosas pasan AHORA: «Look! A sloth is moving». El presente continuo es am/is/are + verbo con -ing.",
+        "points": [
+          "Look! A sloth is moving.",
+          "The monkeys are eating fruit.",
+          "Is it raining? → Yes, it is.",
+          "-ing: run → running · make → making · fly → flying"
+        ],
+        "vocab": [
+          [
+            "Look!",
+            "¡Miren!"
+          ],
+          [
+            "is moving",
+            "se está moviendo"
+          ],
+          [
+            "are eating",
+            "están comiendo"
+          ],
+          [
+            "Listen!",
+            "¡Escuchen!"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: Look! A hummingbird ___ drinking from the flower.",
+          "options": [
+            "is",
+            "are",
+            "does"
+          ],
+          "answer": 0,
+          "explain": "Un colibrí → is drinking.",
+          "id": "mv-5-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: The monkeys are ___ in the trees.",
+          "options": [
+            "jumping",
+            "jump",
+            "jumps"
+          ],
+          "answer": 0,
+          "explain": "Presente continuo: are + -ing.",
+          "id": "mv-5-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo se escribe «run» con -ing?",
+          "options": [
+            "running",
+            "runing",
+            "runnning"
+          ],
+          "answer": 0,
+          "explain": "Run dobla la n: running.",
+          "id": "mv-5-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Listen!",
+            "The",
+            "birds",
+            "is",
+            "singing"
+          ],
+          "wrong": 3,
+          "fix": "are",
+          "explain": "«The birds» es plural: are singing.",
+          "id": "mv-5-4"
+        },
+        {
+          "type": "build",
+          "prompt": "El perezoso se está moviendo",
+          "answer": "The sloth is moving",
+          "extra": [
+            "moves"
+          ],
+          "explain": "Ahora mismo → is moving.",
+          "id": "mv-5-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Look! The frog is sleeping on a leaf.",
+          "options": [
+            "Look! The frog is sleeping on a leaf.",
+            "Look! The frog is jumping on a leaf.",
+            "Look! The frog sleeps on a leaf."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «The frog is sleeping on a leaf.»",
+          "id": "mv-5-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "«Is it raining?» Respondé que no:",
+          "options": [
+            "No, it isn't.",
+            "No, it doesn't.",
+            "No, it not raining."
+          ],
+          "answer": 0,
+          "explain": "Con presente continuo: No, it isn't.",
+          "id": "mv-5-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Qué están haciendo los monos?",
+          "answer": "What are the monkeys doing?",
+          "extra": [
+            "do"
+          ],
+          "explain": "Pregunta en continuo: What are… doing?",
+          "id": "mv-5-8"
+        }
+      ]
+    },
+    {
+      "id": "mv-6",
+      "title": "¿Presente simple o continuo?",
+      "goal": "Distinguir lo de siempre de lo de ahora",
+      "teach": {
+        "zeidy": "Presente simple: lo que pasa siempre o normalmente. Presente continuo: lo que pasa ahora. Palabras clave: usually, every day → simple; now, look!, at the moment → continuo.",
+        "points": [
+          "Sloths usually sleep 15 hours a day. (siempre)",
+          "Right now the sloth is sleeping. (ahora)",
+          "Some verbs don't take -ing: like, know, want, need",
+          "I know this trail ✓ · I'm knowing this trail ✗"
+        ],
+        "vocab": [
+          [
+            "usually",
+            "normalmente"
+          ],
+          [
+            "right now",
+            "ahora mismo"
+          ],
+          [
+            "at the moment",
+            "en este momento"
+          ],
+          [
+            "every day",
+            "todos los días"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: Toucans ___ fruit.",
+          "options": [
+            "eat",
+            "are eating",
+            "eating"
+          ],
+          "answer": 0,
+          "explain": "Algo que siempre es cierto → presente simple.",
+          "id": "mv-6-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Shh! The toucan ___ fruit right now.",
+          "options": [
+            "is eating",
+            "eats",
+            "eat"
+          ],
+          "answer": 0,
+          "explain": "Right now → presente continuo.",
+          "id": "mv-6-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I ___ this trail very well.",
+          "options": [
+            "know",
+            "am knowing",
+            "knowing"
+          ],
+          "answer": 0,
+          "explain": "«Know» no va en continuo.",
+          "id": "mv-6-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "It",
+            "rains",
+            "a",
+            "lot",
+            "right",
+            "now"
+          ],
+          "wrong": 1,
+          "fix": "is raining",
+          "explain": "Right now → is raining.",
+          "id": "mv-6-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "We",
+            "are",
+            "wanting",
+            "to",
+            "see",
+            "a",
+            "quetzal"
+          ],
+          "wrong": 2,
+          "fix": "want",
+          "explain": "«Want» no va en continuo: We want to see…",
+          "id": "mv-6-5"
+        },
+        {
+          "type": "build",
+          "prompt": "Normalmente camino aquí todos los días",
+          "answer": "I usually walk here every day",
+          "extra": [
+            "walking"
+          ],
+          "explain": "Rutina → presente simple.",
+          "id": "mv-6-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "We usually see quetzals in April, but today we are seeing many.",
+          "options": [
+            "We usually see quetzals in April, but today we are seeing many.",
+            "We usually see quetzals in August, but today we are seeing many.",
+            "We usually see quetzals in April, but today we see many."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «usually see… today we are seeing».",
+          "id": "mv-6-7"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada expresión con el tiempo que usa",
+          "pairs": [
+            [
+              "every day",
+              "presente simple"
+            ],
+            [
+              "right now",
+              "presente continuo"
+            ],
+            [
+              "usually",
+              "rutina"
+            ],
+            [
+              "Look!",
+              "ahora mismo"
+            ]
+          ],
+          "id": "mv-6-8"
+        }
+      ]
+    },
+    {
+      "id": "mv-7",
+      "title": "El clima con may y might",
+      "goal": "Hablar de lo que puede pasar con el clima",
+      "teach": {
+        "zeidy": "En Monteverde el clima cambia rápido. Para decir que algo puede pasar (sin estar seguro) se usa «may» o «might» + verbo base.",
+        "points": [
+          "It might rain this afternoon. Bring a raincoat.",
+          "We may see a quetzal, but I'm not sure.",
+          "It might not be cold. (might not)",
+          "will = seguro · might/may = tal vez"
+        ],
+        "vocab": [
+          [
+            "It might rain",
+            "Puede que llueva"
+          ],
+          [
+            "I'm not sure",
+            "No estoy seguro"
+          ],
+          [
+            "fog / foggy",
+            "neblina / neblinoso"
+          ],
+          [
+            "windy",
+            "ventoso"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "No estás seguro de que llueva. Completá: It ___ rain later.",
+          "options": [
+            "might",
+            "will",
+            "must"
+          ],
+          "answer": 0,
+          "explain": "Posibilidad → might.",
+          "id": "mv-7-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: We may ___ a sloth today.",
+          "options": [
+            "see",
+            "to see",
+            "seeing"
+          ],
+          "answer": 0,
+          "explain": "Después de may/might va el verbo base.",
+          "id": "mv-7-2"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "It",
+            "might",
+            "to",
+            "be",
+            "foggy"
+          ],
+          "wrong": 2,
+          "fix": "be",
+          "explain": "Sin «to»: It might be foggy.",
+          "id": "mv-7-3"
+        },
+        {
+          "type": "build",
+          "prompt": "Puede que haga frío en la noche",
+          "answer": "It might be cold at night",
+          "extra": [
+            "will"
+          ],
+          "explain": "Posibilidad → might be.",
+          "id": "mv-7-4"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Bring a jacket. It might be windy on the bridges.",
+          "options": [
+            "Bring a jacket. It might be windy on the bridges.",
+            "Bring a jacket. It will be windy on the bridges.",
+            "Bring a jacket. It might be rainy on the bridges."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «It might be windy on the bridges.»",
+          "id": "mv-7-5"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cuál expresa más seguridad?",
+          "options": [
+            "It will rain.",
+            "It might rain.",
+            "It may rain."
+          ],
+          "answer": 0,
+          "explain": "«Will» es más seguro; may/might es tal vez.",
+          "id": "mv-7-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: We ___ not see the volcano because of the fog.",
+          "options": [
+            "might",
+            "might to",
+            "don't might"
+          ],
+          "answer": 0,
+          "explain": "Negativo: might not + verbo.",
+          "id": "mv-7-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Tal vez veamos un quetzal",
+          "answer": "We may see a quetzal",
+          "extra": [
+            "can"
+          ],
+          "explain": "Posibilidad → may.",
+          "id": "mv-7-8"
+        }
+      ]
+    },
+    {
+      "id": "mv-8",
+      "title": "Cuidar la naturaleza",
+      "goal": "Hablar de contaminación y reciclaje",
+      "teach": {
+        "zeidy": "Costa Rica cuida su naturaleza y los turistas lo admiran. Aprendamos a hablar del medio ambiente y de lo que cada uno puede hacer.",
+        "points": [
+          "pollution, trash, plastic, recycling, protect",
+          "Please don't throw trash on the trail.",
+          "We recycle plastic and glass here.",
+          "Costa Rica protects about a quarter of its land."
+        ],
+        "vocab": [
+          [
+            "pollution",
+            "contaminación"
+          ],
+          [
+            "trash",
+            "basura"
+          ],
+          [
+            "recycle",
+            "reciclar"
+          ],
+          [
+            "protect",
+            "proteger"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "pollution",
+              "contaminación"
+            ],
+            [
+              "trash",
+              "basura"
+            ],
+            [
+              "recycle",
+              "reciclar"
+            ],
+            [
+              "protect",
+              "proteger"
+            ]
+          ],
+          "id": "mv-8-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo pedís que no tiren basura?",
+          "options": [
+            "Please don't throw trash on the trail.",
+            "Please no throw trash on the trail.",
+            "Please not throwing trash on the trail."
+          ],
+          "answer": 0,
+          "explain": "Imperativo negativo: Don't + verbo.",
+          "id": "mv-8-2"
+        },
+        {
+          "type": "build",
+          "prompt": "Reciclamos plástico y vidrio",
+          "answer": "We recycle plastic and glass",
+          "extra": [
+            "recycling"
+          ],
+          "explain": "Rutina → we recycle.",
+          "id": "mv-8-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Plastic",
+            "are",
+            "bad",
+            "for",
+            "the",
+            "animals"
+          ],
+          "wrong": 1,
+          "fix": "is",
+          "explain": "«Plastic» es incontable → is.",
+          "id": "mv-8-4"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "We have to protect the forest for our children.",
+          "options": [
+            "We have to protect the forest for our children.",
+            "We have to protect the forest from our children.",
+            "We want to protect the forest for our children."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «We have to protect the forest for our children.»",
+          "id": "mv-8-5"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Where can I put this ___?",
+          "options": [
+            "trash",
+            "trashes",
+            "a trash"
+          ],
+          "answer": 0,
+          "explain": "«Trash» es incontable: this trash.",
+          "id": "mv-8-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Qué significa «reuse»?",
+          "options": [
+            "volver a usar",
+            "reciclar",
+            "tirar"
+          ],
+          "answer": 0,
+          "explain": "Re + use → volver a usar.",
+          "id": "mv-8-7"
+        },
+        {
+          "type": "build",
+          "prompt": "No toquen las plantas, por favor",
+          "answer": "Please don't touch the plants",
+          "extra": [
+            "no"
+          ],
+          "explain": "Imperativo negativo: Don't touch.",
+          "id": "mv-8-8"
+        }
+      ]
+    },
+    {
+      "id": "mv-9",
+      "title": "Recomendar con should",
+      "goal": "Dar consejos y recomendaciones",
+      "teach": {
+        "zeidy": "Un guía da consejos todo el tiempo. «Should» es para recomendar y «shouldn't» para aconsejar no hacer algo. Para preguntar: What should we do?",
+        "points": [
+          "You should wear boots. You shouldn't feed the animals.",
+          "What should we see first?",
+          "I think you should try the night tour.",
+          "should + verbo base, sin «to»"
+        ],
+        "vocab": [
+          [
+            "You should…",
+            "Usted debería…"
+          ],
+          [
+            "You shouldn't…",
+            "No debería…"
+          ],
+          [
+            "boots",
+            "botas"
+          ],
+          [
+            "I recommend…",
+            "Le recomiendo…"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: You ___ wear boots. The trail is muddy.",
+          "options": [
+            "should",
+            "shouldn't",
+            "should to"
+          ],
+          "answer": 0,
+          "explain": "Consejo → should.",
+          "id": "mv-9-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: You ___ feed the animals. It's bad for them.",
+          "options": [
+            "shouldn't",
+            "should",
+            "don't should"
+          ],
+          "answer": 0,
+          "explain": "Aconsejar no hacerlo → shouldn't.",
+          "id": "mv-9-2"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "You",
+            "should",
+            "to",
+            "bring",
+            "binoculars"
+          ],
+          "wrong": 2,
+          "fix": "bring",
+          "explain": "Sin «to»: You should bring binoculars.",
+          "id": "mv-9-3"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Qué deberíamos ver primero?",
+          "answer": "What should we see first?",
+          "extra": [
+            "do"
+          ],
+          "explain": "Pregunta → What should we…?",
+          "id": "mv-9-4"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "I think you should take the night tour.",
+          "options": [
+            "I think you should take the night tour.",
+            "I think you shouldn't take the night tour.",
+            "I think you should take the bike tour."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «I think you should take the night tour.»",
+          "id": "mv-9-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada consejo con su significado",
+          "pairs": [
+            [
+              "You should rest",
+              "Debería descansar"
+            ],
+            [
+              "You shouldn't run",
+              "No debería correr"
+            ],
+            [
+              "Bring boots",
+              "Traiga botas"
+            ],
+            [
+              "Stay on the trail",
+              "Quédese en el sendero"
+            ]
+          ],
+          "id": "mv-9-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "Un turista pregunta: «Should I bring a jacket?» ¿Qué respondés?",
+          "options": [
+            "Yes, you should. It's cold at night.",
+            "Yes, you should to. It's cold at night.",
+            "Yes, you do. It's cold at night."
+          ],
+          "answer": 0,
+          "explain": "Respuesta corta: Yes, you should.",
+          "id": "mv-9-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Le recomiendo el puente colgante",
+          "answer": "I recommend the hanging bridge",
+          "extra": [
+            "recommendation"
+          ],
+          "explain": "«Le recomiendo» → I recommend.",
+          "id": "mv-9-8"
+        }
+      ]
+    }
+  ],
+  "boss": {
+    "title": "Jefe final: guiar a una familia en el bosque",
+    "character": "Familia Johnson",
+    "intro": "Los Johnson vienen con dos niños llenos de preguntas. Guialos por el bosque nuboso y respondé bien.",
+    "turns": [
+      {
+        "say": "Hi! What should we bring for the walk?",
+        "options": [
+          "You should bring boots and a raincoat. It might rain this afternoon.",
+          "You should to bring boots and a raincoat. It might to rain this afternoon.",
+          "You bring should boots and a raincoat. It will might rain."
+        ],
+        "answer": 0,
+        "explain": "should + verbo; might + verbo."
+      },
+      {
+        "say": "Daddy, what is that animal doing?",
+        "options": [
+          "Look! It's a sloth. It's moving very slowly.",
+          "Look! It's a sloth. It moves very slow right now.",
+          "Look! It's a sloth. It's moveing very slowly."
+        ],
+        "answer": 0,
+        "explain": "Ahora → is moving; adverbio slowly."
+      },
+      {
+        "say": "Is a sloth faster than a monkey?",
+        "options": [
+          "No, it isn't. Monkeys are much faster than sloths.",
+          "No, it isn't. Monkeys are much more fast than sloths.",
+          "No, it doesn't. Monkeys are fastest than sloths."
+        ],
+        "answer": 0,
+        "explain": "Comparativo corto: faster than."
+      },
+      {
+        "say": "Which is the most beautiful bird here?",
+        "options": [
+          "The quetzal is the most beautiful bird in the forest.",
+          "The quetzal is the beautifulest bird in the forest.",
+          "The quetzal is more beautiful bird of the forest."
+        ],
+        "answer": 0,
+        "explain": "Superlativo largo: the most beautiful… in."
+      },
+      {
+        "say": "Can we give the monkeys some bread?",
+        "options": [
+          "No, you shouldn't feed them. Human food is bad for them.",
+          "No, you shouldn't to feed them. Human food are bad for them.",
+          "No, you don't should feed them. Human food is bad for it."
+        ],
+        "answer": 0,
+        "explain": "shouldn't + verbo; «food is»."
+      },
+      {
+        "say": "We love this place! How do you protect it?",
+        "options": [
+          "We protect the forest and recycle. Please don't leave trash on the trail.",
+          "We protects the forest and recycle. Please no leave trash on the trail.",
+          "We are protecting always the forest. Please don't leaving trash."
+        ],
+        "answer": 0,
+        "explain": "«We protect»; imperativo «don't leave»."
+      }
+    ],
+    "id": "mv-boss"
+  },
+  "stamp": {
+    "name": "MTV",
+    "label": "Naturaleza",
+    "zeidy": "¡Guiaste a los Johnson por el bosque nuboso! Los niños no paraban de preguntar y respondiste todo. Very good!"
+  }
+}

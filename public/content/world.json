@@ -32,31 +32,36 @@
           "id": "arenal",
           "name": "Arenal",
           "situation": "Vender un tour",
-          "available": false
+          "available": true,
+          "file": "content/zones/arenal.json"
         },
         {
           "id": "monteverde",
           "name": "Monteverde",
           "situation": "Guiar en el bosque",
-          "available": false
+          "available": true,
+          "file": "content/zones/monteverde.json"
         },
         {
           "id": "manuel-antonio",
           "name": "Manuel Antonio",
           "situation": "Atender restaurante",
-          "available": false
+          "available": true,
+          "file": "content/zones/manuel-antonio.json"
         },
         {
           "id": "limon",
           "name": "Limón y Puerto Viejo",
           "situation": "Cultura caribeña",
-          "available": false
+          "available": true,
+          "file": "content/zones/limon.json"
         },
         {
           "id": "guanacaste",
           "name": "Guanacaste",
           "situation": "Recepción de hotel",
-          "available": false
+          "available": true,
+          "file": "content/zones/guanacaste.json"
         }
       ]
     },

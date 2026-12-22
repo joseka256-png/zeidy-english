@@ -1,0 +1,1208 @@
+{
+  "id": "limon",
+  "name": "Limón y Puerto Viejo",
+  "place": "Puerto Viejo, Cahuita y la cultura afrocaribeña",
+  "level": "A2",
+  "intro": "¡Bienvenido al Caribe! Aquí se habla de música, planes y recuerdos. Vas a conversar con viajeros como si fueran amigos.",
+  "lessons": [
+    {
+      "id": "lm-1",
+      "title": "Gustos: like, love, hate + -ing",
+      "goal": "Hablar de lo que le gusta a cada quien",
+      "teach": {
+        "zeidy": "¡Llegamos al Caribe! Aquí la gente habla de música, comida y playa. Para gustos se usa like, love, enjoy o hate + verbo con -ing. Para deseos, «want to».",
+        "points": [
+          "I love dancing. She enjoys surfing. He hates waiting.",
+          "I don't mind walking. (no me molesta)",
+          "I want to try rice and beans. (want + to)",
+          "Error típico: «I enjoy to swim» ✗ → «I enjoy swimming» ✓"
+        ],
+        "vocab": [
+          [
+            "I love…",
+            "Me encanta…"
+          ],
+          [
+            "I enjoy…",
+            "Disfruto…"
+          ],
+          [
+            "I don't mind…",
+            "No me molesta…"
+          ],
+          [
+            "I want to…",
+            "Quiero…"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: I love ___ in the Caribbean sea.",
+          "options": [
+            "swimming",
+            "swim",
+            "to swimming"
+          ],
+          "answer": 0,
+          "explain": "love + -ing: swimming.",
+          "id": "lm-1-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: She enjoys ___ reggae.",
+          "options": [
+            "listening to",
+            "listen to",
+            "to listen"
+          ],
+          "answer": 0,
+          "explain": "enjoy + -ing.",
+          "id": "lm-1-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: We want ___ the national park.",
+          "options": [
+            "to visit",
+            "visiting",
+            "visit"
+          ],
+          "answer": 0,
+          "explain": "want + to + verbo.",
+          "id": "lm-1-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "He",
+            "hates",
+            "wait",
+            "for",
+            "the",
+            "bus"
+          ],
+          "wrong": 2,
+          "fix": "waiting",
+          "explain": "hate + -ing: hates waiting.",
+          "id": "lm-1-4"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase con su significado",
+          "pairs": [
+            [
+              "I love",
+              "me encanta"
+            ],
+            [
+              "I hate",
+              "odio"
+            ],
+            [
+              "I don't mind",
+              "no me molesta"
+            ],
+            [
+              "I enjoy",
+              "disfruto"
+            ]
+          ],
+          "id": "lm-1-5"
+        },
+        {
+          "type": "build",
+          "prompt": "Me encanta bailar calipso",
+          "answer": "I love dancing calypso",
+          "extra": [
+            "dance"
+          ],
+          "explain": "love + -ing.",
+          "id": "lm-1-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "I don't mind walking to the beach.",
+          "options": [
+            "I don't mind walking to the beach.",
+            "I don't like walking to the beach.",
+            "I don't mind walking on the beach."
+          ],
+          "answer": 0,
+          "explain": "Dijo «I don't mind walking…» → no me molesta caminar.",
+          "id": "lm-1-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Qué le gusta hacer en vacaciones?",
+          "answer": "What do you like doing on vacation?",
+          "extra": [
+            "likes"
+          ],
+          "explain": "Pregunta de gustos: What do you like doing…?",
+          "id": "lm-1-8"
+        }
+      ]
+    },
+    {
+      "id": "lm-2",
+      "title": "Going to para planes",
+      "goal": "Hablar de planes ya decididos",
+      "teach": {
+        "zeidy": "Para planes que ya decidiste se usa «be going to» + verbo. También sirve para predecir algo que se ve venir: «Look at those clouds! It's going to rain».",
+        "points": [
+          "I'm going to visit Cahuita tomorrow.",
+          "Are you going to rent a bike? → Yes, I am.",
+          "We aren't going to surf today.",
+          "Look at the sky! It's going to rain."
+        ],
+        "vocab": [
+          [
+            "I'm going to…",
+            "Voy a…"
+          ],
+          [
+            "rent a bike",
+            "alquilar una bici"
+          ],
+          [
+            "tomorrow",
+            "mañana"
+          ],
+          [
+            "this weekend",
+            "este fin de semana"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: We ___ going to visit Cahuita tomorrow.",
+          "options": [
+            "are",
+            "is",
+            "am"
+          ],
+          "answer": 0,
+          "explain": "We → are going to.",
+          "id": "lm-2-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Is she going ___ a bike?",
+          "options": [
+            "to rent",
+            "rent",
+            "renting"
+          ],
+          "answer": 0,
+          "explain": "going to + verbo base.",
+          "id": "lm-2-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Hay nubes negras. ¿Qué decís?",
+          "options": [
+            "It's going to rain.",
+            "It rains.",
+            "It's raining tomorrow."
+          ],
+          "answer": 0,
+          "explain": "Predicción por lo que se ve → going to.",
+          "id": "lm-2-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "They",
+            "is",
+            "going",
+            "to",
+            "surf",
+            "this",
+            "weekend"
+          ],
+          "wrong": 1,
+          "fix": "are",
+          "explain": "They → are going to.",
+          "id": "lm-2-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Voy a probar el rice and beans",
+          "answer": "I'm going to try the rice and beans",
+          "extra": [
+            "will"
+          ],
+          "explain": "Plan decidido → I'm going to.",
+          "id": "lm-2-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Are you going to visit the Jaguar Rescue Center?",
+          "options": [
+            "Are you going to visit the Jaguar Rescue Center?",
+            "Are you going to visit the Jaguar National Park?",
+            "Did you visit the Jaguar Rescue Center?"
+          ],
+          "answer": 0,
+          "explain": "Preguntó por planes de visitar el Jaguar Rescue Center.",
+          "id": "lm-2-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "«Are you going to snorkel?» Respondé que no:",
+          "options": [
+            "No, I'm not.",
+            "No, I don't.",
+            "No, I'm not going."
+          ],
+          "answer": 0,
+          "explain": "Respuesta corta: No, I'm not.",
+          "id": "lm-2-7"
+        },
+        {
+          "type": "build",
+          "prompt": "No vamos a manejar hoy",
+          "answer": "We aren't going to drive today",
+          "extra": [
+            "don't"
+          ],
+          "explain": "Negativo: aren't going to.",
+          "id": "lm-2-8"
+        }
+      ]
+    },
+    {
+      "id": "lm-3",
+      "title": "Presente continuo para el futuro",
+      "goal": "Hablar de citas y planes con hora y lugar",
+      "teach": {
+        "zeidy": "Cuando ya hay algo reservado o arreglado (hora, lugar, boletos), se usa el presente continuo con sentido de futuro: «I'm meeting my friends at 8».",
+        "points": [
+          "We're leaving at 7 tomorrow morning.",
+          "What are you doing tonight? → I'm going to a concert.",
+          "My friends are arriving on Friday.",
+          "Diferencia: plan con hora fija → continuo; idea decidida → going to"
+        ],
+        "vocab": [
+          [
+            "What are you doing tonight?",
+            "¿Qué va a hacer esta noche?"
+          ],
+          [
+            "We're leaving at…",
+            "Salimos a las…"
+          ],
+          [
+            "tonight",
+            "esta noche"
+          ],
+          [
+            "the day after tomorrow",
+            "pasado mañana"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: What ___ you doing tonight?",
+          "options": [
+            "are",
+            "do",
+            "will"
+          ],
+          "answer": 0,
+          "explain": "Plan arreglado → What are you doing…?",
+          "id": "lm-3-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: We ___ the bus at 6 tomorrow. We have tickets.",
+          "options": [
+            "are taking",
+            "take",
+            "takes"
+          ],
+          "answer": 0,
+          "explain": "Con boletos y hora → are taking.",
+          "id": "lm-3-2"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "My",
+            "sister",
+            "arriving",
+            "on",
+            "Friday"
+          ],
+          "wrong": 2,
+          "fix": "is arriving",
+          "explain": "Falta el «is»: is arriving.",
+          "id": "lm-3-3"
+        },
+        {
+          "type": "build",
+          "prompt": "Salimos a las siete mañana",
+          "answer": "We're leaving at seven tomorrow",
+          "extra": [
+            "leave"
+          ],
+          "explain": "Plan fijo → we're leaving.",
+          "id": "lm-3-4"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "I'm meeting my friends at the beach at five.",
+          "options": [
+            "I'm meeting my friends at the beach at five.",
+            "I'm meeting my friends at the bar at five.",
+            "I'm meeting my friends at the beach at nine."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «at the beach at five».",
+          "id": "lm-3-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "tonight",
+              "esta noche"
+            ],
+            [
+              "tomorrow",
+              "mañana"
+            ],
+            [
+              "next week",
+              "la próxima semana"
+            ],
+            [
+              "the day after tomorrow",
+              "pasado mañana"
+            ]
+          ],
+          "id": "lm-3-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cuál indica un plan ya arreglado?",
+          "options": [
+            "I'm flying to San José on Monday.",
+            "I fly to San José maybe.",
+            "I flying to San José on Monday."
+          ],
+          "answer": 0,
+          "explain": "Presente continuo completo: I'm flying.",
+          "id": "lm-3-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Qué van a hacer el sábado?",
+          "answer": "What are you doing on Saturday?",
+          "extra": [
+            "do you"
+          ],
+          "explain": "Pregunta de plan: What are you doing…?",
+          "id": "lm-3-8"
+        }
+      ]
+    },
+    {
+      "id": "lm-4",
+      "title": "Invitar y aceptar",
+      "goal": "Invitar a salir y responder con naturalidad",
+      "teach": {
+        "zeidy": "En el Caribe siempre hay un plan. Para invitar se usa «Do you want to…?», «Would you like to…?» o «Let's…». Y verbos como «go out» (salir) y «come back» (volver).",
+        "points": [
+          "Would you like to go out tonight? → I'd love to!",
+          "Let's go to the beach! · Why don't we have dinner?",
+          "Sorry, I can't. Maybe next time.",
+          "go out = salir · come back = volver · pick up = recoger"
+        ],
+        "vocab": [
+          [
+            "go out",
+            "salir"
+          ],
+          [
+            "come back",
+            "volver"
+          ],
+          [
+            "pick you up",
+            "recogerlo"
+          ],
+          [
+            "I'd love to!",
+            "¡Me encantaría!"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: ___ go to Playa Cocles!",
+          "options": [
+            "Let's",
+            "Let",
+            "Lets to"
+          ],
+          "answer": 0,
+          "explain": "Propuesta → Let's + verbo.",
+          "id": "lm-4-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Aceptá una invitación con entusiasmo:",
+          "options": [
+            "I'd love to!",
+            "I would love!",
+            "I love to it!"
+          ],
+          "answer": 0,
+          "explain": "«I'd love to!» es la respuesta natural.",
+          "id": "lm-4-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Rechazá con amabilidad:",
+          "options": [
+            "Sorry, I can't. Maybe next time.",
+            "No. I don't want.",
+            "Sorry, I don't can."
+          ],
+          "answer": 0,
+          "explain": "Disculpa + can't + otra vez será.",
+          "id": "lm-4-3"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada phrasal verb con su significado",
+          "pairs": [
+            [
+              "go out",
+              "salir"
+            ],
+            [
+              "come back",
+              "volver"
+            ],
+            [
+              "pick up",
+              "recoger"
+            ],
+            [
+              "get back",
+              "regresar"
+            ]
+          ],
+          "id": "lm-4-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Why",
+            "don't",
+            "we",
+            "to",
+            "go",
+            "dancing?"
+          ],
+          "wrong": 3,
+          "fix": "go",
+          "explain": "Why don't we + verbo, sin «to».",
+          "id": "lm-4-5"
+        },
+        {
+          "type": "build",
+          "prompt": "Paso por usted a las ocho",
+          "answer": "I'll pick you up at eight",
+          "extra": [
+            "for"
+          ],
+          "explain": "«Recoger a alguien» → pick you up.",
+          "id": "lm-4-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "We're going out tonight. Do you want to come?",
+          "options": [
+            "We're going out tonight. Do you want to come?",
+            "We're going out tomorrow. Do you want to come?",
+            "We're going out tonight. Do you want some?"
+          ],
+          "answer": 0,
+          "explain": "Te invitaron a salir esta noche.",
+          "id": "lm-4-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿A qué hora vuelven?",
+          "answer": "What time are you coming back?",
+          "extra": [
+            "return back"
+          ],
+          "explain": "«Volver» → come back.",
+          "id": "lm-4-8"
+        }
+      ]
+    },
+    {
+      "id": "lm-5",
+      "title": "Música y cultura afrocaribeña",
+      "goal": "Explicar la cultura de Limón",
+      "teach": {
+        "zeidy": "Limón tiene una cultura única: calipso, comida con coco y gente que habla inglés criollo. Un buen guía la explica con respeto y orgullo.",
+        "points": [
+          "Calypso is traditional music from Limón.",
+          "Many people here speak Spanish and Limonese Creole.",
+          "Rice and beans is cooked with coconut milk.",
+          "The Afro-Caribbean community came to build the railroad."
+        ],
+        "vocab": [
+          [
+            "calypso",
+            "calipso"
+          ],
+          [
+            "coconut milk",
+            "leche de coco"
+          ],
+          [
+            "railroad",
+            "ferrocarril"
+          ],
+          [
+            "community",
+            "comunidad"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "coconut milk",
+              "leche de coco"
+            ],
+            [
+              "railroad",
+              "ferrocarril"
+            ],
+            [
+              "drum",
+              "tambor"
+            ],
+            [
+              "carnival",
+              "carnaval"
+            ]
+          ],
+          "id": "lm-5-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Rice and beans is cooked ___ coconut milk.",
+          "options": [
+            "with",
+            "of",
+            "by"
+          ],
+          "answer": 0,
+          "explain": "Cocinado con → cooked with.",
+          "id": "lm-5-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Many families ___ to Limón to build the railroad.",
+          "options": [
+            "came",
+            "come",
+            "comed"
+          ],
+          "answer": 0,
+          "explain": "Pasado de come → came.",
+          "id": "lm-5-3"
+        },
+        {
+          "type": "build",
+          "prompt": "El calipso es música tradicional de Limón",
+          "answer": "Calypso is traditional music from Limón",
+          "extra": [
+            "of the"
+          ],
+          "explain": "«De» un lugar → from.",
+          "id": "lm-5-4"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "There's a calypso concert in Cahuita on Saturday.",
+          "options": [
+            "There's a calypso concert in Cahuita on Saturday.",
+            "There's a reggae concert in Cahuita on Saturday.",
+            "There's a calypso concert in Cahuita on Sunday."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «a calypso concert in Cahuita on Saturday».",
+          "id": "lm-5-5"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "People",
+            "here",
+            "speaks",
+            "Spanish",
+            "and",
+            "Creole"
+          ],
+          "wrong": 2,
+          "fix": "speak",
+          "explain": "«People» es plural: speak.",
+          "id": "lm-5-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "Un turista pregunta por qué en Limón hablan inglés. ¿Qué respondés?",
+          "options": [
+            "Many families came from Jamaica a long time ago.",
+            "Many families come from Jamaica a long time ago.",
+            "Many families comes from Jamaica long time ago."
+          ],
+          "answer": 0,
+          "explain": "Pasado → came.",
+          "id": "lm-5-7"
+        },
+        {
+          "type": "build",
+          "prompt": "La comunidad celebra en agosto",
+          "answer": "The community celebrates in August",
+          "extra": [
+            "celebrate"
+          ],
+          "explain": "«The community» (it) → celebrates.",
+          "id": "lm-5-8"
+        }
+      ]
+    },
+    {
+      "id": "lm-6",
+      "title": "Cuando era niño: could y recuerdos",
+      "goal": "Contar recuerdos y lo que podías hacer antes",
+      "teach": {
+        "zeidy": "Un viejo pescador te cuenta su infancia. Para decir lo que podías o no podías hacer antes se usa «could» y «couldn't». Y para recuerdos: «When I was a child…».",
+        "points": [
+          "When I was a child, I could swim very well.",
+          "I couldn't speak English, but I could speak Creole.",
+          "There was no road, so we couldn't drive here.",
+          "I remember… · I'll never forget…"
+        ],
+        "vocab": [
+          [
+            "When I was a child…",
+            "Cuando era niño…"
+          ],
+          [
+            "I could…",
+            "Podía…"
+          ],
+          [
+            "I couldn't…",
+            "No podía…"
+          ],
+          [
+            "I remember…",
+            "Recuerdo…"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: When I was ten, I ___ climb coconut trees.",
+          "options": [
+            "could",
+            "can",
+            "could to"
+          ],
+          "answer": 0,
+          "explain": "Habilidad en el pasado → could.",
+          "id": "lm-6-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: There was no electricity, so we ___ watch TV.",
+          "options": [
+            "couldn't",
+            "can't",
+            "didn't could"
+          ],
+          "answer": 0,
+          "explain": "Imposibilidad en el pasado → couldn't.",
+          "id": "lm-6-2"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "My",
+            "grandfather",
+            "could",
+            "spoke",
+            "three",
+            "languages"
+          ],
+          "wrong": 3,
+          "fix": "speak",
+          "explain": "Después de «could» va el verbo base: speak.",
+          "id": "lm-6-3"
+        },
+        {
+          "type": "build",
+          "prompt": "Cuando era niño, vivía cerca del mar",
+          "answer": "When I was a child, I lived near the sea",
+          "extra": [
+            "live"
+          ],
+          "explain": "Recuerdo en pasado: When I was…, I lived…",
+          "id": "lm-6-4"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "I couldn't swim when I was little, but now I'm a lifeguard.",
+          "options": [
+            "I couldn't swim when I was little, but now I'm a lifeguard.",
+            "I could swim when I was little, and now I'm a lifeguard.",
+            "I couldn't swim when I was little, but now I'm a fisherman."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «I couldn't swim when I was little».",
+          "id": "lm-6-5"
+        },
+        {
+          "type": "choice",
+          "prompt": "«Could you dance calypso as a child?» Respondé que sí:",
+          "options": [
+            "Yes, I could.",
+            "Yes, I can.",
+            "Yes, I did could."
+          ],
+          "answer": 0,
+          "explain": "Respuesta corta: Yes, I could.",
+          "id": "lm-6-6"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase con su significado",
+          "pairs": [
+            [
+              "I could",
+              "podía"
+            ],
+            [
+              "I couldn't",
+              "no podía"
+            ],
+            [
+              "I remember",
+              "recuerdo"
+            ],
+            [
+              "a long time ago",
+              "hace mucho tiempo"
+            ]
+          ],
+          "id": "lm-6-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Nunca olvidaré ese día",
+          "answer": "I'll never forget that day",
+          "extra": [
+            "remember"
+          ],
+          "explain": "«Olvidar» → forget.",
+          "id": "lm-6-8"
+        }
+      ]
+    },
+    {
+      "id": "lm-7",
+      "title": "Personalidad y opiniones",
+      "goal": "Describir personas y dar opiniones",
+      "teach": {
+        "zeidy": "Para hablar de la gente: friendly, relaxed, generous. Para opinar: «I think…», «In my opinion…». Y para contrastar dentro de una frase: «although» (aunque).",
+        "points": [
+          "People here are friendly and relaxed.",
+          "I think Puerto Viejo is more fun than Limón city.",
+          "In my opinion, the food is the best part.",
+          "Although it was raining, we had a great time."
+        ],
+        "vocab": [
+          [
+            "friendly",
+            "amigable"
+          ],
+          [
+            "relaxed",
+            "relajado"
+          ],
+          [
+            "I think…",
+            "Creo que…"
+          ],
+          [
+            "although",
+            "aunque"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada adjetivo con su significado",
+          "pairs": [
+            [
+              "friendly",
+              "amigable"
+            ],
+            [
+              "generous",
+              "generoso"
+            ],
+            [
+              "lazy",
+              "perezoso"
+            ],
+            [
+              "shy",
+              "tímido"
+            ]
+          ],
+          "id": "lm-7-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: ___ it was expensive, we loved the hotel.",
+          "options": [
+            "Although",
+            "Because",
+            "So"
+          ],
+          "answer": 0,
+          "explain": "Contraste → although.",
+          "id": "lm-7-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo das tu opinión?",
+          "options": [
+            "I think the beach is beautiful.",
+            "I am thinking the beach beautiful.",
+            "I think that beach is beautifuls."
+          ],
+          "answer": 0,
+          "explain": "I think + frase completa.",
+          "id": "lm-7-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "In",
+            "my",
+            "opinion,",
+            "the",
+            "people",
+            "is",
+            "very",
+            "friendly"
+          ],
+          "wrong": 5,
+          "fix": "are",
+          "explain": "«People» es plural: are.",
+          "id": "lm-7-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Creo que es el mejor lugar del Caribe",
+          "answer": "I think it's the best place in the Caribbean",
+          "extra": [
+            "of the"
+          ],
+          "explain": "Superlativo + in + lugar.",
+          "id": "lm-7-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Although the road was bad, the trip was amazing.",
+          "options": [
+            "Although the road was bad, the trip was amazing.",
+            "Because the road was bad, the trip was amazing.",
+            "Although the road was bad, the trip was annoying."
+          ],
+          "answer": 0,
+          "explain": "Dijo: «Although the road was bad…».",
+          "id": "lm-7-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Qué significa «I don't agree»?",
+          "options": [
+            "No estoy de acuerdo",
+            "No estoy seguro",
+            "No me importa"
+          ],
+          "answer": 0,
+          "explain": "Agree = estar de acuerdo.",
+          "id": "lm-7-7"
+        },
+        {
+          "type": "build",
+          "prompt": "La gente aquí es muy relajada",
+          "answer": "People here are very relaxed",
+          "extra": [
+            "is"
+          ],
+          "explain": "People + are.",
+          "id": "lm-7-8"
+        }
+      ]
+    },
+    {
+      "id": "lm-8",
+      "title": "Una conversación más larga",
+      "goal": "Mantener una conversación natural con un viajero",
+      "teach": {
+        "zeidy": "Ya podés sostener una conversación de verdad. El secreto: responder y devolver la pregunta («And you?»), mostrar interés («Really?», «That sounds great!») y pedir que repitan si no entendés.",
+        "points": [
+          "How long are you staying? → For two weeks. And you?",
+          "Really? That sounds amazing!",
+          "Sorry, could you say that again?",
+          "What do you do? → I'm a nurse. What about you?"
+        ],
+        "vocab": [
+          [
+            "How long are you staying?",
+            "¿Cuánto tiempo se queda?"
+          ],
+          [
+            "That sounds great!",
+            "¡Suena genial!"
+          ],
+          [
+            "What about you?",
+            "¿Y usted?"
+          ],
+          [
+            "Could you say that again?",
+            "¿Puede repetirlo?"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Alguien te cuenta su viaje. ¿Cómo mostrás interés?",
+          "options": [
+            "Really? That sounds great!",
+            "Yes. Okay. Next.",
+            "That sound great?"
+          ],
+          "answer": 0,
+          "explain": "Mostrar interés: Really? That sounds great!",
+          "id": "lm-8-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "No entendiste. ¿Qué decís?",
+          "options": [
+            "Sorry, could you say that again?",
+            "What? Repeat!",
+            "Again say please."
+          ],
+          "answer": 0,
+          "explain": "Pedir que repitan con cortesía.",
+          "id": "lm-8-2"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Cuánto tiempo se queda en Costa Rica?",
+          "answer": "How long are you staying in Costa Rica?",
+          "extra": [
+            "much"
+          ],
+          "explain": "Duración → How long.",
+          "id": "lm-8-3"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "I'm from Toronto. I'm a teacher. What about you?",
+          "options": [
+            "I'm from Toronto. I'm a teacher. What about you?",
+            "I'm from Toronto. I'm a tourist. What about you?",
+            "I'm from Toronto. I'm a teacher. How about now?"
+          ],
+          "answer": 0,
+          "explain": "Dijo que es de Toronto y es maestro, y te devolvió la pregunta.",
+          "id": "lm-8-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "How",
+            "long",
+            "you",
+            "are",
+            "staying?"
+          ],
+          "wrong": 2,
+          "fix": "are you",
+          "explain": "Pregunta: How long are you staying?",
+          "id": "lm-8-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada respuesta con su pregunta",
+          "pairs": [
+            [
+              "For two weeks",
+              "How long are you staying?"
+            ],
+            [
+              "I'm a nurse",
+              "What do you do?"
+            ],
+            [
+              "From Canada",
+              "Where are you from?"
+            ],
+            [
+              "Yes, I love it",
+              "Do you like it here?"
+            ]
+          ],
+          "id": "lm-8-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "Para despedirte después de una buena charla:",
+          "options": [
+            "It was nice talking to you!",
+            "It was nice talk with you!",
+            "Was nice to talking you!"
+          ],
+          "answer": 0,
+          "explain": "It was nice talking to you.",
+          "id": "lm-8-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Me encantó conocerlo",
+          "answer": "It was great to meet you",
+          "extra": [
+            "know"
+          ],
+          "explain": "Conocer a alguien por primera vez → meet.",
+          "id": "lm-8-8"
+        }
+      ]
+    }
+  ],
+  "boss": {
+    "title": "Jefe final: planear un fin de semana caribeño",
+    "character": "Leo",
+    "intro": "Leo es un viajero de Toronto que llega a Puerto Viejo sin plan. Ayudalo a armar un fin de semana inolvidable.",
+    "turns": [
+      {
+        "say": "Hey! I love being near the ocean. What can I do here?",
+        "options": [
+          "You can go snorkeling in Cahuita. Do you enjoy swimming?",
+          "You can go snorkeling in Cahuita. Do you enjoy to swim?",
+          "You can going snorkel in Cahuita. You enjoy swim?"
+        ],
+        "answer": 0,
+        "explain": "enjoy + -ing."
+      },
+      {
+        "say": "Yes! What are you doing on Saturday?",
+        "options": [
+          "I'm guiding a tour to Cahuita at nine. Would you like to come?",
+          "I guide a tour to Cahuita at nine. Would you like come?",
+          "I'm guide a tour to Cahuita at nine. You like to come?"
+        ],
+        "answer": 0,
+        "explain": "Plan fijo → I'm guiding; would you like to…"
+      },
+      {
+        "say": "Great! And on Sunday?",
+        "options": [
+          "We're going to visit Punta Uva. It's the most beautiful beach here.",
+          "We going to visit Punta Uva. It's the more beautiful beach here.",
+          "We are go to visit Punta Uva. It's beautifulest beach here."
+        ],
+        "answer": 0,
+        "explain": "going to + verbo; superlativo."
+      },
+      {
+        "say": "What's special about the culture here?",
+        "options": [
+          "Many families came from Jamaica. They brought calypso and rice and beans.",
+          "Many families come from Jamaica. They bringed calypso and rice and beans.",
+          "Many families comed from Jamaica. They brings calypso."
+        ],
+        "answer": 0,
+        "explain": "Pasados irregulares: came, brought."
+      },
+      {
+        "say": "Did people always speak English here?",
+        "options": [
+          "Yes. When my grandfather was a child, he could speak Creole but he couldn't speak Spanish.",
+          "Yes. When my grandfather was a child, he can speak Creole but he can't speak Spanish.",
+          "Yes. When my grandfather was child, he could spoke Creole."
+        ],
+        "answer": 0,
+        "explain": "Pasado → could / couldn't + verbo base."
+      },
+      {
+        "say": "Thanks! It was nice talking to you.",
+        "options": [
+          "You too! Although it might rain, I'm sure you'll have a great weekend.",
+          "You too! Because it might rain, you have a great weekend.",
+          "You too! Although it might to rain, you will having a great weekend."
+        ],
+        "answer": 0,
+        "explain": "although para contraste; might + verbo."
+      }
+    ],
+    "id": "lm-boss"
+  },
+  "stamp": {
+    "name": "LIM",
+    "label": "Caribe",
+    "zeidy": "¡Leo tiene el mejor fin de semana de su viaje gracias a vos! Ya conversás en inglés de verdad. Very good!"
+  }
+}
