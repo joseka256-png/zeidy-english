@@ -6,6 +6,7 @@ import { createChoice } from './games/choice.js';
 import { createBuild } from './games/build.js';
 import { createError } from './games/error.js';
 import { createMatch } from './games/match.js';
+import { initArcade, showArcade } from './arcade.js';
 import { firebaseEnabled, loginRequired, currentUser, signInWithGoogle, signOut, isInvited, isCreator, startSync, sendFeedback } from './firebase.js';
 
 let world = null;
@@ -49,10 +50,14 @@ function topbar({ back } = {}) {
 }
 
 function tabbar(active) {
+  const tab = (id, icon, label, onclick) =>
+    h('button', { class: `btn ${active === id ? '' : 'ghost'}`, onclick, 'aria-current': active === id ? 'page' : null },
+      h('span', { class: 'tab-icon', 'aria-hidden': 'true' }, icon), h('span', {}, label));
   return h('nav', { class: 'tabbar' },
-    h('button', { class: `btn ${active === 'map' ? '' : 'ghost'}`, onclick: showMap }, '🗺️ Mapa'),
-    h('button', { class: `btn ${active === 'passport' ? '' : 'ghost'}`, onclick: showPassport }, '🛂 Pasaporte'),
-    h('button', { class: `btn ${active === 'feedback' ? '' : 'ghost'}`, onclick: () => showFeedbackForm('menu') }, '💬 Opinar')
+    tab('map', '🗺️', 'Mapa', showMap),
+    tab('games', '🎮', 'Juegos', showArcade),
+    tab('passport', '🛂', 'Pasaporte', showPassport),
+    tab('feedback', '💬', 'Opinar', () => showFeedbackForm('menu'))
   );
 }
 
@@ -654,6 +659,27 @@ async function enter(user) {
   showMap();
 }
 
+// ---------- Material para los juegos: solo de lecciones completadas ----------
+const lessonMaterial = new Map(); // lessonId -> { words, questions }
+
+function gamePools() {
+  const words = [];
+  const questions = [];
+  const seen = new Set();
+  for (const [id, m] of lessonMaterial) {
+    if (!creatorMode && !S.isLessonDone(id)) continue;
+    for (const w of m.words) {
+      if (seen.has(w.en)) continue;
+      seen.add(w.en);
+      words.push(w);
+    }
+    questions.push(...m.questions);
+  }
+  return { words, questions };
+}
+
+initArcade({ topbar: () => topbar(), tabbar: active => tabbar(active), pools: gamePools });
+
 // ---------- Arranque ----------
 async function boot() {
   try {
@@ -663,6 +689,10 @@ async function boot() {
       const zone = await loadZone(z);
       for (const lesson of zone.lessons) {
         for (const ex of lesson.exercises) exerciseIndex.set(ex.id, { ex, zoneName: zone.name, lessonTitle: lesson.title, lessonId: lesson.id });
+        lessonMaterial.set(lesson.id, {
+          words: (lesson.teach?.vocab || []).map(([en, es]) => ({ en, es })),
+          questions: lesson.exercises.filter(ex => ex.type === 'choice')
+        });
       }
     }
   } catch (err) {

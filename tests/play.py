@@ -183,7 +183,7 @@ def main():
             pg.click('text=Volver al mapa')
             pg.wait_for_selector('text=Repaso de hoy completado')
             # Encuesta del piloto
-            pg.click('text=💬 Opinar')
+            pg.click('.tabbar >> text=Opinar')
             pg.wait_for_selector('text=Tu opinión')
             pg.click('text=😍')
             pg.locator('.card', has_text='recomiendes').get_by_text('9', exact=True).click()

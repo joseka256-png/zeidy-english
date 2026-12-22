@@ -26,6 +26,9 @@ function fresh() {
     review: {},       // exerciseId -> { box: 1..5, due: AAAA-MM-DD } (repaso diario)
     reviewDays: [],   // días en que se completó el repaso
     paused: {},       // práctica a medias: 'lesson:id' | 'review:AAAA-MM-DD' | 'boss:zona' -> avance
+    games: {},        // gameId -> { best, plays }
+    gameCoins: { day: null, earned: 0 }, // monedas ganadas jugando hoy (con tope diario)
+    freezes: 0,       // protectores de racha comprados con monedas
     feedback: [],     // respuestas a la encuesta del piloto
     events: []        // métricas del piloto (últimos 300)
   };
@@ -81,7 +84,17 @@ export function touchDay() {
   const d = today();
   if (state.streak.lastDay === d) return;
   const gap = state.streak.lastDay ? daysBetween(state.streak.lastDay, d) : null;
-  state.streak.count = gap === 1 ? state.streak.count + 1 : 1;
+  const missed = gap ? gap - 1 : 0;
+  if (gap === 1) {
+    state.streak.count += 1;
+  } else if (missed > 0 && missed <= (state.freezes || 0)) {
+    // Los protectores cubren los días que no jugó y la racha sigue.
+    state.freezes -= missed;
+    state.streak.count += 1;
+    logEvent('freeze_used', { missed });
+  } else {
+    state.streak.count = 1;
+  }
   state.streak.best = Math.max(state.streak.best, state.streak.count);
   state.streak.lastDay = d;
   if (!state.activeDays.includes(d)) state.activeDays.push(d);
@@ -92,7 +105,7 @@ export function touchDay() {
 export function currentStreak() {
   const s = state.streak;
   if (!s.lastDay) return 0;
-  return daysBetween(s.lastDay, today()) <= 1 ? s.count : 0;
+  return daysBetween(s.lastDay, today()) <= 1 + (state.freezes || 0) ? s.count : 0;
 }
 
 export function recordMistake(exerciseId) {
@@ -228,4 +241,41 @@ export function resetProgress() {
 
 export function save() {
   persist();
+}
+
+// ---------- Juegos y tienda ----------
+export const GAME_COIN_CAP = 30;   // monedas máximas por día jugando
+export const FREEZE_PRICE = 50;
+export const FREEZE_MAX = 2;
+
+export function gameStats(id) {
+  state.games = state.games || {};
+  return state.games[id] || { best: 0, plays: 0 };
+}
+
+export function finishGame(id, score, coinsEarned) {
+  const prev = gameStats(id);
+  const isRecord = score > prev.best;
+  state.games[id] = { best: Math.max(prev.best, score), plays: prev.plays + 1 };
+  const day = today();
+  if (state.gameCoins?.day !== day) state.gameCoins = { day, earned: 0 };
+  const coins = Math.max(0, Math.min(coinsEarned, GAME_COIN_CAP - state.gameCoins.earned));
+  state.gameCoins.earned += coins;
+  state.coins += coins;
+  logEvent('game_play', { game: id, score, coins });
+  persist();
+  return { coins, isRecord, best: state.games[id].best, capReached: state.gameCoins.earned >= GAME_COIN_CAP };
+}
+
+export function gameCoinsLeftToday() {
+  return state.gameCoins?.day === today() ? GAME_COIN_CAP - state.gameCoins.earned : GAME_COIN_CAP;
+}
+
+export function buyFreeze() {
+  if (state.coins < FREEZE_PRICE || (state.freezes || 0) >= FREEZE_MAX) return false;
+  state.coins -= FREEZE_PRICE;
+  state.freezes = (state.freezes || 0) + 1;
+  logEvent('buy_freeze');
+  persist();
+  return true;
 }

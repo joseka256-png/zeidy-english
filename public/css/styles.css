@@ -256,3 +256,24 @@ p { margin: 0; line-height: 1.5; }
 .review-card p { margin-top: 2px; }
 
 .paused-note{color:#B4472F;font-weight:600}
+
+/* Barra de abajo con 4 pestañas */
+.tabbar .btn { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 4px; font-size: .8125rem; }
+.tabbar .tab-icon { font-size: 1.25rem; line-height: 1; }
+
+/* Juegos */
+.game-card .row, .shop-card .row { align-items: flex-start; gap: 12px; margin-bottom: 12px; }
+.game-icon { font-size: 2rem; line-height: 1; }
+.game-card p, .shop-card p { margin-top: 4px; }
+.shop-card { border-color: var(--teal); }
+.game-top { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+.rain-arena { position: relative; height: 340px; overflow: hidden; border-radius: 16px; background: linear-gradient(#DDF1EE, #F6F1E7); border: 2px solid var(--line, #E7E0D3); }
+.rain-word { position: absolute; top: 0; padding: 8px 14px; border-radius: 12px; background: #fff; font-weight: 800; font-size: 1.125rem; box-shadow: 0 3px 0 rgba(0,0,0,.12); max-width: 80%; }
+.rain-word.caught { background: var(--green-soft); outline: 2px solid var(--green); }
+.rain-hint { position: absolute; bottom: 10px; left: 0; right: 0; text-align: center; font-weight: 700; color: #B4472F; }
+.rain-options { display: grid; gap: 10px; margin-top: 14px; }
+.clock-flash { min-height: 1.5em; font-weight: 700; text-align: center; }
+.pill.record { background: var(--sun-soft); }
+.clock-bar { height: 12px; border-radius: 999px; background: #EDE8DE; overflow: hidden; }
+.clock-bar > div { height: 100%; background: var(--sun); transition: width .1s linear; }
+.shop-card h3 { margin: 0 0 12px; }
