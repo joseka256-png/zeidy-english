@@ -281,9 +281,7 @@
           "type": "build",
           "prompt": "Es un árbol enorme",
           "answer": "It's a huge tree",
-          "extra": [
-            "tree huge"
-          ],
+          "extra": [],
           "explain": "Adjetivo antes del sustantivo: a huge tree.",
           "id": "mv-2-7"
         },

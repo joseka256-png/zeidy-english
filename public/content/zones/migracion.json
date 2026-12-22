@@ -1,0 +1,1222 @@
+{
+  "id": "migracion",
+  "name": "Migración",
+  "place": "Aeropuerto Internacional de Miami",
+  "level": "A2–B1",
+  "intro": "¡Llegamos a Estados Unidos! Ahora el viajero sos vos. Migración, aduana, maletas y el primer día en Miami. Respirá: ya sabés mucho inglés.",
+  "lessons": [
+    {
+      "id": "mi-1",
+      "title": "Preguntas de migración",
+      "goal": "Responder con calma al oficial de migración",
+      "teach": {
+        "zeidy": "¡Llegamos a Miami! Ahora vos sos el viajero. El oficial de migración hace preguntas cortas y directas. Respondé claro, corto y con la verdad.",
+        "points": [
+          "What's the purpose of your visit? → Tourism. / I'm visiting family.",
+          "How long will you stay? → For two weeks.",
+          "Where will you be staying? → At my cousin's house in Orlando.",
+          "Do you have a return ticket? → Yes, here it is."
+        ],
+        "vocab": [
+          [
+            "purpose",
+            "propósito"
+          ],
+          [
+            "How long will you stay?",
+            "¿Cuánto tiempo se quedará?"
+          ],
+          [
+            "return ticket",
+            "boleto de regreso"
+          ],
+          [
+            "Next, please!",
+            "¡Siguiente!"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "«What's the purpose of your visit?» ¿Qué respondés?",
+          "options": [
+            "I'm here on vacation.",
+            "I'm here for two weeks.",
+            "I'm here at the airport."
+          ],
+          "answer": 0,
+          "explain": "Propósito → por qué viene.",
+          "id": "mi-1-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "«How long will you stay?»",
+          "options": [
+            "For ten days.",
+            "Since ten days.",
+            "During ten days ago."
+          ],
+          "answer": 0,
+          "explain": "Duración → for + tiempo.",
+          "id": "mi-1-2"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué te preguntó",
+          "say": "Where will you be staying?",
+          "options": [
+            "¿Dónde se va a hospedar?",
+            "¿Cuánto tiempo se queda?",
+            "¿A qué viene?"
+          ],
+          "answer": 0,
+          "explain": "Pregunta dónde se va a quedar.",
+          "id": "mi-1-3"
+        },
+        {
+          "type": "build",
+          "prompt": "Me voy a quedar en la casa de mi prima",
+          "answer": "I'm going to stay at my cousin's house",
+          "extra": [
+            "of"
+          ],
+          "explain": "Casa de alguien → my cousin's house.",
+          "id": "mi-1-4"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada pregunta con su respuesta",
+          "pairs": [
+            [
+              "What's the purpose of your visit?",
+              "Tourism."
+            ],
+            [
+              "How long will you stay?",
+              "Two weeks."
+            ],
+            [
+              "Where will you stay?",
+              "At a hotel."
+            ],
+            [
+              "Do you have a return ticket?",
+              "Yes, I do."
+            ]
+          ],
+          "id": "mi-1-5"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "will",
+            "stay",
+            "here",
+            "for",
+            "two",
+            "week"
+          ],
+          "wrong": 6,
+          "fix": "weeks",
+          "explain": "Dos semanas → weeks.",
+          "id": "mi-1-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Qué decís si no entendés al oficial?",
+          "options": [
+            "Sorry, could you repeat the question, please?",
+            "What? Say again!",
+            "I no understand you."
+          ],
+          "answer": 0,
+          "explain": "Pedir que repita con cortesía.",
+          "id": "mi-1-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Sí, aquí está mi boleto de regreso",
+          "answer": "Yes, here is my return ticket",
+          "extra": [
+            "back"
+          ],
+          "explain": "Boleto de regreso → return ticket.",
+          "id": "mi-1-8"
+        }
+      ]
+    },
+    {
+      "id": "mi-2",
+      "title": "Preguntas indirectas",
+      "goal": "Preguntar con más cortesía",
+      "teach": {
+        "zeidy": "En Estados Unidos, preguntar directo puede sonar brusco. Las preguntas indirectas suenan más amables: «Could you tell me where…?». Ojo: después de la parte cortés, el orden es normal, SIN invertir.",
+        "points": [
+          "Where is the exit? → Could you tell me where the exit is?",
+          "What time does it leave? → Do you know what time it leaves?",
+          "Is this the right line? → Do you know if this is the right line?",
+          "Error típico: «Could you tell me where is the exit?» ✗"
+        ],
+        "vocab": [
+          [
+            "Could you tell me…?",
+            "¿Me podría decir…?"
+          ],
+          [
+            "Do you know if…?",
+            "¿Sabe si…?"
+          ],
+          [
+            "baggage claim",
+            "recolección de equipaje"
+          ],
+          [
+            "line",
+            "fila"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "¿Cuál está bien?",
+          "options": [
+            "Could you tell me where the bathroom is?",
+            "Could you tell me where is the bathroom?",
+            "Could you tell me where does the bathroom is?"
+          ],
+          "answer": 0,
+          "explain": "Después de «tell me where» el orden es normal: the bathroom is.",
+          "id": "mi-2-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Do you know what time the shuttle ___?",
+          "options": [
+            "leaves",
+            "does leave",
+            "leave"
+          ],
+          "answer": 0,
+          "explain": "Sin «does» en la pregunta indirecta: the shuttle leaves.",
+          "id": "mi-2-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Para preguntar sí o no de forma indirecta se usa…",
+          "options": [
+            "if",
+            "that",
+            "what"
+          ],
+          "answer": 0,
+          "explain": "Do you know if…?",
+          "id": "mi-2-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Could",
+            "you",
+            "tell",
+            "me",
+            "where",
+            "is",
+            "baggage",
+            "claim?"
+          ],
+          "wrong": 5,
+          "fix": "baggage claim is",
+          "explain": "Orden normal: where baggage claim is.",
+          "id": "mi-2-4"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Sabe si esta es la fila correcta?",
+          "answer": "Do you know if this is the right line?",
+          "extra": [],
+          "explain": "Indirecta sí/no → if + orden normal.",
+          "id": "mi-2-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Could you tell me where I can buy a SIM card?",
+          "options": [
+            "Could you tell me where I can buy a SIM card?",
+            "Could you tell me where can I buy a SIM card?",
+            "Could you tell me when I can buy a SIM card?"
+          ],
+          "answer": 0,
+          "explain": "Dijo «where I can buy» (orden normal).",
+          "id": "mi-2-6"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada pregunta directa con su versión indirecta",
+          "pairs": [
+            [
+              "Where is the gate?",
+              "Could you tell me where the gate is?"
+            ],
+            [
+              "What time is it?",
+              "Do you know what time it is?"
+            ],
+            [
+              "Is it far?",
+              "Do you know if it's far?"
+            ],
+            [
+              "How much is it?",
+              "Could you tell me how much it is?"
+            ]
+          ],
+          "id": "mi-2-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Me podría decir cuánto cuesta el taxi?",
+          "answer": "Could you tell me how much the taxi costs?",
+          "extra": [
+            "does"
+          ],
+          "explain": "Indirecta: how much the taxi costs.",
+          "id": "mi-2-8"
+        }
+      ]
+    },
+    {
+      "id": "mi-3",
+      "title": "Propósito y duración: for y since",
+      "goal": "Decir para qué y desde cuándo",
+      "teach": {
+        "zeidy": "Para el propósito se usa «to» + verbo o «for» + sustantivo. Para duración: «for» con cantidad de tiempo y «since» con el punto de inicio.",
+        "points": [
+          "I came here to visit my sister. · I'm here for a conference.",
+          "for + período: for three days, for a month",
+          "since + inicio: since Monday, since 2024",
+          "I've known her since 2019. I've lived here for two years."
+        ],
+        "vocab": [
+          [
+            "to + verbo",
+            "para + verbo"
+          ],
+          [
+            "for + tiempo",
+            "durante"
+          ],
+          [
+            "since",
+            "desde"
+          ],
+          [
+            "conference",
+            "conferencia"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: I came to Miami ___ see my brother.",
+          "options": [
+            "to",
+            "for",
+            "for to"
+          ],
+          "answer": 0,
+          "explain": "Propósito con verbo → to + verbo.",
+          "id": "mi-3-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I'm here ___ a job interview.",
+          "options": [
+            "for",
+            "to",
+            "since"
+          ],
+          "answer": 0,
+          "explain": "Propósito con sustantivo → for.",
+          "id": "mi-3-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I've been in the line ___ two hours!",
+          "options": [
+            "for",
+            "since",
+            "during"
+          ],
+          "answer": 0,
+          "explain": "Cantidad de tiempo → for.",
+          "id": "mi-3-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: My cousin has lived here ___ 2020.",
+          "options": [
+            "since",
+            "for",
+            "from"
+          ],
+          "answer": 0,
+          "explain": "Punto de inicio → since.",
+          "id": "mi-3-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "have",
+            "waited",
+            "since",
+            "forty",
+            "minutes"
+          ],
+          "wrong": 3,
+          "fix": "for",
+          "explain": "Cantidad de tiempo → for forty minutes.",
+          "id": "mi-3-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada tiempo con su expresión",
+          "pairs": [
+            [
+              "three days",
+              "for three days"
+            ],
+            [
+              "Monday",
+              "since Monday"
+            ],
+            [
+              "2020",
+              "since 2020"
+            ],
+            [
+              "a month",
+              "for a month"
+            ]
+          ],
+          "id": "mi-3-6"
+        },
+        {
+          "type": "build",
+          "prompt": "Vine a estudiar inglés",
+          "answer": "I came to study English",
+          "extra": [
+            "for"
+          ],
+          "explain": "Propósito con verbo → to study.",
+          "id": "mi-3-7"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "I've been here since nine o'clock.",
+          "options": [
+            "I've been here since nine o'clock.",
+            "I've been here for nine hours.",
+            "I was here at nine o'clock."
+          ],
+          "answer": 0,
+          "explain": "Dijo «since nine o'clock» → desde las nueve.",
+          "id": "mi-3-8"
+        }
+      ]
+    },
+    {
+      "id": "mi-4",
+      "title": "Formularios y datos personales",
+      "goal": "Llenar formularios y dar datos",
+      "teach": {
+        "zeidy": "En la aduana y en todo trámite hay formularios. Aprendé cómo se llaman los campos y cómo se dicen fechas y direcciones al estilo de Estados Unidos.",
+        "points": [
+          "First name / Last name (surname) / Date of birth",
+          "Fechas en USA: mes/día/año → 03/15/1990 = March 15th",
+          "Address: number + street → 245 Ocean Drive, Apt 3B",
+          "Sign here, please. · Fill out this form."
+        ],
+        "vocab": [
+          [
+            "first name",
+            "nombre"
+          ],
+          [
+            "last name",
+            "apellido"
+          ],
+          [
+            "date of birth",
+            "fecha de nacimiento"
+          ],
+          [
+            "fill out",
+            "llenar (un formulario)"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada campo con su significado",
+          "pairs": [
+            [
+              "first name",
+              "nombre"
+            ],
+            [
+              "last name",
+              "apellido"
+            ],
+            [
+              "date of birth",
+              "fecha de nacimiento"
+            ],
+            [
+              "signature",
+              "firma"
+            ]
+          ],
+          "id": "mi-4-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "En un formulario de USA dice 04/07/1995. ¿Qué fecha es?",
+          "options": [
+            "7 de abril de 1995",
+            "4 de julio de 1995",
+            "7 de julio de 1995"
+          ],
+          "answer": 0,
+          "explain": "En Estados Unidos va primero el mes: April 7th.",
+          "id": "mi-4-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Please ___ this form.",
+          "options": [
+            "fill out",
+            "fill in out",
+            "full out"
+          ],
+          "answer": 0,
+          "explain": "Llenar un formulario → fill out.",
+          "id": "mi-4-3"
+        },
+        {
+          "type": "build",
+          "prompt": "Firme aquí, por favor",
+          "answer": "Sign here, please",
+          "extra": [
+            "firm"
+          ],
+          "explain": "Firmar → sign.",
+          "id": "mi-4-4"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí la fecha",
+          "say": "My date of birth is May twenty-third, nineteen eighty-eight.",
+          "options": [
+            "23/05/1988",
+            "05/23/1998",
+            "23/03/1988"
+          ],
+          "answer": 0,
+          "explain": "Dijo «May twenty-third, nineteen eighty-eight».",
+          "id": "mi-4-5"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "My",
+            "last",
+            "name",
+            "are",
+            "Redondo"
+          ],
+          "wrong": 3,
+          "fix": "is",
+          "explain": "«My last name» es singular → is.",
+          "id": "mi-4-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Qué es «Apt 3B» en una dirección?",
+          "options": [
+            "Apartamento 3B",
+            "Avenida 3B",
+            "Aparcamiento 3B"
+          ],
+          "answer": 0,
+          "explain": "Apt = apartment.",
+          "id": "mi-4-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Cuál es su apellido?",
+          "answer": "What's your last name?",
+          "extra": [
+            "first"
+          ],
+          "explain": "Apellido → last name.",
+          "id": "mi-4-8"
+        }
+      ]
+    },
+    {
+      "id": "mi-5",
+      "title": "Aduana: must, may, might",
+      "goal": "Entender reglas y posibilidades en la aduana",
+      "teach": {
+        "zeidy": "En la aduana preguntan qué traés. «Must» es obligación; «may» puede ser permiso o posibilidad; «might» es posibilidad. Y ojo con la comida: hay que declararla.",
+        "points": [
+          "You must declare all food. (obligación)",
+          "You may go. (permiso formal)",
+          "They might check your bags. (posibilidad)",
+          "Do you have anything to declare? → Yes, some coffee."
+        ],
+        "vocab": [
+          [
+            "declare",
+            "declarar"
+          ],
+          [
+            "customs",
+            "aduana"
+          ],
+          [
+            "Anything to declare?",
+            "¿Algo que declarar?"
+          ],
+          [
+            "fine",
+            "multa"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "«Do you have anything to declare?» Traés café de Costa Rica:",
+          "options": [
+            "Yes, I have two bags of coffee.",
+            "No, only two bags of coffee.",
+            "Yes, I have two coffee bags declare."
+          ],
+          "answer": 0,
+          "explain": "Si traés algo, se declara.",
+          "id": "mi-5-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: You ___ declare fruit and meat. It's the law.",
+          "options": [
+            "must",
+            "might",
+            "may not"
+          ],
+          "answer": 0,
+          "explain": "Obligación → must.",
+          "id": "mi-5-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "El oficial dice «You may go.» ¿Qué significa?",
+          "options": [
+            "Puede irse.",
+            "Tal vez se vaya.",
+            "Debe irse."
+          ],
+          "answer": 0,
+          "explain": "«May» aquí es permiso formal.",
+          "id": "mi-5-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: They ___ open your suitcase. It's random.",
+          "options": [
+            "might",
+            "must",
+            "mustn't"
+          ],
+          "answer": 0,
+          "explain": "Posibilidad → might.",
+          "id": "mi-5-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "You",
+            "must",
+            "to",
+            "declare",
+            "the",
+            "cheese"
+          ],
+          "wrong": 2,
+          "fix": "declare",
+          "explain": "Después de must no va «to».",
+          "id": "mi-5-5"
+        },
+        {
+          "type": "build",
+          "prompt": "No traigo nada que declarar",
+          "answer": "I have nothing to declare",
+          "extra": [
+            "anything"
+          ],
+          "explain": "Negación con «nothing»: I have nothing to declare.",
+          "id": "mi-5-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué significa",
+          "say": "If you don't declare it, you might get a fine.",
+          "options": [
+            "Si no lo declara, le pueden poner una multa.",
+            "Si lo declara, le ponen una multa.",
+            "Si no lo declara, no pasa nada."
+          ],
+          "answer": 0,
+          "explain": "«Might get a fine» → le pueden multar.",
+          "id": "mi-5-7"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "customs",
+              "aduana"
+            ],
+            [
+              "declare",
+              "declarar"
+            ],
+            [
+              "fine",
+              "multa"
+            ],
+            [
+              "allowed",
+              "permitido"
+            ]
+          ],
+          "id": "mi-5-8"
+        }
+      ]
+    },
+    {
+      "id": "mi-6",
+      "title": "Equipaje perdido",
+      "goal": "Reportar una maleta perdida contando lo que pasó",
+      "teach": {
+        "zeidy": "¡Tu maleta no salió! Hay que contar qué pasó con pasado continuo y simple, y describir la maleta con detalle.",
+        "points": [
+          "I was waiting at carousel 5 when the belt stopped.",
+          "My suitcase didn't arrive. It's a large black suitcase.",
+          "It has a red ribbon on the handle.",
+          "Can you call me when you find it?"
+        ],
+        "vocab": [
+          [
+            "carousel / belt",
+            "banda de equipaje"
+          ],
+          [
+            "handle",
+            "agarradera"
+          ],
+          [
+            "lost and found",
+            "objetos perdidos"
+          ],
+          [
+            "claim tag",
+            "comprobante de equipaje"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: I ___ at the carousel when the belt stopped.",
+          "options": [
+            "was waiting",
+            "waited",
+            "am waiting"
+          ],
+          "answer": 0,
+          "explain": "Acción larga interrumpida → was waiting.",
+          "id": "mi-6-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: My suitcase ___ arrive.",
+          "options": [
+            "didn't",
+            "doesn't",
+            "wasn't"
+          ],
+          "answer": 0,
+          "explain": "Pasado negativo → didn't arrive.",
+          "id": "mi-6-2"
+        },
+        {
+          "type": "build",
+          "prompt": "Es una maleta negra grande",
+          "answer": "It's a large black suitcase",
+          "extra": [],
+          "explain": "Orden: tamaño + color + objeto.",
+          "id": "mi-6-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "We",
+            "was",
+            "waiting",
+            "for",
+            "an",
+            "hour"
+          ],
+          "wrong": 1,
+          "fix": "were",
+          "explain": "We → were waiting.",
+          "id": "mi-6-4"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "handle",
+              "agarradera"
+            ],
+            [
+              "wheels",
+              "rodines"
+            ],
+            [
+              "claim tag",
+              "comprobante de equipaje"
+            ],
+            [
+              "lost and found",
+              "objetos perdidos"
+            ]
+          ],
+          "id": "mi-6-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí cómo es la maleta",
+          "say": "It has a red ribbon on the handle and my name on a tag.",
+          "options": [
+            "Tiene una cinta roja en la agarradera",
+            "Tiene una cinta roja en las rodines",
+            "Tiene una cinta verde en la agarradera"
+          ],
+          "answer": 0,
+          "explain": "Dijo «a red ribbon on the handle».",
+          "id": "mi-6-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo pedís que te avisen?",
+          "options": [
+            "Can you call me when you find it?",
+            "Can you call me when you will find it?",
+            "You call me when find it?"
+          ],
+          "answer": 0,
+          "explain": "Después de «when» no va will: when you find it.",
+          "id": "mi-6-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Mi maleta no llegó",
+          "answer": "My suitcase didn't arrive",
+          "extra": [
+            "arrived"
+          ],
+          "explain": "Después de didn't → arrive.",
+          "id": "mi-6-8"
+        }
+      ]
+    },
+    {
+      "id": "mi-7",
+      "title": "Question tags",
+      "goal": "Confirmar información con preguntas cortas",
+      "teach": {
+        "zeidy": "Para confirmar algo que creés que es cierto, se agrega una pregunta corta al final: «You're from Costa Rica, aren't you?». Si la frase es positiva, el tag es negativo y viceversa.",
+        "points": [
+          "You're from Costa Rica, aren't you?",
+          "She doesn't speak Spanish, does she?",
+          "It was a long flight, wasn't it?",
+          "You can help me, can't you?"
+        ],
+        "vocab": [
+          [
+            "aren't you?",
+            "¿verdad? (con are)"
+          ],
+          [
+            "don't you?",
+            "¿verdad? (con verbo)"
+          ],
+          [
+            "wasn't it?",
+            "¿verdad? (pasado)"
+          ],
+          [
+            "can't you?",
+            "¿verdad? (con can)"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: You're Costa Rican, ___?",
+          "options": [
+            "aren't you",
+            "are you",
+            "don't you"
+          ],
+          "answer": 0,
+          "explain": "Positiva con are → aren't you?",
+          "id": "mi-7-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: You live in Miami, ___?",
+          "options": [
+            "don't you",
+            "aren't you",
+            "doesn't you"
+          ],
+          "answer": 0,
+          "explain": "Presente simple con you → don't you?",
+          "id": "mi-7-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: The flight was long, ___?",
+          "options": [
+            "wasn't it",
+            "was it",
+            "didn't it"
+          ],
+          "answer": 0,
+          "explain": "Was positivo → wasn't it?",
+          "id": "mi-7-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: She can't drive, ___?",
+          "options": [
+            "can she",
+            "can't she",
+            "does she"
+          ],
+          "answer": 0,
+          "explain": "Negativa → tag positivo: can she?",
+          "id": "mi-7-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "He",
+            "doesn't",
+            "work",
+            "here,",
+            "doesn't",
+            "he?"
+          ],
+          "wrong": 4,
+          "fix": "does",
+          "explain": "Negativa → tag positivo: does he?",
+          "id": "mi-7-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase con su tag",
+          "pairs": [
+            [
+              "You're tired,",
+              "aren't you?"
+            ],
+            [
+              "It isn't far,",
+              "is it?"
+            ],
+            [
+              "They came yesterday,",
+              "didn't they?"
+            ],
+            [
+              "We can go now,",
+              "can't we?"
+            ]
+          ],
+          "id": "mi-7-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "You're Zeidy's friend, aren't you?",
+          "options": [
+            "You're Zeidy's friend, aren't you?",
+            "You're Zeidy's friend, are you?",
+            "Are you Zeidy's friend?"
+          ],
+          "answer": 0,
+          "explain": "Dijo «aren't you?» al final.",
+          "id": "mi-7-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Hace calor hoy, ¿verdad?",
+          "answer": "It's hot today, isn't it?",
+          "extra": [
+            "is",
+            "it"
+          ],
+          "explain": "Positiva → isn't it?",
+          "id": "mi-7-8"
+        }
+      ]
+    },
+    {
+      "id": "mi-8",
+      "title": "Primer día en la ciudad",
+      "goal": "Moverse por la ciudad el primer día",
+      "teach": {
+        "zeidy": "¡Ya saliste del aeropuerto! Toca comprar un chip, pedir un Uber, entender las propinas y moverse en transporte público.",
+        "points": [
+          "Where can I get a SIM card? · I need a phone plan.",
+          "Your Uber is arriving in 3 minutes.",
+          "In the US, people usually tip 15–20% at restaurants.",
+          "Excuse me, which bus goes downtown?"
+        ],
+        "vocab": [
+          [
+            "downtown",
+            "el centro"
+          ],
+          [
+            "tip",
+            "propina"
+          ],
+          [
+            "ride",
+            "viaje (en auto)"
+          ],
+          [
+            "block",
+            "cuadra"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: Excuse me, which bus goes ___?",
+          "options": [
+            "downtown",
+            "to center",
+            "the downtown"
+          ],
+          "answer": 0,
+          "explain": "Al centro → downtown (sin to the).",
+          "id": "mi-8-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "En un restaurante de USA, ¿cuánta propina es normal?",
+          "options": [
+            "About 15 to 20 percent",
+            "Nothing, it's included",
+            "Always 5 percent"
+          ],
+          "answer": 0,
+          "explain": "Lo usual es 15–20 %.",
+          "id": "mi-8-2"
+        },
+        {
+          "type": "build",
+          "prompt": "Necesito un plan de teléfono",
+          "answer": "I need a phone plan",
+          "extra": [
+            "plane"
+          ],
+          "explain": "Plan → plan (plane es avión).",
+          "id": "mi-8-3"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Your driver is arriving in three minutes.",
+          "options": [
+            "Your driver is arriving in three minutes.",
+            "Your driver is arriving in thirteen minutes.",
+            "Your driver arrived three minutes ago."
+          ],
+          "answer": 0,
+          "explain": "Dijo «in three minutes».",
+          "id": "mi-8-4"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "downtown",
+              "el centro"
+            ],
+            [
+              "block",
+              "cuadra"
+            ],
+            [
+              "tip",
+              "propina"
+            ],
+            [
+              "ride",
+              "viaje en auto"
+            ]
+          ],
+          "id": "mi-8-5"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "It's",
+            "two",
+            "block",
+            "from",
+            "here"
+          ],
+          "wrong": 2,
+          "fix": "blocks",
+          "explain": "Dos cuadras → blocks.",
+          "id": "mi-8-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo preguntás dónde comprar un chip?",
+          "options": [
+            "Where can I get a SIM card?",
+            "Where I can get a SIM card?",
+            "Where can get I a SIM card?"
+          ],
+          "answer": 0,
+          "explain": "Pregunta directa: Where can I get…?",
+          "id": "mi-8-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Está a tres cuadras de aquí",
+          "answer": "It's three blocks from here",
+          "extra": [
+            "of"
+          ],
+          "explain": "Distancia → three blocks from here.",
+          "id": "mi-8-8"
+        }
+      ]
+    }
+  ],
+  "boss": {
+    "title": "Jefe final: el oficial de migración",
+    "character": "Officer Davis",
+    "intro": "Llegaste a Miami y el oficial Davis es serio y rápido. Respondé con calma, claro y correcto.",
+    "turns": [
+      {
+        "say": "Passport, please. What's the purpose of your visit?",
+        "options": [
+          "Here you are. I'm visiting my cousin, and I want to look for a job.",
+          "Here you are. I'm visiting my cousin, and I want look for a job.",
+          "Here. I visit my cousin and I want to looking for job."
+        ],
+        "answer": 0,
+        "explain": "want + to + verbo."
+      },
+      {
+        "say": "How long have you known your cousin's family here?",
+        "options": [
+          "I've known them since I was a child.",
+          "I've known them for I was a child.",
+          "I know them since I was a child."
+        ],
+        "answer": 0,
+        "explain": "Desde un momento → since; present perfect."
+      },
+      {
+        "say": "Do you have anything to declare?",
+        "options": [
+          "Yes, I have two bags of Costa Rican coffee.",
+          "No, only two bags of Costa Rican coffee.",
+          "Yes, I have two coffee bag Costa Rican."
+        ],
+        "answer": 0,
+        "explain": "Hay que declarar la comida."
+      },
+      {
+        "say": "You're traveling alone, aren't you?",
+        "options": [
+          "Yes, I am. My cousin is picking me up outside.",
+          "Yes, I'm not. My cousin is pick me up outside.",
+          "Yes, I do. My cousin picks up me outside."
+        ],
+        "answer": 0,
+        "explain": "Respuesta: Yes, I am; presente continuo para plan."
+      },
+      {
+        "say": "Do you know where you will be staying?",
+        "options": [
+          "Yes. Could you tell me if you need the address?",
+          "Yes. Could you tell me if do you need the address?",
+          "Yes. You need the address is?"
+        ],
+        "answer": 0,
+        "explain": "Pregunta indirecta con if + orden normal."
+      },
+      {
+        "say": "Okay. Welcome to the United States. You may go.",
+        "options": [
+          "Thank you very much, officer. Have a good day!",
+          "Thank you very much, officer. Have a well day!",
+          "Thanks you, officer. Good day have!"
+        ],
+        "answer": 0,
+        "explain": "Despedida cortés."
+      }
+    ],
+    "id": "mi-boss"
+  },
+  "stamp": {
+    "name": "MIA",
+    "label": "Llegada",
+    "zeidy": "¡Pasaste migración en Miami! Dicen que es el momento más nervioso del viaje, y lo hiciste en inglés. Very good!"
+  }
+}

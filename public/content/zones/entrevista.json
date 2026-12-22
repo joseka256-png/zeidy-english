@@ -1,0 +1,1519 @@
+{
+  "id": "entrevista",
+  "name": "Entrevista",
+  "place": "Ocean Grand Hotel, Miami Beach",
+  "level": "B1",
+  "intro": "Ya tenés casa y amigos; ahora toca conseguir trabajo. Vas a prepararte para una entrevista real en un hotel de Miami Beach.",
+  "lessons": [
+    {
+      "id": "en-1",
+      "title": "Experiencia y habilidades",
+      "goal": "Presentar tu experiencia y lo que sabés hacer",
+      "teach": {
+        "zeidy": "¡Te llamaron para una entrevista en un hotel de Miami! Primero, a hablar de tu experiencia y tus habilidades con seguridad.",
+        "points": [
+          "I have five years of experience in tourism.",
+          "I'm good at solving problems. (good at + -ing)",
+          "I'm fluent in Spanish and I speak good English.",
+          "I can work well under pressure."
+        ],
+        "vocab": [
+          [
+            "experience",
+            "experiencia"
+          ],
+          [
+            "skills",
+            "habilidades"
+          ],
+          [
+            "be good at",
+            "ser bueno en"
+          ],
+          [
+            "fluent",
+            "con fluidez"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: I'm good ___ talking to customers.",
+          "options": [
+            "at",
+            "in",
+            "for"
+          ],
+          "answer": 0,
+          "explain": "be good at + -ing.",
+          "id": "en-1-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I have three years ___ experience.",
+          "options": [
+            "of",
+            "in the",
+            "with of"
+          ],
+          "answer": 0,
+          "explain": "years of experience.",
+          "id": "en-1-2"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada habilidad con su significado",
+          "pairs": [
+            [
+              "teamwork",
+              "trabajo en equipo"
+            ],
+            [
+              "customer service",
+              "servicio al cliente"
+            ],
+            [
+              "time management",
+              "manejo del tiempo"
+            ],
+            [
+              "problem solving",
+              "resolución de problemas"
+            ]
+          ],
+          "id": "en-1-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "am",
+            "good",
+            "at",
+            "organize",
+            "events"
+          ],
+          "wrong": 4,
+          "fix": "organizing",
+          "explain": "good at + -ing.",
+          "id": "en-1-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Hablo español con fluidez",
+          "answer": "I'm fluent in Spanish",
+          "extra": [
+            "on"
+          ],
+          "explain": "fluent in + idioma.",
+          "id": "en-1-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué dijo",
+          "say": "I can work well under pressure.",
+          "options": [
+            "Trabajo bien bajo presión",
+            "Trabajo bien en equipo",
+            "Trabajo bien con horarios"
+          ],
+          "answer": 0,
+          "explain": "«under pressure» → bajo presión.",
+          "id": "en-1-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "«Tell me about yourself.» ¿Cómo empezás?",
+          "options": [
+            "I'm a tourism professional from Costa Rica with five years of experience.",
+            "I am José and I like the beach and the food.",
+            "Well, about myself is that I born in Costa Rica."
+          ],
+          "answer": 0,
+          "explain": "Empezá con tu perfil profesional.",
+          "id": "en-1-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Tengo experiencia en servicio al cliente",
+          "answer": "I have experience in customer service",
+          "extra": [
+            "an"
+          ],
+          "explain": "«Experience» no lleva «an» aquí.",
+          "id": "en-1-8"
+        }
+      ]
+    },
+    {
+      "id": "en-2",
+      "title": "Present perfect o pasado",
+      "goal": "Elegir bien entre los dos tiempos",
+      "teach": {
+        "zeidy": "En la entrevista se mezclan los dos: pasado simple para algo terminado con fecha («I worked there in 2022») y present perfect para experiencia sin fecha o que sigue («I've worked with tourists for years»).",
+        "points": [
+          "I worked at a hotel in Guanacaste from 2020 to 2023. (terminado)",
+          "I've worked in tourism for eight years. (sigue)",
+          "Have you ever managed a team? → Yes, I have. I managed six people.",
+          "Con yesterday, last year, in 2020, ago → pasado simple"
+        ],
+        "vocab": [
+          [
+            "ago",
+            "hace (tiempo)"
+          ],
+          [
+            "last year",
+            "el año pasado"
+          ],
+          [
+            "so far",
+            "hasta ahora"
+          ],
+          [
+            "ever",
+            "alguna vez"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: I ___ at a hotel in Tamarindo in 2021.",
+          "options": [
+            "worked",
+            "have worked",
+            "work"
+          ],
+          "answer": 0,
+          "explain": "Fecha terminada → pasado simple.",
+          "id": "en-2-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I ___ in tourism for eight years.",
+          "options": [
+            "have worked",
+            "worked",
+            "work since"
+          ],
+          "answer": 0,
+          "explain": "Hasta ahora → present perfect.",
+          "id": "en-2-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I ___ my degree three years ago.",
+          "options": [
+            "finished",
+            "have finished",
+            "finish"
+          ],
+          "answer": 0,
+          "explain": "ago → pasado simple.",
+          "id": "en-2-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "work",
+            "at",
+            "a",
+            "hotel",
+            "in",
+            "Tamarindo",
+            "in",
+            "2021"
+          ],
+          "wrong": 1,
+          "fix": "worked",
+          "explain": "Fecha terminada → pasado simple: worked.",
+          "id": "en-2-4"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Alguna vez ha dirigido un equipo?",
+          "answer": "Have you ever managed a team?",
+          "extra": [
+            "did"
+          ],
+          "explain": "Experiencia → Have you ever…?",
+          "id": "en-2-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué significa",
+          "say": "I've led more than three hundred tours so far.",
+          "options": [
+            "Ha guiado más de 300 tours hasta ahora",
+            "Guió 300 tours el año pasado",
+            "Va a guiar 300 tours"
+          ],
+          "answer": 0,
+          "explain": "«so far» → hasta ahora.",
+          "id": "en-2-6"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada expresión con su tiempo",
+          "pairs": [
+            [
+              "last year",
+              "pasado simple"
+            ],
+            [
+              "so far",
+              "present perfect"
+            ],
+            [
+              "two years ago",
+              "pasado terminado"
+            ],
+            [
+              "ever",
+              "experiencia"
+            ]
+          ],
+          "id": "en-2-7"
+        },
+        {
+          "type": "choice",
+          "prompt": "«Have you ever worked with children?» Respondé con detalle:",
+          "options": [
+            "Yes, I have. I worked at a summer camp in 2019.",
+            "Yes, I did. I have worked at a summer camp in 2019.",
+            "Yes, I have. I have work at a summer camp in 2019."
+          ],
+          "answer": 0,
+          "explain": "Respuesta corta en perfect; detalle con fecha en pasado.",
+          "id": "en-2-8"
+        }
+      ]
+    },
+    {
+      "id": "en-3",
+      "title": "Present perfect continuous",
+      "goal": "Hablar de algo que venís haciendo hace tiempo",
+      "teach": {
+        "zeidy": "Para algo que empezó antes y que todavía estás haciendo, con énfasis en el proceso: have/has been + -ing. «I have been studying English for two years.»",
+        "points": [
+          "I've been studying English for two years.",
+          "She has been working here since May.",
+          "How long have you been looking for a job?",
+          "Verbos de estado (know, like) no van en continuo: I've known him for years."
+        ],
+        "vocab": [
+          [
+            "I've been…ing",
+            "llevo … haciendo"
+          ],
+          [
+            "How long have you been…?",
+            "¿Cuánto tiempo lleva…?"
+          ],
+          [
+            "recently",
+            "recientemente"
+          ],
+          [
+            "lately",
+            "últimamente"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: I've been ___ English for two years.",
+          "options": [
+            "studying",
+            "study",
+            "studied"
+          ],
+          "answer": 0,
+          "explain": "have been + -ing.",
+          "id": "en-3-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: How long ___ you been living in Miami?",
+          "options": [
+            "have",
+            "are",
+            "did"
+          ],
+          "answer": 0,
+          "explain": "How long have you been…?",
+          "id": "en-3-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: She ___ been working here since May.",
+          "options": [
+            "has",
+            "have",
+            "is"
+          ],
+          "answer": 0,
+          "explain": "She → has been.",
+          "id": "en-3-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "have",
+            "been",
+            "knowing",
+            "him",
+            "for",
+            "years"
+          ],
+          "wrong": 3,
+          "fix": "known",
+          "explain": "«Know» no va en continuo: I've known him.",
+          "id": "en-3-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Llevo tres meses buscando trabajo",
+          "answer": "I've been looking for a job for three months",
+          "extra": [
+            "since"
+          ],
+          "explain": "have been + -ing + for.",
+          "id": "en-3-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué significa",
+          "say": "I've been taking online courses lately.",
+          "options": [
+            "Últimamente ha tomado cursos en línea",
+            "Tomó un curso en línea",
+            "Va a tomar cursos en línea"
+          ],
+          "answer": 0,
+          "explain": "«lately» → últimamente.",
+          "id": "en-3-6"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada inicio con su final",
+          "pairs": [
+            [
+              "I've been studying",
+              "English for two years."
+            ],
+            [
+              "She has been working",
+              "here since May."
+            ],
+            [
+              "How long have you",
+              "been waiting?"
+            ],
+            [
+              "We've known",
+              "each other for years."
+            ]
+          ],
+          "id": "en-3-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Cuánto tiempo lleva trabajando en turismo?",
+          "answer": "How long have you been working in tourism?",
+          "extra": [
+            "did"
+          ],
+          "explain": "How long have you been + -ing?",
+          "id": "en-3-8"
+        }
+      ]
+    },
+    {
+      "id": "en-4",
+      "title": "Fortalezas, debilidades y logros",
+      "goal": "Hablar bien de vos sin exagerar",
+      "teach": {
+        "zeidy": "La pregunta clásica: «What are your strengths and weaknesses?». Respondé con ejemplos concretos, y cuando hablés de una debilidad, decí qué estás haciendo para mejorarla.",
+        "points": [
+          "My greatest strength is that I'm very patient.",
+          "One of my weaknesses is that I'm a perfectionist, but I'm working on it.",
+          "I'm proud of… / I managed to…",
+          "My biggest achievement was…"
+        ],
+        "vocab": [
+          [
+            "strength",
+            "fortaleza"
+          ],
+          [
+            "weakness",
+            "debilidad"
+          ],
+          [
+            "achievement",
+            "logro"
+          ],
+          [
+            "I'm proud of…",
+            "Estoy orgulloso de…"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "strength",
+              "fortaleza"
+            ],
+            [
+              "weakness",
+              "debilidad"
+            ],
+            [
+              "achievement",
+              "logro"
+            ],
+            [
+              "goal",
+              "meta"
+            ]
+          ],
+          "id": "en-4-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: One of my ___ is public speaking.",
+          "options": [
+            "weaknesses",
+            "weakness",
+            "weak"
+          ],
+          "answer": 0,
+          "explain": "One of my + plural.",
+          "id": "en-4-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I'm proud ___ my work as a guide.",
+          "options": [
+            "of",
+            "for",
+            "about of"
+          ],
+          "answer": 0,
+          "explain": "proud of.",
+          "id": "en-4-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cuál es la mejor respuesta sobre una debilidad?",
+          "options": [
+            "Sometimes I take too long on details, so now I set time limits for myself.",
+            "I don't have weaknesses.",
+            "My weakness is that I'm lazy."
+          ],
+          "answer": 0,
+          "explain": "Debilidad real + plan para mejorar.",
+          "id": "en-4-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "managed",
+            "to",
+            "increased",
+            "sales",
+            "by",
+            "twenty",
+            "percent"
+          ],
+          "wrong": 3,
+          "fix": "increase",
+          "explain": "managed to + verbo base.",
+          "id": "en-4-5"
+        },
+        {
+          "type": "build",
+          "prompt": "Mi mayor fortaleza es la paciencia",
+          "answer": "My greatest strength is patience",
+          "extra": [
+            "patient"
+          ],
+          "explain": "Sustantivo → patience.",
+          "id": "en-4-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí el logro",
+          "say": "My biggest achievement was organizing a tour for two hundred people.",
+          "options": [
+            "Organizar un tour para 200 personas",
+            "Organizar un tour para 20 personas",
+            "Ganar un premio de turismo"
+          ],
+          "answer": 0,
+          "explain": "«a tour for two hundred people».",
+          "id": "en-4-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Estoy trabajando en eso",
+          "answer": "I'm working on it",
+          "extra": [
+            "in"
+          ],
+          "explain": "work on something = trabajar en mejorarlo.",
+          "id": "en-4-8"
+        }
+      ]
+    },
+    {
+      "id": "en-5",
+      "title": "Contar un problema resuelto: past perfect",
+      "goal": "Contar historias con orden en el pasado",
+      "teach": {
+        "zeidy": "«Tell me about a problem you solved.» Para algo que pasó ANTES de otro momento del pasado se usa el past perfect: had + participio.",
+        "points": [
+          "When I arrived, the bus had already left.",
+          "The guests had booked the wrong date, so I changed it.",
+          "I realized that I had forgotten the tickets.",
+          "Estructura STAR: Situation, Task, Action, Result"
+        ],
+        "vocab": [
+          [
+            "had already left",
+            "ya se había ido"
+          ],
+          [
+            "realize",
+            "darse cuenta"
+          ],
+          [
+            "so",
+            "así que"
+          ],
+          [
+            "result",
+            "resultado"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: When we got to the airport, the flight ___ already left.",
+          "options": [
+            "had",
+            "has",
+            "was"
+          ],
+          "answer": 0,
+          "explain": "Antes de otro pasado → had left.",
+          "id": "en-5-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I realized that I ___ the wrong room key.",
+          "options": [
+            "had given",
+            "have given",
+            "give"
+          ],
+          "answer": 0,
+          "explain": "Pasó antes → had given.",
+          "id": "en-5-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Qué pasó primero? «When I called, she had left.»",
+          "options": [
+            "Ella se fue",
+            "Yo llamé",
+            "Pasaron al mismo tiempo"
+          ],
+          "answer": 0,
+          "explain": "Past perfect = lo primero.",
+          "id": "en-5-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "The",
+            "tourists",
+            "had",
+            "lose",
+            "their",
+            "passports"
+          ],
+          "wrong": 3,
+          "fix": "lost",
+          "explain": "had + participio: lost.",
+          "id": "en-5-4"
+        },
+        {
+          "type": "build",
+          "prompt": "El bus ya se había ido",
+          "answer": "The bus had already left",
+          "extra": [
+            "has"
+          ],
+          "explain": "had already + participio.",
+          "id": "en-5-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué pasó",
+          "say": "The client had booked the wrong date, so I called the hotel and fixed it.",
+          "options": [
+            "Cambió la fecha que el cliente reservó mal",
+            "El cliente canceló la reserva",
+            "El hotel perdió la reserva"
+          ],
+          "answer": 0,
+          "explain": "«had booked the wrong date… fixed it».",
+          "id": "en-5-6"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada parte de STAR con su significado",
+          "pairs": [
+            [
+              "Situation",
+              "lo que pasaba"
+            ],
+            [
+              "Task",
+              "lo que había que hacer"
+            ],
+            [
+              "Action",
+              "lo que hiciste"
+            ],
+            [
+              "Result",
+              "cómo terminó"
+            ]
+          ],
+          "id": "en-5-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Me di cuenta de que había olvidado los boletos",
+          "answer": "I realized that I had forgotten the tickets",
+          "extra": [
+            "have"
+          ],
+          "explain": "realized + had + participio.",
+          "id": "en-5-8"
+        }
+      ]
+    },
+    {
+      "id": "en-6",
+      "title": "Condicionales cero, primero y segundo",
+      "goal": "Hablar de reglas, planes e hipótesis",
+      "teach": {
+        "zeidy": "Tres condicionales: el cero (siempre es así), el primero (posible) y el segundo (imaginario o poco probable). En el segundo se usa pasado + would.",
+        "points": [
+          "Zero: If guests are unhappy, we listen first.",
+          "First: If you hire me, I'll work hard.",
+          "Second: If I had more time, I would study French.",
+          "Second con be: If I were the manager, I would…"
+        ],
+        "vocab": [
+          [
+            "If I were…",
+            "Si yo fuera…"
+          ],
+          [
+            "I would…",
+            "Yo haría…"
+          ],
+          [
+            "hire",
+            "contratar"
+          ],
+          [
+            "unless",
+            "a menos que"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: If you hire me, I ___ work hard.",
+          "options": [
+            "will",
+            "would",
+            "am"
+          ],
+          "answer": 0,
+          "explain": "Posible → first: will.",
+          "id": "en-6-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: If I ___ more money, I would buy a house.",
+          "options": [
+            "had",
+            "have",
+            "would have"
+          ],
+          "answer": 0,
+          "explain": "Imaginario → second: had.",
+          "id": "en-6-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: If I ___ the manager, I would change the schedule.",
+          "options": [
+            "were",
+            "am",
+            "will be"
+          ],
+          "answer": 0,
+          "explain": "Second con be → were.",
+          "id": "en-6-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: If you heat ice, it ___.",
+          "options": [
+            "melts",
+            "will melt",
+            "would melt"
+          ],
+          "answer": 0,
+          "explain": "Verdad general → zero: presente.",
+          "id": "en-6-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "If",
+            "I",
+            "would",
+            "have",
+            "time,",
+            "I",
+            "would",
+            "travel"
+          ],
+          "wrong": 2,
+          "fix": "had",
+          "explain": "Después de if no va would: If I had time…",
+          "id": "en-6-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada tipo con su ejemplo",
+          "pairs": [
+            [
+              "Zero",
+              "If you heat ice, it melts."
+            ],
+            [
+              "First",
+              "If it rains, I'll stay home."
+            ],
+            [
+              "Second",
+              "If I were rich, I'd travel."
+            ],
+            [
+              "Unless",
+              "I'll go unless it rains."
+            ]
+          ],
+          "id": "en-6-6"
+        },
+        {
+          "type": "build",
+          "prompt": "Si yo fuera usted, aceptaría el trabajo",
+          "answer": "If I were you, I would take the job",
+          "extra": [
+            "was"
+          ],
+          "explain": "Consejo → If I were you…",
+          "id": "en-6-7"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué significa",
+          "say": "If I got this job, I would move closer to the hotel.",
+          "options": [
+            "Se mudaría si consiguiera el trabajo",
+            "Ya se mudó por el trabajo",
+            "No se va a mudar"
+          ],
+          "answer": 0,
+          "explain": "Second conditional → hipótesis.",
+          "id": "en-6-8"
+        }
+      ]
+    },
+    {
+      "id": "en-7",
+      "title": "Preguntas al entrevistador",
+      "goal": "Hacer buenas preguntas al final",
+      "teach": {
+        "zeidy": "Siempre te dicen «Do you have any questions for us?». Tener preguntas inteligentes, y en forma indirecta, da muy buena impresión.",
+        "points": [
+          "Could you tell me what a typical day looks like?",
+          "I was wondering if there are opportunities to grow.",
+          "Do you know when you'll make a decision?",
+          "What do you like most about working here?"
+        ],
+        "vocab": [
+          [
+            "I was wondering if…",
+            "Me preguntaba si…"
+          ],
+          [
+            "opportunities",
+            "oportunidades"
+          ],
+          [
+            "a typical day",
+            "un día típico"
+          ],
+          [
+            "training",
+            "capacitación"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "¿Cuál pregunta suena más profesional?",
+          "options": [
+            "Could you tell me what the next steps are?",
+            "What are next steps? Tell me.",
+            "Could you tell me what are the next steps?"
+          ],
+          "answer": 0,
+          "explain": "Indirecta con orden normal.",
+          "id": "en-7-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I was wondering ___ you offer training.",
+          "options": [
+            "if",
+            "that",
+            "what"
+          ],
+          "answer": 0,
+          "explain": "I was wondering if…",
+          "id": "en-7-2"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Do",
+            "you",
+            "know",
+            "when",
+            "will",
+            "you",
+            "decide?"
+          ],
+          "wrong": 4,
+          "fix": "you will",
+          "explain": "Orden normal: when you will decide.",
+          "id": "en-7-3"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Me podría decir cómo es un día típico?",
+          "answer": "Could you tell me what a typical day is like?",
+          "extra": [],
+          "explain": "Indirecta: what a typical day is like.",
+          "id": "en-7-4"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué pregunta",
+          "say": "I was wondering if there are opportunities to grow in the company.",
+          "options": [
+            "Pregunta por oportunidades de crecer",
+            "Pregunta por el salario",
+            "Pregunta por las vacaciones"
+          ],
+          "answer": 0,
+          "explain": "«opportunities to grow».",
+          "id": "en-7-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada pregunta directa con su versión indirecta",
+          "pairs": [
+            [
+              "When do I start?",
+              "Could you tell me when I start?"
+            ],
+            [
+              "Is there training?",
+              "I was wondering if there is training."
+            ],
+            [
+              "Who is my boss?",
+              "Do you know who my boss will be?"
+            ],
+            [
+              "What is the dress code?",
+              "Could you tell me what the dress code is?"
+            ]
+          ],
+          "id": "en-7-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Qué NO conviene preguntar al inicio de la entrevista?",
+          "options": [
+            "How many vacation days do I get?",
+            "What does a typical day look like?",
+            "What skills are most important for this role?"
+          ],
+          "answer": 0,
+          "explain": "Las vacaciones se hablan después, cuando ya hay oferta.",
+          "id": "en-7-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Qué es lo que más le gusta de trabajar aquí?",
+          "answer": "What do you like most about working here?",
+          "extra": [
+            "more"
+          ],
+          "explain": "like most about + -ing.",
+          "id": "en-7-8"
+        }
+      ]
+    },
+    {
+      "id": "en-8",
+      "title": "Horarios y salario",
+      "goal": "Hablar de turnos, paga y beneficios",
+      "teach": {
+        "zeidy": "Si les gustaste, hablan de condiciones. En USA se habla de pago por hora o salario anual, turnos y beneficios como el seguro médico.",
+        "points": [
+          "The position pays eighteen dollars an hour.",
+          "It's a full-time job with health insurance.",
+          "You'd work rotating shifts, including weekends.",
+          "I'm flexible with my schedule. · I'm available to start on Monday."
+        ],
+        "vocab": [
+          [
+            "full-time / part-time",
+            "tiempo completo / medio tiempo"
+          ],
+          [
+            "shift",
+            "turno"
+          ],
+          [
+            "benefits",
+            "beneficios"
+          ],
+          [
+            "health insurance",
+            "seguro médico"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "shift",
+              "turno"
+            ],
+            [
+              "benefits",
+              "beneficios"
+            ],
+            [
+              "overtime",
+              "horas extra"
+            ],
+            [
+              "salary",
+              "salario"
+            ]
+          ],
+          "id": "en-8-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: It pays twenty dollars ___ hour.",
+          "options": [
+            "an",
+            "for",
+            "by the"
+          ],
+          "answer": 0,
+          "explain": "Por hora → an hour.",
+          "id": "en-8-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I'm available ___ start next week.",
+          "options": [
+            "to",
+            "for",
+            "at"
+          ],
+          "answer": 0,
+          "explain": "available to + verbo.",
+          "id": "en-8-3"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí las condiciones",
+          "say": "This is a part-time position, about twenty-five hours a week.",
+          "options": [
+            "Medio tiempo, unas 25 horas",
+            "Tiempo completo, 40 horas",
+            "Medio tiempo, unas 15 horas"
+          ],
+          "answer": 0,
+          "explain": "«part-time… twenty-five hours».",
+          "id": "en-8-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "am",
+            "flexible",
+            "with",
+            "the",
+            "schedules",
+            "of",
+            "weekend"
+          ],
+          "wrong": 7,
+          "fix": "weekends",
+          "explain": "Plural: weekends.",
+          "id": "en-8-5"
+        },
+        {
+          "type": "build",
+          "prompt": "¿El trabajo incluye seguro médico?",
+          "answer": "Does the job include health insurance?",
+          "extra": [
+            "includes"
+          ],
+          "explain": "Does + verbo base.",
+          "id": "en-8-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo preguntás con cortesía por el salario?",
+          "options": [
+            "Could you tell me what the salary range is?",
+            "How much money you pay me?",
+            "What is the salary? Tell me now."
+          ],
+          "answer": 0,
+          "explain": "Pregunta indirecta y cortés.",
+          "id": "en-8-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Puedo trabajar fines de semana",
+          "answer": "I can work weekends",
+          "extra": [
+            "working"
+          ],
+          "explain": "can + verbo base.",
+          "id": "en-8-8"
+        }
+      ]
+    },
+    {
+      "id": "en-9",
+      "title": "El correo de seguimiento",
+      "goal": "Escribir un correo de agradecimiento",
+      "teach": {
+        "zeidy": "Después de la entrevista se manda un correo corto para agradecer. Tiene un orden fijo: saludo, agradecimiento, recordatorio de tu interés y despedida.",
+        "points": [
+          "Subject: Thank you – Front Desk Interview",
+          "Dear Ms. Carter, · Thank you for taking the time to meet with me.",
+          "I'm very interested in the position and I look forward to hearing from you.",
+          "Best regards, · Kind regards,"
+        ],
+        "vocab": [
+          [
+            "Dear…",
+            "Estimado/a…"
+          ],
+          [
+            "look forward to + -ing",
+            "esperar con interés"
+          ],
+          [
+            "Best regards",
+            "Saludos cordiales"
+          ],
+          [
+            "position",
+            "puesto"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "¿Cómo empezás un correo formal?",
+          "options": [
+            "Dear Ms. Carter,",
+            "Hey Carter!",
+            "Hello my friend Carter,"
+          ],
+          "answer": 0,
+          "explain": "Formal → Dear + título + apellido.",
+          "id": "en-9-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I look forward to ___ from you.",
+          "options": [
+            "hearing",
+            "hear",
+            "heard"
+          ],
+          "answer": 0,
+          "explain": "look forward to + -ing.",
+          "id": "en-9-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Thank you for ___ the time to meet with me.",
+          "options": [
+            "taking",
+            "take",
+            "to take"
+          ],
+          "answer": 0,
+          "explain": "Thank you for + -ing.",
+          "id": "en-9-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "look",
+            "forward",
+            "to",
+            "work",
+            "with",
+            "you"
+          ],
+          "wrong": 4,
+          "fix": "working",
+          "explain": "look forward to + -ing.",
+          "id": "en-9-4"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada parte del correo con su ejemplo",
+          "pairs": [
+            [
+              "Subject",
+              "Thank you – Interview"
+            ],
+            [
+              "Greeting",
+              "Dear Ms. Carter,"
+            ],
+            [
+              "Closing",
+              "Best regards,"
+            ],
+            [
+              "Body",
+              "Thank you for meeting with me."
+            ]
+          ],
+          "id": "en-9-5"
+        },
+        {
+          "type": "build",
+          "prompt": "Estoy muy interesado en el puesto",
+          "answer": "I'm very interested in the position",
+          "extra": [
+            "interesting"
+          ],
+          "explain": "interested in.",
+          "id": "en-9-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cuál despedida es apropiada?",
+          "options": [
+            "Best regards,",
+            "Love,",
+            "Bye bye!"
+          ],
+          "answer": 0,
+          "explain": "Formal → Best regards / Kind regards.",
+          "id": "en-9-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Gracias por su tiempo",
+          "answer": "Thank you for your time",
+          "extra": [
+            "to"
+          ],
+          "explain": "Thank you for + sustantivo.",
+          "id": "en-9-8"
+        }
+      ]
+    },
+    {
+      "id": "en-10",
+      "title": "La entrevista completa",
+      "goal": "Juntar todo en una entrevista de principio a fin",
+      "teach": {
+        "zeidy": "Última práctica antes del jefe. Repasamos el orden de una entrevista: saludo, presentación, experiencia, preguntas difíciles, tus preguntas y la despedida.",
+        "points": [
+          "Nice to meet you. Thank you for having me.",
+          "Tell me about yourself. → Perfil + experiencia + por qué este puesto",
+          "Why do you want to work here? → Porque…",
+          "Thank you for your time. I hope to hear from you soon."
+        ],
+        "vocab": [
+          [
+            "Thank you for having me",
+            "Gracias por recibirme"
+          ],
+          [
+            "Why should we hire you?",
+            "¿Por qué deberíamos contratarlo?"
+          ],
+          [
+            "I'm a good fit",
+            "Encajo bien"
+          ],
+          [
+            "I hope to hear from you",
+            "Espero tener noticias suyas"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Al entrar a la entrevista decís:",
+          "options": [
+            "Nice to meet you. Thank you for having me.",
+            "Hello. I am here for job.",
+            "Hi! What's up?"
+          ],
+          "answer": 0,
+          "explain": "Saludo formal y agradecido.",
+          "id": "en-10-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "«Why should we hire you?»",
+          "options": [
+            "Because I have the experience you need, and I'm a fast learner.",
+            "Because I need money.",
+            "Because I don't have another job."
+          ],
+          "answer": 0,
+          "explain": "Hablá de lo que aportás.",
+          "id": "en-10-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "«Why do you want to work here?»",
+          "options": [
+            "I admire your hotel's service, and I'd like to grow with your team.",
+            "Because it's close to my house.",
+            "I want any job."
+          ],
+          "answer": 0,
+          "explain": "Mostrá interés en la empresa.",
+          "id": "en-10-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "think",
+            "I",
+            "am",
+            "a",
+            "good",
+            "fit",
+            "to",
+            "this",
+            "position"
+          ],
+          "wrong": 7,
+          "fix": "for",
+          "explain": "a good fit for.",
+          "id": "en-10-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Gracias por recibirme",
+          "answer": "Thank you for having me",
+          "extra": [
+            "receive"
+          ],
+          "explain": "Thank you for having me.",
+          "id": "en-10-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué te dijeron",
+          "say": "We'll let you know by the end of the week.",
+          "options": [
+            "Le avisan al final de la semana",
+            "Empieza al final de la semana",
+            "Le llaman la próxima semana"
+          ],
+          "answer": 0,
+          "explain": "«by the end of the week».",
+          "id": "en-10-6"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada pregunta con una buena respuesta",
+          "pairs": [
+            [
+              "Tell me about yourself.",
+              "I'm a tourism professional…"
+            ],
+            [
+              "What's your strength?",
+              "I'm very patient."
+            ],
+            [
+              "Any questions?",
+              "What does a typical day look like?"
+            ],
+            [
+              "When can you start?",
+              "Next Monday."
+            ]
+          ],
+          "id": "en-10-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Espero tener noticias suyas pronto",
+          "answer": "I hope to hear from you soon",
+          "extra": [
+            "hearing"
+          ],
+          "explain": "hope + to + verbo.",
+          "id": "en-10-8"
+        }
+      ]
+    }
+  ],
+  "boss": {
+    "title": "Jefe final: la entrevista de trabajo",
+    "character": "Ms. Carter, gerente del Ocean Grand Hotel",
+    "intro": "Es el día de la entrevista para recepcionista en el Ocean Grand Hotel. Ms. Carter es amable pero exigente. ¡Vos podés!",
+    "turns": [
+      {
+        "say": "Nice to meet you. Tell me about yourself.",
+        "options": [
+          "I'm a tourism professional from Costa Rica. I've been working with tourists for eight years.",
+          "I'm a tourism professional from Costa Rica. I'm working with tourists since eight years.",
+          "I am tourism person. I have been work with tourists for eight years."
+        ],
+        "answer": 0,
+        "explain": "have been + -ing + for."
+      },
+      {
+        "say": "Have you ever worked at a hotel front desk?",
+        "options": [
+          "Yes, I have. I worked at a hotel in Guanacaste from 2021 to 2024.",
+          "Yes, I did. I have worked at a hotel in Guanacaste from 2021 to 2024.",
+          "Yes, I have. I have work at a hotel in 2021."
+        ],
+        "answer": 0,
+        "explain": "Experiencia en perfect; fechas en pasado."
+      },
+      {
+        "say": "Tell me about a difficult situation you solved.",
+        "options": [
+          "A guest had booked the wrong dates, so I found him another room and he left happy.",
+          "A guest has booked the wrong dates, so I find him another room.",
+          "A guest had book the wrong dates, so I found him room."
+        ],
+        "answer": 0,
+        "explain": "Past perfect + pasado simple."
+      },
+      {
+        "say": "What would you do if a guest were very angry?",
+        "options": [
+          "If a guest were angry, I would listen first and then offer a solution.",
+          "If a guest would be angry, I will listen first and offer a solution.",
+          "If a guest is angry, I would listened first."
+        ],
+        "answer": 0,
+        "explain": "Second conditional: were + would."
+      },
+      {
+        "say": "Do you have any questions for me?",
+        "options": [
+          "Yes. Could you tell me what a typical day looks like?",
+          "Yes. Could you tell me what does a typical day look like?",
+          "Yes. How is typical day? Tell me."
+        ],
+        "answer": 0,
+        "explain": "Indirecta: what a typical day looks like."
+      },
+      {
+        "say": "Thank you. We'll let you know next week.",
+        "options": [
+          "Thank you for your time. I look forward to hearing from you.",
+          "Thank you for your time. I look forward to hear from you.",
+          "Thanks for the time. I wait to hear you."
+        ],
+        "answer": 0,
+        "explain": "look forward to + -ing."
+      }
+    ],
+    "id": "en-boss"
+  },
+  "stamp": {
+    "name": "JOB",
+    "label": "Trabajo",
+    "zeidy": "¡Te dieron el trabajo! Una entrevista completa en inglés. Estoy muy orgullosa de vos. Very good!"
+  }
+}

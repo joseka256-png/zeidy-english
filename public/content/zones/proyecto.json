@@ -1,0 +1,1223 @@
+{
+  "id": "proyecto",
+  "name": "El proyecto",
+  "place": "Sala de juntas del Ocean Grand Hotel",
+  "level": "B1",
+  "intro": "¡Tu jefa confía en vos! Vas a liderar tu primer proyecto: proponer, opinar, reportar avances y presentarlo a la dirección.",
+  "lessons": [
+    {
+      "id": "pr-1",
+      "title": "Proponer ideas",
+      "goal": "Proponer ideas en una reunión",
+      "teach": {
+        "zeidy": "Tu jefa te pide liderar un proyecto: un programa de tours para los huéspedes del hotel. Primero, a proponer ideas. «Come up with» es inventar o proponer una idea.",
+        "points": [
+          "I've come up with an idea for the guests.",
+          "What if we offered day trips to the Everglades?",
+          "How about partnering with local tour companies?",
+          "I suggest that we start with a small pilot."
+        ],
+        "vocab": [
+          [
+            "come up with",
+            "proponer / inventar"
+          ],
+          [
+            "What if we…?",
+            "¿Y si…?"
+          ],
+          [
+            "How about + -ing?",
+            "¿Qué tal si…?"
+          ],
+          [
+            "suggest",
+            "sugerir"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: I've come up ___ a new idea.",
+          "options": [
+            "with",
+            "to",
+            "for"
+          ],
+          "answer": 0,
+          "explain": "come up with.",
+          "id": "pr-1-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: How about ___ a survey?",
+          "options": [
+            "doing",
+            "do",
+            "to do"
+          ],
+          "answer": 0,
+          "explain": "How about + -ing.",
+          "id": "pr-1-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: What if we ___ free shuttles?",
+          "options": [
+            "offered",
+            "offer to",
+            "will offer"
+          ],
+          "answer": 0,
+          "explain": "What if we + pasado (hipótesis).",
+          "id": "pr-1-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "suggest",
+            "that",
+            "we",
+            "starting",
+            "with",
+            "a",
+            "pilot"
+          ],
+          "wrong": 4,
+          "fix": "start",
+          "explain": "suggest that we + verbo base: start.",
+          "id": "pr-1-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Se me ocurrió una idea",
+          "answer": "I've come up with an idea",
+          "extra": [
+            "for"
+          ],
+          "explain": "come up with.",
+          "id": "pr-1-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí la idea",
+          "say": "What if we partnered with a local kayak company?",
+          "options": [
+            "Propone asociarse con una empresa de kayak",
+            "Propone comprar kayaks",
+            "Pregunta si hay kayaks"
+          ],
+          "answer": 0,
+          "explain": "«partnered with a local kayak company».",
+          "id": "pr-1-6"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase con su significado",
+          "pairs": [
+            [
+              "come up with",
+              "proponer"
+            ],
+            [
+              "What if…?",
+              "¿Y si…?"
+            ],
+            [
+              "pilot",
+              "prueba piloto"
+            ],
+            [
+              "partner with",
+              "asociarse con"
+            ]
+          ],
+          "id": "pr-1-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Sugiero que empecemos con una prueba",
+          "answer": "I suggest that we start with a pilot",
+          "extra": [
+            "to"
+          ],
+          "explain": "suggest that + frase.",
+          "id": "pr-1-8"
+        }
+      ]
+    },
+    {
+      "id": "pr-2",
+      "title": "Dar y justificar opiniones",
+      "goal": "Defender tu opinión con razones",
+      "teach": {
+        "zeidy": "No basta con decir «I think». Hay que justificar: because, since, that's why, for example. Y para estar en desacuerdo con respeto: «I see your point, but…».",
+        "points": [
+          "I believe this is the best option because it's cheaper.",
+          "Since most guests are families, we should offer kids' tours.",
+          "I see your point, but I'm not sure it will work.",
+          "That's why I think we should wait."
+        ],
+        "vocab": [
+          [
+            "I see your point",
+            "Entiendo su punto"
+          ],
+          [
+            "since",
+            "ya que"
+          ],
+          [
+            "That's why…",
+            "Por eso…"
+          ],
+          [
+            "I'm not sure…",
+            "No estoy seguro…"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "¿Cómo no estás de acuerdo con respeto?",
+          "options": [
+            "I see your point, but I'm not sure it will work.",
+            "You are wrong.",
+            "No. Bad idea."
+          ],
+          "answer": 0,
+          "explain": "Reconocer + pero.",
+          "id": "pr-2-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: ___ most guests are families, we need kids' activities.",
+          "options": [
+            "Since",
+            "Although",
+            "Unless"
+          ],
+          "answer": 0,
+          "explain": "since = ya que.",
+          "id": "pr-2-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: It's cheaper. That's ___ I prefer it.",
+          "options": [
+            "why",
+            "because",
+            "so"
+          ],
+          "answer": 0,
+          "explain": "That's why = por eso.",
+          "id": "pr-2-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "agrees",
+            "with",
+            "you"
+          ],
+          "wrong": 1,
+          "fix": "agree",
+          "explain": "I → agree (y nunca «I am agree»).",
+          "id": "pr-2-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Por eso creo que deberíamos esperar",
+          "answer": "That's why I think we should wait",
+          "extra": [
+            "because"
+          ],
+          "explain": "That's why…",
+          "id": "pr-2-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí su opinión",
+          "say": "I'm in favor of the boat tour, since it's the most popular option.",
+          "options": [
+            "Está a favor del tour en bote",
+            "Está en contra del tour en bote",
+            "No tiene opinión"
+          ],
+          "answer": 0,
+          "explain": "«I'm in favor of…».",
+          "id": "pr-2-6"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase con su significado",
+          "pairs": [
+            [
+              "I agree",
+              "estoy de acuerdo"
+            ],
+            [
+              "I disagree",
+              "no estoy de acuerdo"
+            ],
+            [
+              "in favor of",
+              "a favor de"
+            ],
+            [
+              "against",
+              "en contra de"
+            ]
+          ],
+          "id": "pr-2-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Estoy de acuerdo con usted",
+          "answer": "I agree with you",
+          "extra": [
+            "am"
+          ],
+          "explain": "agree sin «am».",
+          "id": "pr-2-8"
+        }
+      ]
+    },
+    {
+      "id": "pr-3",
+      "title": "Problemas y soluciones",
+      "goal": "Hablar de problemas y proponer mejoras",
+      "teach": {
+        "zeidy": "Todo proyecto tiene problemas. Vocabulario clave: issue, solution, improvement, solve, improve. Y estructuras para proponer soluciones.",
+        "points": [
+          "One issue is that guests don't know about the tours.",
+          "A possible solution would be to put flyers in the rooms.",
+          "This will improve guest satisfaction.",
+          "The problem is caused by a lack of information."
+        ],
+        "vocab": [
+          [
+            "issue",
+            "problema / tema"
+          ],
+          [
+            "solution",
+            "solución"
+          ],
+          [
+            "improvement",
+            "mejora"
+          ],
+          [
+            "lack of",
+            "falta de"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "issue",
+              "problema"
+            ],
+            [
+              "solution",
+              "solución"
+            ],
+            [
+              "improvement",
+              "mejora"
+            ],
+            [
+              "lack of",
+              "falta de"
+            ]
+          ],
+          "id": "pr-3-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: A possible solution would be ___ flyers.",
+          "options": [
+            "to print",
+            "print",
+            "printing to"
+          ],
+          "answer": 0,
+          "explain": "would be + to + verbo.",
+          "id": "pr-3-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: This change will ___ the experience.",
+          "options": [
+            "improve",
+            "improvement",
+            "improving"
+          ],
+          "answer": 0,
+          "explain": "Verbo → improve.",
+          "id": "pr-3-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: There's a lack ___ information.",
+          "options": [
+            "of",
+            "in",
+            "for"
+          ],
+          "answer": 0,
+          "explain": "lack of.",
+          "id": "pr-3-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "We",
+            "need",
+            "to",
+            "solution",
+            "this",
+            "problem"
+          ],
+          "wrong": 3,
+          "fix": "solve",
+          "explain": "Verbo → solve; «solution» es el sustantivo.",
+          "id": "pr-3-5"
+        },
+        {
+          "type": "build",
+          "prompt": "Un problema es que los huéspedes no saben de los tours",
+          "answer": "One issue is that guests don't know about the tours",
+          "extra": [
+            "doesn't"
+          ],
+          "explain": "Guests → don't.",
+          "id": "pr-3-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí el problema",
+          "say": "The main issue is the price, so we need a cheaper option.",
+          "options": [
+            "El problema es el precio",
+            "El problema es el horario",
+            "El problema es el transporte"
+          ],
+          "answer": 0,
+          "explain": "«The main issue is the price».",
+          "id": "pr-3-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Eso mejorará la satisfacción de los huéspedes",
+          "answer": "That will improve guest satisfaction",
+          "extra": [
+            "improvement"
+          ],
+          "explain": "will + improve.",
+          "id": "pr-3-8"
+        }
+      ]
+    },
+    {
+      "id": "pr-4",
+      "title": "Voz pasiva en pasado",
+      "goal": "Reportar lo que se hizo en el proyecto",
+      "teach": {
+        "zeidy": "Al reportar avances se usa mucho la pasiva en pasado: «The survey was sent to 200 guests». Lo importante es la acción y el resultado.",
+        "points": [
+          "The survey was sent to two hundred guests.",
+          "Three companies were contacted last week.",
+          "The budget was approved by the manager.",
+          "Many ideas were suggested by the team."
+        ],
+        "vocab": [
+          [
+            "was approved",
+            "fue aprobado"
+          ],
+          [
+            "were contacted",
+            "fueron contactadas"
+          ],
+          [
+            "survey",
+            "encuesta"
+          ],
+          [
+            "budget",
+            "presupuesto"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: The budget ___ approved yesterday.",
+          "options": [
+            "was",
+            "were",
+            "is been"
+          ],
+          "answer": 0,
+          "explain": "Singular pasado → was approved.",
+          "id": "pr-4-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Ten companies were ___.",
+          "options": [
+            "contacted",
+            "contact",
+            "contacting"
+          ],
+          "answer": 0,
+          "explain": "Pasiva → participio.",
+          "id": "pr-4-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: The flyers were designed ___ the marketing team.",
+          "options": [
+            "by",
+            "for",
+            "from"
+          ],
+          "answer": 0,
+          "explain": "Quién lo hizo → by.",
+          "id": "pr-4-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "The",
+            "results",
+            "was",
+            "presented",
+            "on",
+            "Monday"
+          ],
+          "wrong": 2,
+          "fix": "were",
+          "explain": "Plural → were.",
+          "id": "pr-4-4"
+        },
+        {
+          "type": "build",
+          "prompt": "La encuesta fue enviada a doscientos huéspedes",
+          "answer": "The survey was sent to two hundred guests",
+          "extra": [
+            "were"
+          ],
+          "explain": "Singular → was sent.",
+          "id": "pr-4-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí el resultado",
+          "say": "All the tours were booked in the first week.",
+          "options": [
+            "Todos los tours se reservaron la primera semana",
+            "Ningún tour se reservó",
+            "Los tours se cancelaron la primera semana"
+          ],
+          "answer": 0,
+          "explain": "«were booked in the first week».",
+          "id": "pr-4-6"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada verbo con su pasiva en pasado",
+          "pairs": [
+            [
+              "approve",
+              "was approved"
+            ],
+            [
+              "choose",
+              "was chosen"
+            ],
+            [
+              "make",
+              "was made"
+            ],
+            [
+              "give",
+              "was given"
+            ]
+          ],
+          "id": "pr-4-7"
+        },
+        {
+          "type": "build",
+          "prompt": "El presupuesto fue aprobado por la gerente",
+          "answer": "The budget was approved by the manager",
+          "extra": [
+            "from"
+          ],
+          "explain": "Agente → by.",
+          "id": "pr-4-8"
+        }
+      ]
+    },
+    {
+      "id": "pr-5",
+      "title": "Contar lo que se dijo en la reunión",
+      "goal": "Resumir una reunión con reported speech",
+      "teach": {
+        "zeidy": "Tu jefa no pudo ir a la reunión. Le contás lo que dijo cada uno con reported speech, y para preguntas: «She asked if…», «He asked when…».",
+        "points": [
+          "Carlos said that the budget was too small.",
+          "Brenda told us she would contact the companies.",
+          "The manager asked if we could start in March.",
+          "They asked when the pilot would end."
+        ],
+        "vocab": [
+          [
+            "said that…",
+            "dijo que…"
+          ],
+          [
+            "asked if…",
+            "preguntó si…"
+          ],
+          [
+            "told us…",
+            "nos dijo…"
+          ],
+          [
+            "agreed to…",
+            "aceptó…"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "«We can start in March.» → She said they ___ start in March.",
+          "options": [
+            "could",
+            "can",
+            "will"
+          ],
+          "answer": 0,
+          "explain": "can → could.",
+          "id": "pr-5-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "«Is the budget ready?» → He asked ___ the budget was ready.",
+          "options": [
+            "if",
+            "that",
+            "what"
+          ],
+          "answer": 0,
+          "explain": "Pregunta sí/no → asked if.",
+          "id": "pr-5-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "«When will it end?» → They asked when it ___ end.",
+          "options": [
+            "would",
+            "will",
+            "did"
+          ],
+          "answer": 0,
+          "explain": "will → would; orden normal.",
+          "id": "pr-5-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "She",
+            "asked",
+            "me",
+            "if",
+            "was",
+            "I",
+            "ready"
+          ],
+          "wrong": 4,
+          "fix": "I was",
+          "explain": "Orden normal: if I was ready.",
+          "id": "pr-5-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Carlos dijo que el presupuesto era muy pequeño",
+          "answer": "Carlos said that the budget was too small",
+          "extra": [
+            "is"
+          ],
+          "explain": "is → was.",
+          "id": "pr-5-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué dijo Brenda",
+          "say": "Brenda said she would call the kayak company tomorrow.",
+          "options": [
+            "Brenda llamará a la empresa de kayak",
+            "Brenda ya llamó a la empresa de kayak",
+            "Brenda no va a llamar"
+          ],
+          "answer": 0,
+          "explain": "«said she would call».",
+          "id": "pr-5-6"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase directa con su forma reportada",
+          "pairs": [
+            [
+              "I will help",
+              "she would help"
+            ],
+            [
+              "I can come",
+              "he could come"
+            ],
+            [
+              "We are late",
+              "they were late"
+            ],
+            [
+              "Is it ready?",
+              "asked if it was ready"
+            ]
+          ],
+          "id": "pr-5-7"
+        },
+        {
+          "type": "build",
+          "prompt": "La gerente preguntó si podíamos empezar en marzo",
+          "answer": "The manager asked if we could start in March",
+          "extra": [
+            "can"
+          ],
+          "explain": "asked if + could.",
+          "id": "pr-5-8"
+        }
+      ]
+    },
+    {
+      "id": "pr-6",
+      "title": "Plazos y seguimiento",
+      "goal": "Organizar plazos y dar seguimiento",
+      "teach": {
+        "zeidy": "Un proyecto vive de los plazos. Phrasal verbs: keep up with (estar al día), go through (revisar), fall behind (atrasarse), follow up (dar seguimiento).",
+        "points": [
+          "We need to keep up with the schedule.",
+          "Let's go through the plan step by step.",
+          "We've fallen behind by two days.",
+          "I'll follow up with the supplier on Monday."
+        ],
+        "vocab": [
+          [
+            "deadline",
+            "fecha límite"
+          ],
+          [
+            "keep up with",
+            "estar al día con"
+          ],
+          [
+            "go through",
+            "revisar"
+          ],
+          [
+            "fall behind",
+            "atrasarse"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada phrasal verb con su significado",
+          "pairs": [
+            [
+              "keep up with",
+              "estar al día"
+            ],
+            [
+              "go through",
+              "revisar"
+            ],
+            [
+              "fall behind",
+              "atrasarse"
+            ],
+            [
+              "follow up",
+              "dar seguimiento"
+            ]
+          ],
+          "id": "pr-6-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Let's go ___ the budget together.",
+          "options": [
+            "through",
+            "over to",
+            "by"
+          ],
+          "answer": 0,
+          "explain": "go through = revisar.",
+          "id": "pr-6-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: We've fallen ___ schedule.",
+          "options": [
+            "behind",
+            "back of",
+            "after"
+          ],
+          "answer": 0,
+          "explain": "fall behind schedule.",
+          "id": "pr-6-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: The deadline is ___ Friday.",
+          "options": [
+            "on",
+            "in",
+            "at"
+          ],
+          "answer": 0,
+          "explain": "Día → on.",
+          "id": "pr-6-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "will",
+            "follow",
+            "up",
+            "the",
+            "supplier",
+            "on",
+            "Monday"
+          ],
+          "wrong": 3,
+          "fix": "up with",
+          "explain": "follow up with someone.",
+          "id": "pr-6-5"
+        },
+        {
+          "type": "build",
+          "prompt": "Tenemos que estar al día con el cronograma",
+          "answer": "We need to keep up with the schedule",
+          "extra": [
+            "on"
+          ],
+          "explain": "keep up with.",
+          "id": "pr-6-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí la decisión",
+          "say": "We're two days behind, so we need to move the deadline to the twentieth.",
+          "options": [
+            "Mover la fecha límite al 20",
+            "Mover la fecha límite al 2",
+            "Terminar antes del 20"
+          ],
+          "answer": 0,
+          "explain": "«move the deadline to the twentieth».",
+          "id": "pr-6-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Cuál es la fecha límite?",
+          "answer": "What is the deadline?",
+          "extra": [
+            "date",
+            "limit"
+          ],
+          "explain": "Fecha límite → deadline.",
+          "id": "pr-6-8"
+        }
+      ]
+    },
+    {
+      "id": "pr-7",
+      "title": "Presentación corta del proyecto",
+      "goal": "Presentar un proyecto con estructura",
+      "teach": {
+        "zeidy": "Una presentación clara tiene partes: introducción, problema, propuesta, resultados y próximos pasos. Y frases para pasar de una a otra.",
+        "points": [
+          "Today I'd like to talk about our guest tour program.",
+          "First, I'll explain the problem. Then, I'll show you our results.",
+          "Let's move on to the budget.",
+          "To conclude, I recommend expanding the program."
+        ],
+        "vocab": [
+          [
+            "I'd like to talk about…",
+            "Me gustaría hablar de…"
+          ],
+          [
+            "move on to",
+            "pasar a"
+          ],
+          [
+            "To conclude",
+            "Para concluir"
+          ],
+          [
+            "next steps",
+            "próximos pasos"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "¿Cómo empezás la presentación?",
+          "options": [
+            "Today I'd like to talk about our new tour program.",
+            "Hello, this is the presentation, look.",
+            "I talk today about program."
+          ],
+          "answer": 0,
+          "explain": "Today I'd like to talk about…",
+          "id": "pr-7-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo pasás al siguiente tema?",
+          "options": [
+            "Let's move on to the results.",
+            "Let's move to on the results.",
+            "Now results."
+          ],
+          "answer": 0,
+          "explain": "move on to.",
+          "id": "pr-7-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo cerrás?",
+          "options": [
+            "To conclude, I recommend expanding the program.",
+            "To conclude, I recommend to expand the program.",
+            "Finish. Expand program."
+          ],
+          "answer": 0,
+          "explain": "recommend + -ing.",
+          "id": "pr-7-3"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada parte con su frase",
+          "pairs": [
+            [
+              "Introduction",
+              "Today I'd like to talk about…"
+            ],
+            [
+              "Transition",
+              "Let's move on to…"
+            ],
+            [
+              "Conclusion",
+              "To conclude,…"
+            ],
+            [
+              "Questions",
+              "Are there any questions?"
+            ]
+          ],
+          "id": "pr-7-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "As",
+            "you",
+            "can",
+            "see",
+            "in",
+            "this",
+            "graphic,",
+            "sales",
+            "growed"
+          ],
+          "wrong": 8,
+          "fix": "grew",
+          "explain": "Pasado de grow → grew.",
+          "id": "pr-7-5"
+        },
+        {
+          "type": "build",
+          "prompt": "Pasemos al presupuesto",
+          "answer": "Let's move on to the budget",
+          "extra": [
+            "for"
+          ],
+          "explain": "move on to.",
+          "id": "pr-7-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí el resultado",
+          "say": "As you can see, ninety percent of guests were satisfied.",
+          "options": [
+            "El 90% quedó satisfecho",
+            "El 19% quedó satisfecho",
+            "El 90% se quejó"
+          ],
+          "answer": 0,
+          "explain": "«ninety percent… satisfied».",
+          "id": "pr-7-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Hay alguna pregunta?",
+          "answer": "Are there any questions?",
+          "extra": [
+            "some"
+          ],
+          "explain": "Pregunta → any.",
+          "id": "pr-7-8"
+        }
+      ]
+    },
+    {
+      "id": "pr-8",
+      "title": "Cerrar: carry out, give up, turn down",
+      "goal": "Cerrar un proyecto y decidir qué sigue",
+      "teach": {
+        "zeidy": "Al final se decide: qué se llevó a cabo, qué se descarta y qué se rechaza. «Carry out» (llevar a cabo), «give up» (rendirse/dejar), «turn down» (rechazar).",
+        "points": [
+          "We carried out the pilot in March.",
+          "We turned down two offers because they were too expensive.",
+          "We didn't give up when the first tour failed.",
+          "Next, we'll take over the program from the sales team."
+        ],
+        "vocab": [
+          [
+            "carry out",
+            "llevar a cabo"
+          ],
+          [
+            "turn down",
+            "rechazar"
+          ],
+          [
+            "give up",
+            "rendirse / dejar"
+          ],
+          [
+            "take over",
+            "hacerse cargo"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada phrasal verb con su significado",
+          "pairs": [
+            [
+              "carry out",
+              "llevar a cabo"
+            ],
+            [
+              "turn down",
+              "rechazar"
+            ],
+            [
+              "give up",
+              "rendirse"
+            ],
+            [
+              "take over",
+              "hacerse cargo"
+            ]
+          ],
+          "id": "pr-8-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: We ___ out the survey in April.",
+          "options": [
+            "carried",
+            "made",
+            "did"
+          ],
+          "answer": 0,
+          "explain": "carry out.",
+          "id": "pr-8-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: The manager turned ___ the offer.",
+          "options": [
+            "down",
+            "off",
+            "out"
+          ],
+          "answer": 0,
+          "explain": "Rechazar → turn down.",
+          "id": "pr-8-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Don't give ___! You're almost there.",
+          "options": [
+            "up",
+            "in to",
+            "down"
+          ],
+          "answer": 0,
+          "explain": "give up = rendirse.",
+          "id": "pr-8-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "We",
+            "didn't",
+            "gave",
+            "up"
+          ],
+          "wrong": 2,
+          "fix": "give",
+          "explain": "didn't + verbo base.",
+          "id": "pr-8-5"
+        },
+        {
+          "type": "build",
+          "prompt": "Llevamos a cabo el piloto en marzo",
+          "answer": "We carried out the pilot in March",
+          "extra": [
+            "made"
+          ],
+          "explain": "carry out → carried out.",
+          "id": "pr-8-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué significa",
+          "say": "Starting next month, I'll take over the program.",
+          "options": [
+            "Se hará cargo del programa",
+            "Cancelará el programa",
+            "Dejará el programa"
+          ],
+          "answer": 0,
+          "explain": "take over = hacerse cargo.",
+          "id": "pr-8-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Rechazamos la oferta porque era muy cara",
+          "answer": "We turned down the offer because it was too expensive",
+          "extra": [
+            "off"
+          ],
+          "explain": "turn down.",
+          "id": "pr-8-8"
+        }
+      ]
+    }
+  ],
+  "boss": {
+    "title": "Jefe final: presentar el proyecto a la jefa",
+    "character": "Ms. Carter, gerente general",
+    "intro": "Llegó el día: presentás el programa de tours a Ms. Carter y al equipo de dirección. Es el cierre del Acto 2.",
+    "turns": [
+      {
+        "say": "Good morning. What are you going to present today?",
+        "options": [
+          "Today I'd like to talk about our new guest tour program. First, I'll explain the problem.",
+          "Today I'd like talk about our new guest tour program. First, I explain the problem.",
+          "Today I like to talking about program. First problem."
+        ],
+        "answer": 0,
+        "explain": "I'd like to + verbo; I'll explain."
+      },
+      {
+        "say": "And what was the problem?",
+        "options": [
+          "One issue was that guests didn't know about local tours, so we came up with a program.",
+          "One issue were that guests don't know about local tours, so we came up to a program.",
+          "Issue was guests not know tours, so we come with program."
+        ],
+        "answer": 0,
+        "explain": "was; didn't know; came up with."
+      },
+      {
+        "say": "What has been done so far?",
+        "options": [
+          "A survey was sent to 300 guests, and three tour companies were contacted.",
+          "A survey were sent to 300 guests, and three tour companies was contacted.",
+          "A survey sent to 300 guests and companies contacted were."
+        ],
+        "answer": 0,
+        "explain": "Pasiva en pasado: was / were + participio."
+      },
+      {
+        "say": "What did the sales team say about it?",
+        "options": [
+          "They said that they would support the program, but they asked if the price could be lower.",
+          "They said that they will support the program, but they asked if could the price be lower.",
+          "They told that they support program and asked the price lower."
+        ],
+        "answer": 0,
+        "explain": "Reported speech: would; asked if + orden normal."
+      },
+      {
+        "say": "If we approved it, when could you start?",
+        "options": [
+          "If you approved it, we could carry out the first tours next month.",
+          "If you will approve it, we could carry on the first tours next month.",
+          "If you approve, we can carried out tours next month."
+        ],
+        "answer": 0,
+        "explain": "Second conditional; carry out."
+      },
+      {
+        "say": "Excellent work. I'd like you to take over the whole program.",
+        "options": [
+          "Thank you so much! I won't give up until it's a success.",
+          "Thank you so much! I won't give up until it will be a success.",
+          "Thanks! I don't give up until is success."
+        ],
+        "answer": 0,
+        "explain": "Después de until → presente: until it's."
+      }
+    ],
+    "id": "pr-boss"
+  },
+  "stamp": {
+    "name": "PRJ",
+    "label": "Proyecto",
+    "zeidy": "¡Terminaste el Acto 2! Llegaste a Miami sin conocer a nadie y ahora liderás un proyecto en inglés. Doña Zeidy siempre supo que lo ibas a lograr. Very good!"
+  }
+}

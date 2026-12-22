@@ -225,7 +225,8 @@
           "prompt": "Le mando a alguien enseguida",
           "answer": "I'll send someone right away",
           "extra": [
-            "will to"
+            "will",
+            "to"
           ],
           "explain": "Promesa → I'll + verbo.",
           "id": "gu-2-4"
@@ -426,7 +427,8 @@
           "prompt": "Si llueve, nos quedaremos en el hotel",
           "answer": "If it rains, we'll stay at the hotel",
           "extra": [
-            "will rain"
+            "will",
+            "rain"
           ],
           "explain": "If + presente, will + verbo.",
           "id": "gu-3-8"
@@ -710,7 +712,8 @@
           "prompt": "¿Qué pasó anoche?",
           "answer": "What happened last night?",
           "extra": [
-            "did happen"
+            "did",
+            "happen"
           ],
           "explain": "Pregunta de sujeto: What happened?",
           "id": "gu-5-8"

@@ -162,7 +162,7 @@ def main():
             assert 'Repaso completado' in pg.inner_text('.result')
             boxes = pg.evaluate("Object.values(JSON.parse(localStorage.getItem('zeidy-english-v1')).review).map(r => r.box)")
             print(f'Repaso: {steps} ejercicios · {due_before} agendados · cajas después: {boxes}')
-            assert all(b >= 2 for b in boxes), 'Los acertados deben subir de caja'
+            assert sum(b >= 2 for b in boxes) == min(10, due_before), 'Los repasados (máximo 10 por día) deben subir de caja'
             pg.click('text=Volver al mapa')
             pg.wait_for_selector('text=Repaso de hoy completado')
             # Encuesta del piloto

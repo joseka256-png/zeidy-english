@@ -1,0 +1,1504 @@
+{
+  "id": "primer-dia",
+  "name": "Primer día",
+  "place": "Oficinas del Ocean Grand Hotel",
+  "level": "B1",
+  "intro": "¡Conseguiste el trabajo! Ahora vas a la oficina: equipo nuevo, reuniones, correos y tu primer cliente. Todo en inglés.",
+  "lessons": [
+    {
+      "id": "pd-1",
+      "title": "Presentarse al equipo",
+      "goal": "Presentarte en tu nuevo trabajo",
+      "teach": {
+        "zeidy": "¡Primer día en el Ocean Grand Hotel! Toca presentarse: nombre, puesto, de dónde venís y algo personal, corto y simpático.",
+        "points": [
+          "Hi everyone, I'm José. I'm the new front desk agent.",
+          "I'm originally from Costa Rica. I've just moved to Miami.",
+          "I'm really looking forward to working with you.",
+          "Nice to meet you! · Welcome aboard!"
+        ],
+        "vocab": [
+          [
+            "front desk agent",
+            "recepcionista"
+          ],
+          [
+            "originally from",
+            "originario de"
+          ],
+          [
+            "Welcome aboard!",
+            "¡Bienvenido al equipo!"
+          ],
+          [
+            "coworker",
+            "compañero de trabajo"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "¿Cómo te presentás al equipo?",
+          "options": [
+            "Hi everyone, I'm José, the new front desk agent.",
+            "Hello all, my name are José, new front desk.",
+            "Hi, I'm new. José."
+          ],
+          "answer": 0,
+          "explain": "Saludo + nombre + puesto.",
+          "id": "pd-1-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I'm looking forward to ___ with you.",
+          "options": [
+            "working",
+            "work",
+            "worked"
+          ],
+          "answer": 0,
+          "explain": "look forward to + -ing.",
+          "id": "pd-1-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Un compañero te dice «Welcome aboard!». ¿Qué significa?",
+          "options": [
+            "¡Bienvenido al equipo!",
+            "¡Súbase al barco!",
+            "¡Buen viaje!"
+          ],
+          "answer": 0,
+          "explain": "Expresión para dar la bienvenida a un nuevo miembro.",
+          "id": "pd-1-3"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada puesto con su significado",
+          "pairs": [
+            [
+              "manager",
+              "gerente"
+            ],
+            [
+              "receptionist",
+              "recepcionista"
+            ],
+            [
+              "housekeeping",
+              "limpieza de habitaciones"
+            ],
+            [
+              "concierge",
+              "conserje"
+            ]
+          ],
+          "id": "pd-1-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "am",
+            "originally",
+            "of",
+            "Costa",
+            "Rica"
+          ],
+          "wrong": 3,
+          "fix": "from",
+          "explain": "originally from.",
+          "id": "pd-1-5"
+        },
+        {
+          "type": "build",
+          "prompt": "Acabo de mudarme a Miami",
+          "answer": "I've just moved to Miami",
+          "extra": [
+            "yet"
+          ],
+          "explain": "Acabo de → I've just…",
+          "id": "pd-1-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué te dijo",
+          "say": "Hi, I'm Brenda. I've been working here for six years. Let me know if you need anything!",
+          "options": [
+            "Brenda lleva seis años trabajando ahí",
+            "Brenda empieza hoy",
+            "Brenda trabajó ahí seis meses"
+          ],
+          "answer": 0,
+          "explain": "«for six years».",
+          "id": "pd-1-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Mucho gusto en conocerlos a todos",
+          "answer": "Nice to meet you all",
+          "extra": [
+            "know"
+          ],
+          "explain": "Nice to meet you all.",
+          "id": "pd-1-8"
+        }
+      ]
+    },
+    {
+      "id": "pd-2",
+      "title": "Instrucciones del jefe",
+      "goal": "Entender y seguir instrucciones",
+      "teach": {
+        "zeidy": "Tu supervisor te da instrucciones rápidas. Se usan imperativos, «make sure» (asegúrese) y secuencias: first, after that, once you've…",
+        "points": [
+          "First, log in to the system. Then, check the arrivals list.",
+          "Make sure you greet every guest by name.",
+          "Once you've finished, let me know.",
+          "Don't give out room numbers out loud."
+        ],
+        "vocab": [
+          [
+            "make sure",
+            "asegurarse"
+          ],
+          [
+            "log in",
+            "iniciar sesión"
+          ],
+          [
+            "once you've…",
+            "una vez que haya…"
+          ],
+          [
+            "arrivals list",
+            "lista de llegadas"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: Make ___ you check the passport.",
+          "options": [
+            "sure",
+            "sure that to",
+            "certain to"
+          ],
+          "answer": 0,
+          "explain": "make sure + frase.",
+          "id": "pd-2-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: First, log ___ to the system.",
+          "options": [
+            "in",
+            "on in",
+            "up"
+          ],
+          "answer": 0,
+          "explain": "Iniciar sesión → log in.",
+          "id": "pd-2-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "«Once you've finished, let me know.» ¿Qué significa?",
+          "options": [
+            "Cuando haya terminado, avíseme.",
+            "Termine una vez y avíseme.",
+            "Avíseme antes de terminar."
+          ],
+          "answer": 0,
+          "explain": "once = cuando / una vez que.",
+          "id": "pd-2-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Don't",
+            "says",
+            "room",
+            "numbers",
+            "out",
+            "loud"
+          ],
+          "wrong": 1,
+          "fix": "say",
+          "explain": "Imperativo negativo: Don't + verbo base.",
+          "id": "pd-2-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Asegúrese de saludar a cada huésped",
+          "answer": "Make sure you greet every guest",
+          "extra": [
+            "to"
+          ],
+          "explain": "make sure + you + verbo.",
+          "id": "pd-2-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí la instrucción",
+          "say": "After that, print the key cards and put them in the envelopes.",
+          "options": [
+            "Imprimir las tarjetas y ponerlas en los sobres",
+            "Imprimir la lista y dársela al gerente",
+            "Guardar las tarjetas en la caja fuerte"
+          ],
+          "answer": 0,
+          "explain": "«print the key cards… envelopes».",
+          "id": "pd-2-6"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "log in",
+              "iniciar sesión"
+            ],
+            [
+              "log out",
+              "cerrar sesión"
+            ],
+            [
+              "print",
+              "imprimir"
+            ],
+            [
+              "envelope",
+              "sobre"
+            ]
+          ],
+          "id": "pd-2-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Avíseme cuando termine",
+          "answer": "Let me know when you finish",
+          "extra": [
+            "will"
+          ],
+          "explain": "Después de when → presente.",
+          "id": "pd-2-8"
+        }
+      ]
+    },
+    {
+      "id": "pd-3",
+      "title": "Reuniones: los puntos principales",
+      "goal": "Entender lo importante de una reunión",
+      "teach": {
+        "zeidy": "En la primera reunión del equipo hablan rápido. El truco es escuchar las palabras que anuncian lo importante: «The main point is…», «The key thing is…», «To sum up…».",
+        "points": [
+          "The main point is that occupancy will be 95% next week.",
+          "The key thing is to check guests in faster.",
+          "To sum up, we need more staff on weekends.",
+          "Action items: who does what by when."
+        ],
+        "vocab": [
+          [
+            "main point",
+            "punto principal"
+          ],
+          [
+            "to sum up",
+            "en resumen"
+          ],
+          [
+            "agenda",
+            "agenda / temas"
+          ],
+          [
+            "action items",
+            "tareas pendientes"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "¿Qué frase anuncia un resumen?",
+          "options": [
+            "To sum up,…",
+            "By the way,…",
+            "For example,…"
+          ],
+          "answer": 0,
+          "explain": "To sum up = en resumen.",
+          "id": "pd-3-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "«The key thing is…» anuncia…",
+          "options": [
+            "lo más importante",
+            "un ejemplo",
+            "una pregunta"
+          ],
+          "answer": 0,
+          "explain": "key = clave.",
+          "id": "pd-3-2"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí el punto principal",
+          "say": "The main point is that we're fully booked this weekend.",
+          "options": [
+            "El hotel está lleno este fin de semana",
+            "Hay pocas reservas este fin de semana",
+            "Cierran el fin de semana"
+          ],
+          "answer": 0,
+          "explain": "«fully booked» → completamente lleno.",
+          "id": "pd-3-3"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "agenda",
+              "temas de la reunión"
+            ],
+            [
+              "to sum up",
+              "en resumen"
+            ],
+            [
+              "deadline",
+              "fecha límite"
+            ],
+            [
+              "action items",
+              "tareas pendientes"
+            ]
+          ],
+          "id": "pd-3-4"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Occupancy ___ be ninety-five percent next week.",
+          "options": [
+            "will",
+            "is going",
+            "would to"
+          ],
+          "answer": 0,
+          "explain": "Predicción con datos → will.",
+          "id": "pd-3-5"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "The",
+            "main",
+            "points",
+            "is",
+            "the",
+            "new",
+            "schedule"
+          ],
+          "wrong": 2,
+          "fix": "point",
+          "explain": "Singular: The main point is…",
+          "id": "pd-3-6"
+        },
+        {
+          "type": "build",
+          "prompt": "En resumen, necesitamos más personal",
+          "answer": "To sum up, we need more staff",
+          "extra": [
+            "staffs"
+          ],
+          "explain": "«Staff» no lleva -s.",
+          "id": "pd-3-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Cuál es el punto principal?",
+          "answer": "What is the main point?",
+          "extra": [
+            "principal"
+          ],
+          "explain": "main point.",
+          "id": "pd-3-8"
+        }
+      ]
+    },
+    {
+      "id": "pd-4",
+      "title": "Pedir aclaraciones",
+      "goal": "Preguntar cuando no entendés, sin vergüenza",
+      "teach": {
+        "zeidy": "No entender es normal; lo grave es no preguntar. Estas frases te salvan: «Sorry, could you clarify…?», «Do you mean that…?», «Just to confirm…».",
+        "points": [
+          "Sorry, could you clarify what you mean by «comp»?",
+          "Do you mean that I should call the guest?",
+          "Just to confirm, the meeting is at 3, right?",
+          "Could you go over that again, please?"
+        ],
+        "vocab": [
+          [
+            "clarify",
+            "aclarar"
+          ],
+          [
+            "Do you mean…?",
+            "¿Quiere decir…?"
+          ],
+          [
+            "Just to confirm…",
+            "Solo para confirmar…"
+          ],
+          [
+            "go over",
+            "repasar"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "¿Cómo pedís que te repasen algo?",
+          "options": [
+            "Could you go over that again, please?",
+            "Could you go again over that?",
+            "Repeat that, please, again over."
+          ],
+          "answer": 0,
+          "explain": "go over = repasar.",
+          "id": "pd-4-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo confirmás algo?",
+          "options": [
+            "Just to confirm, the shift starts at seven, right?",
+            "Confirm me the shift at seven?",
+            "The shift is at seven, confirm?"
+          ],
+          "answer": 0,
+          "explain": "Just to confirm…, right?",
+          "id": "pd-4-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Do you ___ that I should call the guest?",
+          "options": [
+            "mean",
+            "say",
+            "want say"
+          ],
+          "answer": 0,
+          "explain": "Do you mean…?",
+          "id": "pd-4-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Could",
+            "you",
+            "clarifying",
+            "the",
+            "process?"
+          ],
+          "wrong": 2,
+          "fix": "clarify",
+          "explain": "Después de could → verbo base: clarify.",
+          "id": "pd-4-4"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Me podría aclarar qué significa?",
+          "answer": "Could you clarify what it means?",
+          "extra": [
+            "does"
+          ],
+          "explain": "Indirecta: what it means.",
+          "id": "pd-4-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué significa",
+          "say": "Sorry, I didn't catch that. Could you say it again?",
+          "options": [
+            "No entendió y pide que repitan",
+            "Entendió todo",
+            "Pide que hablen más fuerte"
+          ],
+          "answer": 0,
+          "explain": "«didn't catch that» → no entendí.",
+          "id": "pd-4-6"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase con su significado",
+          "pairs": [
+            [
+              "I didn't catch that",
+              "No lo entendí"
+            ],
+            [
+              "Do you mean…?",
+              "¿Quiere decir…?"
+            ],
+            [
+              "go over",
+              "repasar"
+            ],
+            [
+              "clarify",
+              "aclarar"
+            ]
+          ],
+          "id": "pd-4-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Solo para confirmar, la reunión es a las tres",
+          "answer": "Just to confirm, the meeting is at three",
+          "extra": [
+            "in"
+          ],
+          "explain": "Hora → at.",
+          "id": "pd-4-8"
+        }
+      ]
+    },
+    {
+      "id": "pd-5",
+      "title": "Actualizaciones: already, yet, just",
+      "goal": "Reportar qué hiciste y qué falta",
+      "teach": {
+        "zeidy": "Tu supervisora pregunta cómo vas. Respondé con already, yet y just, y con verbos de trabajo: send, finish, check, update.",
+        "points": [
+          "Have you sent the report yet? → Yes, I've just sent it.",
+          "I've already checked in the VIP guests.",
+          "I haven't updated the system yet, but I'll do it now.",
+          "I'm still working on the arrivals list."
+        ],
+        "vocab": [
+          [
+            "Have you… yet?",
+            "¿Ya…?"
+          ],
+          [
+            "I've just…",
+            "Acabo de…"
+          ],
+          [
+            "still",
+            "todavía (sigo)"
+          ],
+          [
+            "update",
+            "actualizar"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: Have you called the guest ___?",
+          "options": [
+            "yet",
+            "already",
+            "still"
+          ],
+          "answer": 0,
+          "explain": "Pregunta → yet al final.",
+          "id": "pd-5-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I've ___ sent it. Check your inbox.",
+          "options": [
+            "just",
+            "yet",
+            "still"
+          ],
+          "answer": 0,
+          "explain": "Acabo de → just.",
+          "id": "pd-5-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I'm ___ working on it.",
+          "options": [
+            "still",
+            "yet",
+            "already"
+          ],
+          "answer": 0,
+          "explain": "Sigo → still.",
+          "id": "pd-5-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "haven't",
+            "finished",
+            "the",
+            "report",
+            "already"
+          ],
+          "wrong": 5,
+          "fix": "yet",
+          "explain": "Negativa → yet.",
+          "id": "pd-5-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Ya registré a los huéspedes VIP",
+          "answer": "I've already checked in the VIP guests",
+          "extra": [
+            "yet"
+          ],
+          "explain": "already + participio.",
+          "id": "pd-5-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué reportó",
+          "say": "I haven't updated the system yet, but I'll do it right after lunch.",
+          "options": [
+            "Todavía no actualizó el sistema",
+            "Ya actualizó el sistema",
+            "Acaba de actualizar el sistema"
+          ],
+          "answer": 0,
+          "explain": "«haven't… yet» → todavía no.",
+          "id": "pd-5-6"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "just",
+              "acabar de"
+            ],
+            [
+              "already",
+              "ya"
+            ],
+            [
+              "still",
+              "todavía (sigue)"
+            ],
+            [
+              "yet (negativa)",
+              "todavía no"
+            ]
+          ],
+          "id": "pd-5-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Ya envió el correo?",
+          "answer": "Have you sent the email yet?",
+          "extra": [
+            "did"
+          ],
+          "explain": "Have you + participio + yet?",
+          "id": "pd-5-8"
+        }
+      ]
+    },
+    {
+      "id": "pd-6",
+      "title": "Correos profesionales sencillos",
+      "goal": "Escribir correos cortos y claros",
+      "teach": {
+        "zeidy": "En la oficina se escriben correos todo el día. Claros y cortos: un saludo, el motivo, la acción y una despedida.",
+        "points": [
+          "Hi Brenda, · I'm writing to let you know that…",
+          "Please find attached the guest list.",
+          "Could you please confirm by Friday?",
+          "Thanks in advance, · Best,"
+        ],
+        "vocab": [
+          [
+            "I'm writing to…",
+            "Le escribo para…"
+          ],
+          [
+            "attached",
+            "adjunto"
+          ],
+          [
+            "Thanks in advance",
+            "Gracias de antemano"
+          ],
+          [
+            "by Friday",
+            "a más tardar el viernes"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "¿Cómo decís que adjuntás un archivo?",
+          "options": [
+            "Please find attached the schedule.",
+            "Please find the schedule attach.",
+            "I attachment the schedule."
+          ],
+          "answer": 0,
+          "explain": "Please find attached…",
+          "id": "pd-6-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Could you please confirm ___ Friday?",
+          "options": [
+            "by",
+            "until",
+            "in"
+          ],
+          "answer": 0,
+          "explain": "Fecha límite → by.",
+          "id": "pd-6-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I'm writing ___ ask about my schedule.",
+          "options": [
+            "to",
+            "for",
+            "for to"
+          ],
+          "answer": 0,
+          "explain": "I'm writing to + verbo.",
+          "id": "pd-6-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Thanks",
+            "in",
+            "advanced"
+          ],
+          "wrong": 2,
+          "fix": "advance",
+          "explain": "Thanks in advance.",
+          "id": "pd-6-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Le escribo para confirmar la reunión",
+          "answer": "I'm writing to confirm the meeting",
+          "extra": [
+            "for"
+          ],
+          "explain": "I'm writing to + verbo.",
+          "id": "pd-6-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada parte con su ejemplo",
+          "pairs": [
+            [
+              "Greeting",
+              "Hi Brenda,"
+            ],
+            [
+              "Purpose",
+              "I'm writing to…"
+            ],
+            [
+              "Request",
+              "Could you please…?"
+            ],
+            [
+              "Closing",
+              "Best,"
+            ]
+          ],
+          "id": "pd-6-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí la fecha límite",
+          "say": "Please send me the updated list by the end of the day.",
+          "options": [
+            "Para el final del día",
+            "Para mañana en la mañana",
+            "Para el viernes"
+          ],
+          "answer": 0,
+          "explain": "«by the end of the day».",
+          "id": "pd-6-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Gracias de antemano",
+          "answer": "Thanks in advance",
+          "extra": [
+            "before"
+          ],
+          "explain": "Thanks in advance.",
+          "id": "pd-6-8"
+        }
+      ]
+    },
+    {
+      "id": "pd-7",
+      "title": "Small talk y question tags",
+      "goal": "Conversar en los descansos",
+      "teach": {
+        "zeidy": "En la cocina del personal se habla de todo un poco: el clima, el fin de semana, el tráfico. Los question tags te ayudan a sonar natural.",
+        "points": [
+          "It's really hot today, isn't it?",
+          "You went to the beach on Sunday, didn't you?",
+          "How was your weekend? → It was great, thanks. How about yours?",
+          "The traffic was terrible this morning, wasn't it?"
+        ],
+        "vocab": [
+          [
+            "How about you?",
+            "¿Y usted?"
+          ],
+          [
+            "traffic",
+            "tráfico"
+          ],
+          [
+            "break",
+            "descanso"
+          ],
+          [
+            "weekend plans",
+            "planes del fin de semana"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: It's a beautiful day, ___?",
+          "options": [
+            "isn't it",
+            "is it",
+            "doesn't it"
+          ],
+          "answer": 0,
+          "explain": "Positiva con is → isn't it?",
+          "id": "pd-7-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: You went to the game, ___?",
+          "options": [
+            "didn't you",
+            "did you",
+            "weren't you"
+          ],
+          "answer": 0,
+          "explain": "Pasado positivo → didn't you?",
+          "id": "pd-7-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: You haven't met Carlos yet, ___?",
+          "options": [
+            "have you",
+            "haven't you",
+            "did you"
+          ],
+          "answer": 0,
+          "explain": "Negativa → tag positivo.",
+          "id": "pd-7-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "«How was your weekend?»",
+          "options": [
+            "It was great, thanks. How about yours?",
+            "It is great. And you weekend?",
+            "Good weekend I had."
+          ],
+          "answer": 0,
+          "explain": "Responder y devolver la pregunta.",
+          "id": "pd-7-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "The",
+            "traffic",
+            "was",
+            "terrible,",
+            "didn't",
+            "it?"
+          ],
+          "wrong": 4,
+          "fix": "wasn't",
+          "explain": "Con was → wasn't it?",
+          "id": "pd-7-5"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Tiene planes para el fin de semana?",
+          "answer": "Do you have any plans for the weekend?",
+          "extra": [
+            "some"
+          ],
+          "explain": "Pregunta → any.",
+          "id": "pd-7-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué significa",
+          "say": "You're the new guy from Costa Rica, aren't you?",
+          "options": [
+            "Confirma que sos el nuevo de Costa Rica",
+            "Pregunta de dónde sos",
+            "Dice que no sos de Costa Rica"
+          ],
+          "answer": 0,
+          "explain": "Question tag para confirmar.",
+          "id": "pd-7-7"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase con su tag",
+          "pairs": [
+            [
+              "You like coffee,",
+              "don't you?"
+            ],
+            [
+              "She's on break,",
+              "isn't she?"
+            ],
+            [
+              "They didn't call,",
+              "did they?"
+            ],
+            [
+              "We can leave at five,",
+              "can't we?"
+            ]
+          ],
+          "id": "pd-7-8"
+        }
+      ]
+    },
+    {
+      "id": "pd-8",
+      "title": "Resolver un problema con un cliente",
+      "goal": "Atender un problema hasta solucionarlo",
+      "teach": {
+        "zeidy": "Un huésped tiene un problema serio. Usás phrasal verbs de trabajo: deal with (encargarse), work out (resolver), figure out (averiguar), look into (investigar).",
+        "points": [
+          "Don't worry, I'll deal with it personally.",
+          "Let me look into it and get back to you.",
+          "We'll figure out what happened.",
+          "I'm sure we can work it out."
+        ],
+        "vocab": [
+          [
+            "deal with",
+            "encargarse de"
+          ],
+          [
+            "look into",
+            "investigar"
+          ],
+          [
+            "figure out",
+            "averiguar"
+          ],
+          [
+            "get back to you",
+            "volver a contactarlo"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada phrasal verb con su significado",
+          "pairs": [
+            [
+              "deal with",
+              "encargarse de"
+            ],
+            [
+              "look into",
+              "investigar"
+            ],
+            [
+              "figure out",
+              "averiguar"
+            ],
+            [
+              "work out",
+              "resolver"
+            ]
+          ],
+          "id": "pd-8-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Let me look ___ it.",
+          "options": [
+            "into",
+            "after",
+            "for"
+          ],
+          "answer": 0,
+          "explain": "Investigar → look into.",
+          "id": "pd-8-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I'll get back ___ you in ten minutes.",
+          "options": [
+            "to",
+            "for",
+            "at"
+          ],
+          "answer": 0,
+          "explain": "get back to someone.",
+          "id": "pd-8-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: We need to figure ___ what went wrong.",
+          "options": [
+            "out",
+            "in",
+            "up"
+          ],
+          "answer": 0,
+          "explain": "figure out.",
+          "id": "pd-8-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "will",
+            "deal",
+            "about",
+            "it",
+            "personally"
+          ],
+          "wrong": 3,
+          "fix": "with",
+          "explain": "deal with.",
+          "id": "pd-8-5"
+        },
+        {
+          "type": "build",
+          "prompt": "Estoy seguro de que podemos resolverlo",
+          "answer": "I'm sure we can work it out",
+          "extra": [
+            "solve"
+          ],
+          "explain": "work it out.",
+          "id": "pd-8-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué prometió",
+          "say": "I'll look into it and get back to you before noon.",
+          "options": [
+            "Lo investiga y le responde antes del mediodía",
+            "Lo resuelve mañana",
+            "Lo pasa a otro departamento"
+          ],
+          "answer": 0,
+          "explain": "«look into it… before noon».",
+          "id": "pd-8-7"
+        },
+        {
+          "type": "choice",
+          "prompt": "Un huésped se queja de un cobro doble. ¿Qué decís?",
+          "options": [
+            "I'm so sorry. Let me look into the charges right away.",
+            "Not my department. Call the bank.",
+            "Sorry, I can't deal with you."
+          ],
+          "answer": 0,
+          "explain": "Disculpa + acción concreta.",
+          "id": "pd-8-8"
+        }
+      ]
+    },
+    {
+      "id": "pd-9",
+      "title": "Voz pasiva en el trabajo",
+      "goal": "Reportar lo que se hizo sin decir quién",
+      "teach": {
+        "zeidy": "En el trabajo muchas veces importa QUÉ se hizo, no quién: «The report was sent». Pasiva en pasado: was/were + participio; en presente perfect: has/have been + participio.",
+        "points": [
+          "The report was sent yesterday.",
+          "The rooms were cleaned this morning.",
+          "The problem has been fixed.",
+          "Guests are informed by email."
+        ],
+        "vocab": [
+          [
+            "was sent",
+            "fue enviado"
+          ],
+          [
+            "has been fixed",
+            "ha sido arreglado"
+          ],
+          [
+            "were cleaned",
+            "fueron limpiadas"
+          ],
+          [
+            "by",
+            "por (quién)"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: The invoice ___ sent last Friday.",
+          "options": [
+            "was",
+            "were",
+            "has"
+          ],
+          "answer": 0,
+          "explain": "Singular pasado → was sent.",
+          "id": "pd-9-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: All the rooms ___ cleaned.",
+          "options": [
+            "have been",
+            "has been",
+            "was"
+          ],
+          "answer": 0,
+          "explain": "Plural perfect → have been.",
+          "id": "pd-9-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: The AC has been ___.",
+          "options": [
+            "fixed",
+            "fix",
+            "fixing"
+          ],
+          "answer": 0,
+          "explain": "Pasiva → participio.",
+          "id": "pd-9-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "The",
+            "keys",
+            "was",
+            "returned",
+            "this",
+            "morning"
+          ],
+          "wrong": 2,
+          "fix": "were",
+          "explain": "Plural → were returned.",
+          "id": "pd-9-4"
+        },
+        {
+          "type": "build",
+          "prompt": "El problema ha sido arreglado",
+          "answer": "The problem has been fixed",
+          "extra": [
+            "have"
+          ],
+          "explain": "Singular → has been.",
+          "id": "pd-9-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué pasó",
+          "say": "The guest was moved to a suite after the complaint.",
+          "options": [
+            "Al huésped lo pasaron a una suite",
+            "El huésped se fue del hotel",
+            "El huésped pidió una suite"
+          ],
+          "answer": 0,
+          "explain": "«was moved to a suite».",
+          "id": "pd-9-6"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada verbo con su pasiva en pasado",
+          "pairs": [
+            [
+              "send",
+              "was sent"
+            ],
+            [
+              "clean",
+              "was cleaned"
+            ],
+            [
+              "fix",
+              "was fixed"
+            ],
+            [
+              "write",
+              "was written"
+            ]
+          ],
+          "id": "pd-9-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Las habitaciones fueron limpiadas esta mañana",
+          "answer": "The rooms were cleaned this morning",
+          "extra": [
+            "was"
+          ],
+          "explain": "Plural → were.",
+          "id": "pd-9-8"
+        }
+      ]
+    },
+    {
+      "id": "pd-10",
+      "title": "Metas de la semana",
+      "goal": "Hablar de planes y metas en el trabajo",
+      "teach": {
+        "zeidy": "Cierre de la primera semana. Hablás de tus metas, de lo que esperás y de lo que aprendiste. «Look forward to», «aim to» y «by the end of…».",
+        "points": [
+          "My goal is to learn the booking system by Friday.",
+          "I'm looking forward to meeting the sales team.",
+          "I aim to check in guests in under five minutes.",
+          "So far, I've learned a lot. Next week, I'm going to…"
+        ],
+        "vocab": [
+          [
+            "goal",
+            "meta"
+          ],
+          [
+            "aim to",
+            "proponerse"
+          ],
+          [
+            "by the end of",
+            "para el final de"
+          ],
+          [
+            "so far",
+            "hasta ahora"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: My goal is ___ the system by Friday.",
+          "options": [
+            "to learn",
+            "learn",
+            "learning to"
+          ],
+          "answer": 0,
+          "explain": "goal is to + verbo.",
+          "id": "pd-10-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I'm looking forward to ___ the team.",
+          "options": [
+            "meeting",
+            "meet",
+            "met"
+          ],
+          "answer": 0,
+          "explain": "look forward to + -ing.",
+          "id": "pd-10-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: ___ far, I've learned a lot.",
+          "options": [
+            "So",
+            "As",
+            "Too"
+          ],
+          "answer": 0,
+          "explain": "So far = hasta ahora.",
+          "id": "pd-10-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "aim",
+            "finishing",
+            "the",
+            "training",
+            "this",
+            "week"
+          ],
+          "wrong": 2,
+          "fix": "to finish",
+          "explain": "aim to + verbo.",
+          "id": "pd-10-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Para el final del mes quiero ser supervisor",
+          "answer": "By the end of the month I want to be a supervisor",
+          "extra": [
+            "until"
+          ],
+          "explain": "by the end of…",
+          "id": "pd-10-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí el plan",
+          "say": "Next week, I'm going to shadow the night manager.",
+          "options": [
+            "Va a acompañar al gerente de noche",
+            "Va a reemplazar al gerente de noche",
+            "Va a trabajar de noche solo"
+          ],
+          "answer": 0,
+          "explain": "shadow = acompañar para aprender.",
+          "id": "pd-10-6"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase con su significado",
+          "pairs": [
+            [
+              "goal",
+              "meta"
+            ],
+            [
+              "so far",
+              "hasta ahora"
+            ],
+            [
+              "aim to",
+              "proponerse"
+            ],
+            [
+              "shadow someone",
+              "acompañar para aprender"
+            ]
+          ],
+          "id": "pd-10-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Hasta ahora he aprendido mucho",
+          "answer": "So far I've learned a lot",
+          "extra": [
+            "learn"
+          ],
+          "explain": "So far + present perfect.",
+          "id": "pd-10-8"
+        }
+      ]
+    }
+  ],
+  "boss": {
+    "title": "Jefe final: primera reunión con el cliente",
+    "character": "Mr. Hughes, organizador de una conferencia",
+    "intro": "Mr. Hughes quiere hacer una conferencia de 150 personas en el hotel y tu jefa te pide que lo atiendas. ¡Es tu primera reunión con un cliente!",
+    "turns": [
+      {
+        "say": "Hi! You're the new coordinator, aren't you?",
+        "options": [
+          "Yes, I am. Nice to meet you. I'm looking forward to working with you.",
+          "Yes, I'm. Nice to meet you. I'm looking forward to work with you.",
+          "Yes, I do. Nice meet you. I look forward work with you."
+        ],
+        "answer": 0,
+        "explain": "Yes, I am; look forward to + -ing."
+      },
+      {
+        "say": "Have you received my list of requirements yet?",
+        "options": [
+          "Yes, I've already reviewed it. The main point is the room for 150 people.",
+          "Yes, I've reviewed it yet. The main points is the room for 150 people.",
+          "Yes, I already review it. Main point are the room."
+        ],
+        "answer": 0,
+        "explain": "already + participio; the main point is."
+      },
+      {
+        "say": "We need a projector, a microphone and lunch for everyone.",
+        "options": [
+          "Just to confirm, do you mean lunch for all 150 guests?",
+          "Just to confirm, do you say lunch for all 150 guest?",
+          "Confirm me lunch for 150?"
+        ],
+        "answer": 0,
+        "explain": "Aclarar: Just to confirm, do you mean…?"
+      },
+      {
+        "say": "Last year, at another hotel, the sound system failed. Can that happen here?",
+        "options": [
+          "Don't worry. All our equipment has been tested, and I'll deal with any problem personally.",
+          "Don't worry. All our equipment have been test, and I'll deal about any problem.",
+          "Don't worry. All equipment was testing and I deal with problems."
+        ],
+        "answer": 0,
+        "explain": "Pasiva has been tested; deal with."
+      },
+      {
+        "say": "What happens if more people sign up?",
+        "options": [
+          "If more people sign up, we'll move you to the larger ballroom.",
+          "If more people will sign up, we move you to the larger ballroom.",
+          "If more people signed up, we will moved you."
+        ],
+        "answer": 0,
+        "explain": "First conditional."
+      },
+      {
+        "say": "Great. Can you send me the proposal?",
+        "options": [
+          "Of course. I'll send it to you by the end of the day. Please find the prices attached.",
+          "Of course. I send it you until the end of day. Please find the prices attach.",
+          "Sure. I will to send by end of the day."
+        ],
+        "answer": 0,
+        "explain": "I'll send it… by the end of the day; attached."
+      }
+    ],
+    "id": "pd-boss"
+  },
+  "stamp": {
+    "name": "WRK",
+    "label": "Oficina",
+    "zeidy": "¡Tu primera reunión con un cliente salió perfecta! Ya trabajás en inglés todos los días. Very good!"
+  }
+}

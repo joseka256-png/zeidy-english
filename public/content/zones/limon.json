@@ -413,7 +413,7 @@
           "prompt": "¿Qué van a hacer el sábado?",
           "answer": "What are you doing on Saturday?",
           "extra": [
-            "do you"
+            "do"
           ],
           "explain": "Pregunta de plan: What are you doing…?",
           "id": "lm-3-8"
@@ -555,7 +555,8 @@
           "prompt": "¿A qué hora vuelven?",
           "answer": "What time are you coming back?",
           "extra": [
-            "return back"
+            "return",
+            "back"
           ],
           "explain": "«Volver» → come back.",
           "id": "lm-4-8"
@@ -646,7 +647,8 @@
           "prompt": "El calipso es música tradicional de Limón",
           "answer": "Calypso is traditional music from Limón",
           "extra": [
-            "of the"
+            "of",
+            "the"
           ],
           "explain": "«De» un lugar → from.",
           "id": "lm-5-4"
@@ -948,7 +950,7 @@
           "prompt": "Creo que es el mejor lugar del Caribe",
           "answer": "I think it's the best place in the Caribbean",
           "extra": [
-            "of the"
+            "of"
           ],
           "explain": "Superlativo + in + lugar.",
           "id": "lm-7-5"

@@ -113,7 +113,8 @@
           "prompt": "¿Es picante?",
           "answer": "Is it spicy?",
           "extra": [
-            "hot food"
+            "hot",
+            "food"
           ],
           "explain": "«Picante» es «spicy».",
           "id": "ma-1-5"

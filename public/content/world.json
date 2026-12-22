@@ -88,25 +88,43 @@
           "id": "migracion",
           "name": "Migración",
           "situation": "Llegada a USA",
-          "available": false
+          "available": true,
+          "file": "content/zones/migracion.json"
         },
         {
           "id": "vivienda-banco",
           "name": "Vivienda y banco",
           "situation": "Trámites diarios",
-          "available": false
+          "available": true,
+          "file": "content/zones/vivienda-banco.json"
+        },
+        {
+          "id": "comunidad",
+          "name": "Comunidad",
+          "situation": "Vida en el barrio",
+          "available": true,
+          "file": "content/zones/comunidad.json"
         },
         {
           "id": "entrevista",
           "name": "Entrevista",
           "situation": "Conseguir trabajo",
-          "available": false
+          "available": true,
+          "file": "content/zones/entrevista.json"
         },
         {
           "id": "primer-dia",
           "name": "Primer día",
           "situation": "En la oficina",
-          "available": false
+          "available": true,
+          "file": "content/zones/primer-dia.json"
+        },
+        {
+          "id": "proyecto",
+          "name": "El proyecto",
+          "situation": "Liderar tu primer proyecto",
+          "available": true,
+          "file": "content/zones/proyecto.json"
         }
       ]
     }

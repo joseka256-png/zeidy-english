@@ -1,0 +1,1223 @@
+{
+  "id": "vivienda-banco",
+  "name": "Vivienda y banco",
+  "place": "Un apartamento en Little Havana y el banco del barrio",
+  "level": "B1",
+  "intro": "Ya pasaste migración; ahora toca vivir. Buscar apartamento, abrir una cuenta y llevarse bien con los vecinos: el inglés de todos los días.",
+  "lessons": [
+    {
+      "id": "vb-1",
+      "title": "Buscar apartamento: oraciones relativas",
+      "goal": "Describir y comparar apartamentos",
+      "teach": {
+        "zeidy": "Toca buscar dónde vivir. Para dar más información sobre algo se usan «who» (personas), «which» o «that» (cosas) y «where» (lugares).",
+        "points": [
+          "The apartment that I saw yesterday was too small.",
+          "The landlord, who lives upstairs, is very nice.",
+          "I want a place where I can walk to work.",
+          "Con that/which como objeto se puede omitir: the apartment (that) I saw"
+        ],
+        "vocab": [
+          [
+            "landlord",
+            "dueño (que alquila)"
+          ],
+          [
+            "rent",
+            "alquiler"
+          ],
+          [
+            "one-bedroom",
+            "de un cuarto"
+          ],
+          [
+            "furnished",
+            "amueblado"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: The woman ___ showed me the apartment was friendly.",
+          "options": [
+            "who",
+            "which",
+            "where"
+          ],
+          "answer": 0,
+          "explain": "Persona → who.",
+          "id": "vb-1-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I liked the apartment ___ has a balcony.",
+          "options": [
+            "that",
+            "who",
+            "where"
+          ],
+          "answer": 0,
+          "explain": "Cosa → that / which.",
+          "id": "vb-1-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: This is the neighborhood ___ my cousin lives.",
+          "options": [
+            "where",
+            "which",
+            "who"
+          ],
+          "answer": 0,
+          "explain": "Lugar → where.",
+          "id": "vb-1-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "The",
+            "landlord",
+            "which",
+            "lives",
+            "upstairs",
+            "is",
+            "nice"
+          ],
+          "wrong": 2,
+          "fix": "who",
+          "explain": "Persona → who.",
+          "id": "vb-1-4"
+        },
+        {
+          "type": "build",
+          "prompt": "El apartamento que vi ayer era muy caro",
+          "answer": "The apartment that I saw yesterday was very expensive",
+          "extra": [
+            "who"
+          ],
+          "explain": "Cosa → that.",
+          "id": "vb-1-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "landlord",
+              "dueño"
+            ],
+            [
+              "rent",
+              "alquiler"
+            ],
+            [
+              "furnished",
+              "amueblado"
+            ],
+            [
+              "utilities",
+              "servicios (agua, luz)"
+            ]
+          ],
+          "id": "vb-1-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué busca",
+          "say": "I'm looking for a one-bedroom apartment that's close to the bus stop.",
+          "options": [
+            "Un apartamento de un cuarto cerca de la parada",
+            "Un apartamento de dos cuartos cerca de la parada",
+            "Un apartamento de un cuarto cerca de la playa"
+          ],
+          "answer": 0,
+          "explain": "Busca «a one-bedroom… close to the bus stop».",
+          "id": "vb-1-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Quiero un lugar donde pueda caminar al trabajo",
+          "answer": "I want a place where I can walk to work",
+          "extra": [
+            "which"
+          ],
+          "explain": "Lugar → where.",
+          "id": "vb-1-8"
+        }
+      ]
+    },
+    {
+      "id": "vb-2",
+      "title": "Present perfect con for y since",
+      "goal": "Hablar de lo que empezó antes y sigue ahora",
+      "teach": {
+        "zeidy": "El present perfect (have/has + participio) une el pasado con el presente: «I have lived here for two months» (y sigo viviendo aquí). Con «for» va el tiempo y con «since» el inicio.",
+        "points": [
+          "I've lived in Miami for three months.",
+          "She has worked at the bank since January.",
+          "How long have you lived here?",
+          "Diferencia: I lived in Cartago for 20 years (ya no vivo allá)."
+        ],
+        "vocab": [
+          [
+            "How long have you…?",
+            "¿Cuánto tiempo hace que…?"
+          ],
+          [
+            "I've lived",
+            "He vivido / vivo desde"
+          ],
+          [
+            "since",
+            "desde"
+          ],
+          [
+            "for",
+            "durante"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: I ___ here since March.",
+          "options": [
+            "have lived",
+            "live",
+            "lived"
+          ],
+          "answer": 0,
+          "explain": "Desde marzo hasta ahora → have lived.",
+          "id": "vb-2-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: How long ___ you had this car?",
+          "options": [
+            "have",
+            "did",
+            "do"
+          ],
+          "answer": 0,
+          "explain": "Duración hasta ahora → How long have you…?",
+          "id": "vb-2-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Ya no vive en Cartago. ¿Cuál está bien?",
+          "options": [
+            "I lived in Cartago for 20 years.",
+            "I've lived in Cartago for 20 years.",
+            "I'm living in Cartago for 20 years."
+          ],
+          "answer": 0,
+          "explain": "Terminado → pasado simple.",
+          "id": "vb-2-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "She",
+            "have",
+            "worked",
+            "here",
+            "since",
+            "2023"
+          ],
+          "wrong": 1,
+          "fix": "has",
+          "explain": "She → has.",
+          "id": "vb-2-4"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada verbo con su participio",
+          "pairs": [
+            [
+              "live",
+              "lived"
+            ],
+            [
+              "know",
+              "known"
+            ],
+            [
+              "be",
+              "been"
+            ],
+            [
+              "have",
+              "had"
+            ]
+          ],
+          "id": "vb-2-5"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Cuánto tiempo hace que vive aquí?",
+          "answer": "How long have you lived here?",
+          "extra": [
+            "do"
+          ],
+          "explain": "How long have you + participio?",
+          "id": "vb-2-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "We've known our neighbors since we moved in.",
+          "options": [
+            "We've known our neighbors since we moved in.",
+            "We knew our neighbors since we moved in.",
+            "We've known our neighbors for we moved in."
+          ],
+          "answer": 0,
+          "explain": "Dijo «We've known… since…».",
+          "id": "vb-2-7"
+        },
+        {
+          "type": "build",
+          "prompt": "He estado en Estados Unidos por dos meses",
+          "answer": "I've been in the US for two months",
+          "extra": [
+            "since"
+          ],
+          "explain": "Cantidad de tiempo → for.",
+          "id": "vb-2-8"
+        }
+      ]
+    },
+    {
+      "id": "vb-3",
+      "title": "Contratos y voz pasiva",
+      "goal": "Entender las condiciones del contrato",
+      "teach": {
+        "zeidy": "Los contratos casi siempre usan la voz pasiva: no importa quién hace la acción, sino qué se hace. Se forma con be + participio.",
+        "points": [
+          "Rent is paid monthly. (se paga)",
+          "Pets are not allowed. (no se permiten)",
+          "The deposit will be returned when you move out.",
+          "Water is included, but electricity isn't."
+        ],
+        "vocab": [
+          [
+            "lease",
+            "contrato de alquiler"
+          ],
+          [
+            "deposit",
+            "depósito"
+          ],
+          [
+            "allowed",
+            "permitido"
+          ],
+          [
+            "move out",
+            "mudarse (salir)"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: Rent ___ paid on the first day of the month.",
+          "options": [
+            "is",
+            "are",
+            "does"
+          ],
+          "answer": 0,
+          "explain": "Rent (singular) → is paid.",
+          "id": "vb-3-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Pets are not ___.",
+          "options": [
+            "allowed",
+            "allow",
+            "allowing"
+          ],
+          "answer": 0,
+          "explain": "Pasiva → be + participio: allowed.",
+          "id": "vb-3-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: The deposit will ___ returned.",
+          "options": [
+            "be",
+            "is",
+            "been"
+          ],
+          "answer": 0,
+          "explain": "Futuro pasivo → will be + participio.",
+          "id": "vb-3-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Smoking",
+            "is",
+            "not",
+            "permit",
+            "in",
+            "the",
+            "building"
+          ],
+          "wrong": 3,
+          "fix": "permitted",
+          "explain": "Pasiva → is not permitted.",
+          "id": "vb-3-4"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "lease",
+              "contrato de alquiler"
+            ],
+            [
+              "deposit",
+              "depósito"
+            ],
+            [
+              "tenant",
+              "inquilino"
+            ],
+            [
+              "move out",
+              "mudarse"
+            ]
+          ],
+          "id": "vb-3-5"
+        },
+        {
+          "type": "build",
+          "prompt": "El agua está incluida",
+          "answer": "Water is included",
+          "extra": [
+            "includes"
+          ],
+          "explain": "Pasiva: is included.",
+          "id": "vb-3-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué dice el contrato",
+          "say": "The lease is signed for twelve months.",
+          "options": [
+            "El contrato es por 12 meses",
+            "El contrato es por 2 meses",
+            "El contrato se firma en 12 días"
+          ],
+          "answer": 0,
+          "explain": "Dijo «for twelve months».",
+          "id": "vb-3-7"
+        },
+        {
+          "type": "choice",
+          "prompt": "«Utilities are not included.» ¿Qué significa?",
+          "options": [
+            "Los servicios no están incluidos",
+            "Los servicios son gratis",
+            "No hay servicios"
+          ],
+          "answer": 0,
+          "explain": "Hay que pagar agua, luz, etc. aparte.",
+          "id": "vb-3-8"
+        }
+      ]
+    },
+    {
+      "id": "vb-4",
+      "title": "Abrir una cuenta de banco",
+      "goal": "Hacer trámites en el banco",
+      "teach": {
+        "zeidy": "En el banco hay vocabulario propio: checking, savings, debit card. Y preguntas indirectas para pedir información con cortesía.",
+        "points": [
+          "I'd like to open a checking account.",
+          "What documents do I need? · Do I need a Social Security number?",
+          "Is there a monthly fee? · What's the minimum balance?",
+          "You can deposit checks with the app."
+        ],
+        "vocab": [
+          [
+            "checking account",
+            "cuenta corriente"
+          ],
+          [
+            "savings account",
+            "cuenta de ahorros"
+          ],
+          [
+            "fee",
+            "cargo / comisión"
+          ],
+          [
+            "withdraw",
+            "retirar"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "checking account",
+              "cuenta corriente"
+            ],
+            [
+              "savings account",
+              "cuenta de ahorros"
+            ],
+            [
+              "withdraw",
+              "retirar"
+            ],
+            [
+              "deposit",
+              "depositar"
+            ]
+          ],
+          "id": "vb-4-1"
+        },
+        {
+          "type": "build",
+          "prompt": "Me gustaría abrir una cuenta de ahorros",
+          "answer": "I'd like to open a savings account",
+          "extra": [
+            "saving"
+          ],
+          "explain": "I'd like to open…",
+          "id": "vb-4-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo preguntás por un cargo mensual?",
+          "options": [
+            "Is there a monthly fee?",
+            "There is monthly fee?",
+            "Is monthly a fee?"
+          ],
+          "answer": 0,
+          "explain": "Is there a…?",
+          "id": "vb-4-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Could you tell me what documents I ___?",
+          "options": [
+            "need",
+            "do need",
+            "needs"
+          ],
+          "answer": 0,
+          "explain": "Indirecta: what documents I need.",
+          "id": "vb-4-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "want",
+            "to",
+            "withdrawal",
+            "two",
+            "hundred",
+            "dollars"
+          ],
+          "wrong": 3,
+          "fix": "withdraw",
+          "explain": "El verbo es «withdraw»; «withdrawal» es el sustantivo.",
+          "id": "vb-4-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué dijo el banco",
+          "say": "There's no fee if you keep a minimum balance of five hundred dollars.",
+          "options": [
+            "Sin cargo con saldo mínimo de $500",
+            "Sin cargo con saldo mínimo de $50",
+            "Cargo de $500 al mes"
+          ],
+          "answer": 0,
+          "explain": "Dijo «a minimum balance of five hundred dollars».",
+          "id": "vb-4-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "«Balance» en el banco significa…",
+          "options": [
+            "saldo",
+            "balanza",
+            "equilibrio"
+          ],
+          "answer": 0,
+          "explain": "Balance = saldo.",
+          "id": "vb-4-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Puedo depositar cheques con la app?",
+          "answer": "Can I deposit checks with the app?",
+          "extra": [
+            "in"
+          ],
+          "explain": "Can I + verbo…?",
+          "id": "vb-4-8"
+        }
+      ]
+    },
+    {
+      "id": "vb-5",
+      "title": "Already, yet, just",
+      "goal": "Decir qué ya se hizo y qué falta",
+      "teach": {
+        "zeidy": "Con el present perfect se usan tres palabras clave: «just» (acabo de), «already» (ya) en afirmativas, y «yet» (todavía / ya) en negativas y preguntas, al final.",
+        "points": [
+          "I've just signed the lease. (acabo de)",
+          "I've already paid the deposit. (ya)",
+          "I haven't received the keys yet. (todavía no)",
+          "Have you set up the internet yet? (¿ya…?)"
+        ],
+        "vocab": [
+          [
+            "just",
+            "acabar de"
+          ],
+          [
+            "already",
+            "ya"
+          ],
+          [
+            "not … yet",
+            "todavía no"
+          ],
+          [
+            "yet? (pregunta)",
+            "¿ya…?"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: I've ___ moved in. Everything is in boxes!",
+          "options": [
+            "just",
+            "yet",
+            "since"
+          ],
+          "answer": 0,
+          "explain": "Acabo de → just.",
+          "id": "vb-5-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Have you paid the rent ___?",
+          "options": [
+            "yet",
+            "already",
+            "just"
+          ],
+          "answer": 0,
+          "explain": "En preguntas, al final → yet.",
+          "id": "vb-5-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: We haven't bought a sofa ___.",
+          "options": [
+            "yet",
+            "already",
+            "just"
+          ],
+          "answer": 0,
+          "explain": "Negativa → yet.",
+          "id": "vb-5-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: She has ___ opened a bank account.",
+          "options": [
+            "already",
+            "yet",
+            "still"
+          ],
+          "answer": 0,
+          "explain": "Afirmativa → already.",
+          "id": "vb-5-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "haven't",
+            "unpacked",
+            "already"
+          ],
+          "wrong": 3,
+          "fix": "yet",
+          "explain": "Negativa → yet.",
+          "id": "vb-5-5"
+        },
+        {
+          "type": "build",
+          "prompt": "Acabo de recibir las llaves",
+          "answer": "I've just received the keys",
+          "extra": [
+            "yet"
+          ],
+          "explain": "Acabo de → I've just…",
+          "id": "vb-5-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué significa",
+          "say": "Have you called the electric company yet?",
+          "options": [
+            "¿Ya llamó a la compañía eléctrica?",
+            "Todavía no llamó a la compañía eléctrica",
+            "Acaba de llamar a la compañía eléctrica"
+          ],
+          "answer": 0,
+          "explain": "«…yet?» en pregunta → ¿ya…?",
+          "id": "vb-5-7"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "just",
+              "acabar de"
+            ],
+            [
+              "already",
+              "ya"
+            ],
+            [
+              "yet (negativa)",
+              "todavía"
+            ],
+            [
+              "still",
+              "aún"
+            ]
+          ],
+          "id": "vb-5-8"
+        }
+      ]
+    },
+    {
+      "id": "vb-6",
+      "title": "Servicios y reparaciones",
+      "goal": "Instalar servicios y reportar daños",
+      "teach": {
+        "zeidy": "Al mudarte hay que instalar servicios y a veces reparar cosas. Aquí aparecen phrasal verbs muy útiles: set up, run out of, break down, fix up.",
+        "points": [
+          "I need to set up the internet. (instalar)",
+          "We've run out of hot water. (se acabó)",
+          "The washing machine broke down. (se dañó)",
+          "The sink is leaking. Can you send someone?"
+        ],
+        "vocab": [
+          [
+            "set up",
+            "instalar / configurar"
+          ],
+          [
+            "run out of",
+            "quedarse sin"
+          ],
+          [
+            "break down",
+            "dañarse"
+          ],
+          [
+            "leaking",
+            "goteando"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada phrasal verb con su significado",
+          "pairs": [
+            [
+              "set up",
+              "instalar"
+            ],
+            [
+              "run out of",
+              "quedarse sin"
+            ],
+            [
+              "break down",
+              "dañarse"
+            ],
+            [
+              "turn off",
+              "apagar"
+            ]
+          ],
+          "id": "vb-6-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: We've run ___ of toilet paper!",
+          "options": [
+            "out",
+            "off",
+            "away"
+          ],
+          "answer": 0,
+          "explain": "Quedarse sin → run out of.",
+          "id": "vb-6-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: The technician is coming to ___ the internet.",
+          "options": [
+            "set up",
+            "set on",
+            "put up"
+          ],
+          "answer": 0,
+          "explain": "Instalar → set up.",
+          "id": "vb-6-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "The",
+            "fridge",
+            "broke",
+            "up",
+            "last",
+            "night"
+          ],
+          "wrong": 3,
+          "fix": "down",
+          "explain": "Dañarse una máquina → break down.",
+          "id": "vb-6-4"
+        },
+        {
+          "type": "build",
+          "prompt": "El fregadero está goteando",
+          "answer": "The sink is leaking",
+          "extra": [
+            "leaks"
+          ],
+          "explain": "Presente continuo: is leaking.",
+          "id": "vb-6-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué se dañó",
+          "say": "The heater broke down, and it's really cold in here.",
+          "options": [
+            "Se dañó el calentador",
+            "Se dañó la lavadora",
+            "Se apagó el calentador"
+          ],
+          "answer": 0,
+          "explain": "Dijo «The heater broke down».",
+          "id": "vb-6-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo pedís ayuda al administrador?",
+          "options": [
+            "Could you send someone to fix it, please?",
+            "Could you send someone fix it, please?",
+            "You send someone fixing it?"
+          ],
+          "answer": 0,
+          "explain": "send someone to + verbo.",
+          "id": "vb-6-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Nos quedamos sin agua caliente",
+          "answer": "We ran out of hot water",
+          "extra": [
+            "from"
+          ],
+          "explain": "run out of.",
+          "id": "vb-6-8"
+        }
+      ]
+    },
+    {
+      "id": "vb-7",
+      "title": "Vecinos",
+      "goal": "Llevarse bien con los vecinos",
+      "teach": {
+        "zeidy": "Los vecinos son importantes. «Get along with» es llevarse bien. Y para pedir algo con cortesía: «Would you mind…?» + -ing.",
+        "points": [
+          "I get along with my neighbors. (me llevo bien)",
+          "Would you mind turning down the music? (bajar)",
+          "Could you keep an eye on my apartment? (vigilar)",
+          "Feel free to knock if you need anything."
+        ],
+        "vocab": [
+          [
+            "get along with",
+            "llevarse bien con"
+          ],
+          [
+            "Would you mind…?",
+            "¿Le molestaría…?"
+          ],
+          [
+            "turn down",
+            "bajar (volumen)"
+          ],
+          [
+            "keep an eye on",
+            "vigilar"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: Would you mind ___ the music down?",
+          "options": [
+            "turning",
+            "to turn",
+            "turn"
+          ],
+          "answer": 0,
+          "explain": "Would you mind + -ing.",
+          "id": "vb-7-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Do you get along ___ your neighbors?",
+          "options": [
+            "with",
+            "to",
+            "for"
+          ],
+          "answer": 0,
+          "explain": "get along with.",
+          "id": "vb-7-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "«Would you mind closing the door?» Aceptá:",
+          "options": [
+            "No, not at all.",
+            "Yes, I mind.",
+            "Yes, of course I mind."
+          ],
+          "answer": 0,
+          "explain": "«No, not at all» = con gusto (no me molesta).",
+          "id": "vb-7-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Would",
+            "you",
+            "mind",
+            "to",
+            "help",
+            "me?"
+          ],
+          "wrong": 3,
+          "fix": "helping",
+          "explain": "Would you mind + -ing: helping.",
+          "id": "vb-7-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Me llevo bien con mis vecinos",
+          "answer": "I get along with my neighbors",
+          "extra": [
+            "take"
+          ],
+          "explain": "get along with.",
+          "id": "vb-7-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase con su significado",
+          "pairs": [
+            [
+              "turn down",
+              "bajar el volumen"
+            ],
+            [
+              "keep an eye on",
+              "vigilar"
+            ],
+            [
+              "get along with",
+              "llevarse bien"
+            ],
+            [
+              "knock",
+              "tocar la puerta"
+            ]
+          ],
+          "id": "vb-7-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "Could you keep an eye on my apartment while I'm away?",
+          "options": [
+            "Could you keep an eye on my apartment while I'm away?",
+            "Could you keep an eye on my dog while I'm away?",
+            "Could you clean my apartment while I'm away?"
+          ],
+          "answer": 0,
+          "explain": "Pide que le vigilen el apartamento.",
+          "id": "vb-7-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Le molestaría bajar la música?",
+          "answer": "Would you mind turning down the music?",
+          "extra": [
+            "to",
+            "turn"
+          ],
+          "explain": "Would you mind + -ing.",
+          "id": "vb-7-8"
+        }
+      ]
+    },
+    {
+      "id": "vb-8",
+      "title": "Finanzas personales y tareas de la casa",
+      "goal": "Organizar gastos y repartir tareas",
+      "teach": {
+        "zeidy": "Vivir solo o con roommates obliga a hablar de dinero y de quién hace qué. Vocabulario de presupuesto y tareas, con «make» y «do».",
+        "points": [
+          "We split the bills. (dividimos)",
+          "I need to save money for a car. · I can't afford it.",
+          "do the dishes, do the laundry · make the bed, make dinner",
+          "Whose turn is it to take out the trash?"
+        ],
+        "vocab": [
+          [
+            "budget",
+            "presupuesto"
+          ],
+          [
+            "afford",
+            "poder pagar"
+          ],
+          [
+            "split",
+            "dividir"
+          ],
+          [
+            "take out the trash",
+            "sacar la basura"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: I can't ___ a new car right now.",
+          "options": [
+            "afford",
+            "effort",
+            "pay for buy"
+          ],
+          "answer": 0,
+          "explain": "No poder pagar → can't afford.",
+          "id": "vb-8-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Who's going to ___ the dishes?",
+          "options": [
+            "do",
+            "make",
+            "wash up the"
+          ],
+          "answer": 0,
+          "explain": "do the dishes.",
+          "id": "vb-8-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Please ___ your bed.",
+          "options": [
+            "make",
+            "do",
+            "fix"
+          ],
+          "answer": 0,
+          "explain": "make the bed.",
+          "id": "vb-8-3"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada tarea con su significado",
+          "pairs": [
+            [
+              "do the laundry",
+              "lavar la ropa"
+            ],
+            [
+              "take out the trash",
+              "sacar la basura"
+            ],
+            [
+              "vacuum",
+              "aspirar"
+            ],
+            [
+              "make dinner",
+              "hacer la cena"
+            ]
+          ],
+          "id": "vb-8-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "We",
+            "split",
+            "the",
+            "bills",
+            "equal"
+          ],
+          "wrong": 4,
+          "fix": "equally",
+          "explain": "Cómo se divide → adverbio: equally.",
+          "id": "vb-8-5"
+        },
+        {
+          "type": "build",
+          "prompt": "Tenemos que hacer un presupuesto",
+          "answer": "We have to make a budget",
+          "extra": [
+            "do"
+          ],
+          "explain": "make a budget.",
+          "id": "vb-8-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué significa",
+          "say": "It's your turn to take out the trash.",
+          "options": [
+            "Le toca sacar la basura",
+            "Le toca lavar los platos",
+            "Ya sacó la basura"
+          ],
+          "answer": 0,
+          "explain": "«Your turn» → te toca.",
+          "id": "vb-8-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Ahorro dinero para un carro",
+          "answer": "I'm saving money for a car",
+          "extra": [
+            "safe"
+          ],
+          "explain": "Ahorrar → save.",
+          "id": "vb-8-8"
+        }
+      ]
+    }
+  ],
+  "boss": {
+    "title": "Jefe final: firmar el alquiler",
+    "character": "Ms. Robinson",
+    "intro": "Encontraste el apartamento perfecto. La dueña, Ms. Robinson, quiere conocerte antes de firmar. Causá buena impresión.",
+    "turns": [
+      {
+        "say": "So, how long have you lived in Miami?",
+        "options": [
+          "I've lived here for two months, since I arrived from Costa Rica.",
+          "I live here for two months, since I arrived from Costa Rica.",
+          "I've lived here since two months, for I arrived from Costa Rica."
+        ],
+        "answer": 0,
+        "explain": "Present perfect + for (duración) y since (inicio)."
+      },
+      {
+        "say": "Have you opened a bank account yet?",
+        "options": [
+          "Yes, I've already opened a checking account.",
+          "Yes, I've opened yet a checking account.",
+          "Yes, I already have open a checking account."
+        ],
+        "answer": 0,
+        "explain": "already + participio."
+      },
+      {
+        "say": "Rent is paid on the first of the month. Is that okay?",
+        "options": [
+          "Yes, that's fine. Is water included, or is it paid separately?",
+          "Yes, that's fine. Is water include, or it is paid separately?",
+          "Yes, fine. Water includes or pays separately?"
+        ],
+        "answer": 0,
+        "explain": "Pasiva: is included / is paid."
+      },
+      {
+        "say": "The last tenant, who was very noisy, had problems with the neighbors.",
+        "options": [
+          "Don't worry. I'm quiet, and I usually get along with everyone.",
+          "Don't worry. I'm quiet, and I usually get along to everyone.",
+          "Don't worry. I quiet and usually get along everyone."
+        ],
+        "answer": 0,
+        "explain": "get along with."
+      },
+      {
+        "say": "If something breaks down, you have to call me, okay?",
+        "options": [
+          "Of course. Would you mind giving me your phone number?",
+          "Of course. Would you mind to give me your phone number?",
+          "Of course. You mind give me your phone number?"
+        ],
+        "answer": 0,
+        "explain": "Would you mind + -ing."
+      },
+      {
+        "say": "Perfect. Here's the lease. You can sign here.",
+        "options": [
+          "Thank you! I've just signed it. When can I move in?",
+          "Thank you! I just have signed it. When I can move in?",
+          "Thanks! I've signed it just. When can move in I?"
+        ],
+        "answer": 0,
+        "explain": "I've just + participio; When can I…?"
+      }
+    ],
+    "id": "vb-boss"
+  },
+  "stamp": {
+    "name": "HOM",
+    "label": "Hogar",
+    "zeidy": "¡Ya tenés tu propio apartamento en Miami! Firmaste tu primer contrato en inglés. Very good!"
+  }
+}

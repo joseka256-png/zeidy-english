@@ -1,0 +1,1223 @@
+{
+  "id": "comunidad",
+  "name": "Comunidad",
+  "place": "Reuniones del barrio, la playa y los vecinos de Miami",
+  "level": "B1",
+  "intro": "Ya tenés casa; ahora toca hacer comunidad. Vas a contar cómo era tu vida, comparar culturas y participar en el barrio.",
+  "lessons": [
+    {
+      "id": "co-1",
+      "title": "Used to: la vida en Costa Rica",
+      "goal": "Contar cómo era tu vida antes",
+      "teach": {
+        "zeidy": "Los vecinos quieren saber de dónde venís. Para hábitos del pasado que ya no hacés se usa «used to» + verbo: «I used to walk to school».",
+        "points": [
+          "I used to live in Cartago. (ya no)",
+          "We used to eat gallo pinto every morning.",
+          "Did you use to speak English? (sin -d en preguntas)",
+          "I didn't use to drive. (sin -d en negativas)"
+        ],
+        "vocab": [
+          [
+            "used to",
+            "solía"
+          ],
+          [
+            "didn't use to",
+            "no solía"
+          ],
+          [
+            "back home",
+            "allá en mi país"
+          ],
+          [
+            "childhood",
+            "infancia"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: I ___ walk to school every day.",
+          "options": [
+            "used to",
+            "use to",
+            "was used to"
+          ],
+          "answer": 0,
+          "explain": "Hábito pasado → used to.",
+          "id": "co-1-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Did you ___ play soccer?",
+          "options": [
+            "use to",
+            "used to",
+            "using to"
+          ],
+          "answer": 0,
+          "explain": "En preguntas → use to (sin -d).",
+          "id": "co-1-2"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "didn't",
+            "used",
+            "to",
+            "like",
+            "coffee"
+          ],
+          "wrong": 2,
+          "fix": "use",
+          "explain": "Negativa → didn't use to.",
+          "id": "co-1-3"
+        },
+        {
+          "type": "build",
+          "prompt": "Solía vivir cerca de la Basílica",
+          "answer": "I used to live near the Basilica",
+          "extra": [
+            "use"
+          ],
+          "explain": "Afirmativa → used to.",
+          "id": "co-1-4"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué contó",
+          "say": "Back home, we used to have lunch with the whole family on Sundays.",
+          "options": [
+            "Almorzaban en familia los domingos",
+            "Almuerzan en familia los domingos",
+            "Cenaban en familia los sábados"
+          ],
+          "answer": 0,
+          "explain": "«used to have lunch… on Sundays».",
+          "id": "co-1-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase con su significado",
+          "pairs": [
+            [
+              "I used to",
+              "solía"
+            ],
+            [
+              "I didn't use to",
+              "no solía"
+            ],
+            [
+              "back home",
+              "allá en mi país"
+            ],
+            [
+              "these days",
+              "hoy en día"
+            ]
+          ],
+          "id": "co-1-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cuál habla de algo que ya NO pasa?",
+          "options": [
+            "I used to work in a hotel.",
+            "I work in a hotel.",
+            "I'm working in a hotel."
+          ],
+          "answer": 0,
+          "explain": "used to = hábito del pasado.",
+          "id": "co-1-7"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Solía ir a la playa?",
+          "answer": "Did you use to go to the beach?",
+          "extra": [
+            "used"
+          ],
+          "explain": "Pregunta → Did you use to…?",
+          "id": "co-1-8"
+        }
+      ]
+    },
+    {
+      "id": "co-2",
+      "title": "Comparar culturas: both, either, neither",
+      "goal": "Encontrar parecidos y diferencias",
+      "teach": {
+        "zeidy": "Para comparar culturas: «both» (los dos), «either… or» (uno u otro) y «neither… nor» (ninguno). También para responder: «So do I» y «Neither do I».",
+        "points": [
+          "Both countries love soccer.",
+          "You can pay either in cash or by card.",
+          "Neither my mom nor my dad speaks English.",
+          "I like rice. → So do I. · I don't like snow. → Neither do I."
+        ],
+        "vocab": [
+          [
+            "both",
+            "ambos"
+          ],
+          [
+            "either … or",
+            "o … o"
+          ],
+          [
+            "neither … nor",
+            "ni … ni"
+          ],
+          [
+            "So do I",
+            "Yo también"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: ___ Costa Rica and the US have beautiful beaches.",
+          "options": [
+            "Both",
+            "Either",
+            "Neither"
+          ],
+          "answer": 0,
+          "explain": "Los dos → both … and.",
+          "id": "co-2-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: We can meet ___ on Saturday or on Sunday.",
+          "options": [
+            "either",
+            "both",
+            "neither"
+          ],
+          "answer": 0,
+          "explain": "Una u otra → either … or.",
+          "id": "co-2-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: ___ my brother nor my sister lives here.",
+          "options": [
+            "Neither",
+            "Either",
+            "Both"
+          ],
+          "answer": 0,
+          "explain": "Ninguno → neither … nor.",
+          "id": "co-2-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "«I love Costa Rican coffee.» Decí que vos también:",
+          "options": [
+            "So do I.",
+            "Neither do I.",
+            "So I do."
+          ],
+          "answer": 0,
+          "explain": "Afirmativa → So do I.",
+          "id": "co-2-4"
+        },
+        {
+          "type": "choice",
+          "prompt": "«I don't like cold weather.» Decí que tampoco:",
+          "options": [
+            "Neither do I.",
+            "So do I.",
+            "Either do I."
+          ],
+          "answer": 0,
+          "explain": "Negativa → Neither do I.",
+          "id": "co-2-5"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Both",
+            "my",
+            "parents",
+            "is",
+            "from",
+            "Cartago"
+          ],
+          "wrong": 3,
+          "fix": "are",
+          "explain": "Both… → plural: are.",
+          "id": "co-2-6"
+        },
+        {
+          "type": "build",
+          "prompt": "Ninguno de los dos habla inglés",
+          "answer": "Neither of them speaks English",
+          "extra": [
+            "Either"
+          ],
+          "explain": "Ninguno → neither of them.",
+          "id": "co-2-7"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase con su significado",
+          "pairs": [
+            [
+              "both",
+              "ambos"
+            ],
+            [
+              "either … or",
+              "o … o"
+            ],
+            [
+              "neither … nor",
+              "ni … ni"
+            ],
+            [
+              "So do I",
+              "Yo también"
+            ]
+          ],
+          "id": "co-2-8"
+        }
+      ]
+    },
+    {
+      "id": "co-3",
+      "title": "Tradiciones y costumbres",
+      "goal": "Explicar tradiciones ticas",
+      "teach": {
+        "zeidy": "En el barrio te preguntan por las tradiciones de Costa Rica. Para explicarlas se usa presente simple, pasiva y frases como «It's a tradition to…».",
+        "points": [
+          "On Christmas, we usually eat tamales.",
+          "The Romería is celebrated on August 2nd.",
+          "It's a tradition to give the oxcart a colorful paint job.",
+          "People say «pura vida» to say hello, thanks and goodbye."
+        ],
+        "vocab": [
+          [
+            "tradition",
+            "tradición"
+          ],
+          [
+            "celebrate",
+            "celebrar"
+          ],
+          [
+            "oxcart",
+            "carreta"
+          ],
+          [
+            "holiday",
+            "feriado"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: Independence Day ___ on September 15th.",
+          "options": [
+            "is celebrated",
+            "celebrates",
+            "is celebrate"
+          ],
+          "answer": 0,
+          "explain": "Pasiva → is celebrated.",
+          "id": "co-3-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: It's a tradition ___ tamales at Christmas.",
+          "options": [
+            "to eat",
+            "eat",
+            "eating to"
+          ],
+          "answer": 0,
+          "explain": "It's a tradition + to + verbo.",
+          "id": "co-3-2"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "oxcart",
+              "carreta"
+            ],
+            [
+              "holiday",
+              "feriado"
+            ],
+            [
+              "parade",
+              "desfile"
+            ],
+            [
+              "lantern",
+              "farol"
+            ]
+          ],
+          "id": "co-3-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "On",
+            "Christmas,",
+            "we",
+            "usually",
+            "eats",
+            "tamales"
+          ],
+          "wrong": 4,
+          "fix": "eat",
+          "explain": "We → eat.",
+          "id": "co-3-4"
+        },
+        {
+          "type": "build",
+          "prompt": "«Pura vida» se usa para saludar",
+          "answer": "Pura vida is used to say hello",
+          "extra": [
+            "use"
+          ],
+          "explain": "Pasiva → is used to…",
+          "id": "co-3-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué explicaste",
+          "say": "On September fourteenth, children walk with lanterns at night.",
+          "options": [
+            "El 14 de setiembre los niños desfilan con faroles",
+            "El 15 de setiembre los niños desfilan con faroles",
+            "El 14 de setiembre los niños cantan el himno"
+          ],
+          "answer": 0,
+          "explain": "«September fourteenth… lanterns».",
+          "id": "co-3-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cuál explica bien qué es «pura vida»?",
+          "options": [
+            "It's an expression that we use to say hello, thanks and goodbye.",
+            "It's a expression who we use for say hello.",
+            "It's expression we using to say hello."
+          ],
+          "answer": 0,
+          "explain": "an expression that we use to…",
+          "id": "co-3-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Celebramos con comida y música",
+          "answer": "We celebrate with food and music",
+          "extra": [
+            "celebrates"
+          ],
+          "explain": "We → celebrate.",
+          "id": "co-3-8"
+        }
+      ]
+    },
+    {
+      "id": "co-4",
+      "title": "Noticias y reported speech",
+      "goal": "Contar lo que otra persona dijo",
+      "teach": {
+        "zeidy": "Para contar lo que alguien dijo se usa el estilo indirecto: el verbo «da un paso atrás» en el tiempo. «I'm tired» → She said (that) she was tired.",
+        "points": [
+          "«I live here.» → He said that he lived there.",
+          "«I'm going to move.» → She said she was going to move.",
+          "«We will help.» → They said they would help.",
+          "say something · tell someone something: He told me that…"
+        ],
+        "vocab": [
+          [
+            "He said that…",
+            "Dijo que…"
+          ],
+          [
+            "She told me…",
+            "Ella me dijo…"
+          ],
+          [
+            "the news",
+            "las noticias"
+          ],
+          [
+            "according to",
+            "según"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "«I'm busy.» → She said she ___ busy.",
+          "options": [
+            "was",
+            "is",
+            "were"
+          ],
+          "answer": 0,
+          "explain": "am → was.",
+          "id": "co-4-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "«We will call you.» → They said they ___ call me.",
+          "options": [
+            "would",
+            "will",
+            "won't"
+          ],
+          "answer": 0,
+          "explain": "will → would.",
+          "id": "co-4-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: He ___ me that the store was closed.",
+          "options": [
+            "told",
+            "said",
+            "say"
+          ],
+          "answer": 0,
+          "explain": "Con persona → told me.",
+          "id": "co-4-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "She",
+            "said",
+            "me",
+            "that",
+            "it",
+            "was",
+            "late"
+          ],
+          "wrong": 1,
+          "fix": "told",
+          "explain": "said + that / told + persona: She told me…",
+          "id": "co-4-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Él dijo que vivía en Doral",
+          "answer": "He said that he lived in Doral",
+          "extra": [
+            "lives"
+          ],
+          "explain": "live → lived.",
+          "id": "co-4-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué dijeron las noticias",
+          "say": "The news said that it was going to rain all week.",
+          "options": [
+            "Va a llover toda la semana",
+            "Llovió toda la semana",
+            "No va a llover esta semana"
+          ],
+          "answer": 0,
+          "explain": "«said that it was going to rain all week».",
+          "id": "co-4-6"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase directa con su forma indirecta",
+          "pairs": [
+            [
+              "I am",
+              "he was"
+            ],
+            [
+              "I will",
+              "he would"
+            ],
+            [
+              "I can",
+              "he could"
+            ],
+            [
+              "I like",
+              "he liked"
+            ]
+          ],
+          "id": "co-4-7"
+        },
+        {
+          "type": "choice",
+          "prompt": "«The news» es…",
+          "options": [
+            "singular: The news is…",
+            "plural: The news are…",
+            "las dos"
+          ],
+          "answer": 0,
+          "explain": "«News» es incontable y va con is.",
+          "id": "co-4-8"
+        }
+      ]
+    },
+    {
+      "id": "co-5",
+      "title": "Relaciones personales y confianza",
+      "goal": "Hablar de amistades y confianza",
+      "teach": {
+        "zeidy": "Hacer amigos en otro país toma tiempo. Vocabulario de relaciones y phrasal verbs como «hang out», «count on» y «fall out».",
+        "points": [
+          "We hang out on weekends. (pasar el rato)",
+          "You can always count on me. (contar con)",
+          "They fell out over money. (pelearse)",
+          "I trust her. She's a reliable friend."
+        ],
+        "vocab": [
+          [
+            "hang out",
+            "pasar el rato"
+          ],
+          [
+            "count on",
+            "contar con"
+          ],
+          [
+            "trust",
+            "confiar"
+          ],
+          [
+            "reliable",
+            "confiable"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada phrasal verb con su significado",
+          "pairs": [
+            [
+              "hang out",
+              "pasar el rato"
+            ],
+            [
+              "count on",
+              "contar con"
+            ],
+            [
+              "fall out",
+              "pelearse"
+            ],
+            [
+              "make up",
+              "reconciliarse"
+            ]
+          ],
+          "id": "co-5-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: You can always count ___ me.",
+          "options": [
+            "on",
+            "with",
+            "in"
+          ],
+          "answer": 0,
+          "explain": "count on.",
+          "id": "co-5-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: Do you want to hang ___ this weekend?",
+          "options": [
+            "out",
+            "on",
+            "up"
+          ],
+          "answer": 0,
+          "explain": "hang out.",
+          "id": "co-5-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "We",
+            "hang",
+            "on",
+            "every",
+            "weekend"
+          ],
+          "wrong": 2,
+          "fix": "out",
+          "explain": "Pasar el rato → hang out.",
+          "id": "co-5-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Ella es una amiga confiable",
+          "answer": "She's a reliable friend",
+          "extra": [
+            "trust"
+          ],
+          "explain": "Confiable → reliable.",
+          "id": "co-5-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué pasó",
+          "say": "We fell out last year, but we made up at my birthday party.",
+          "options": [
+            "Se pelearon y luego se reconciliaron",
+            "Se conocieron en un cumpleaños",
+            "Nunca se han peleado"
+          ],
+          "answer": 0,
+          "explain": "fell out… made up.",
+          "id": "co-5-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Qué significa «a close friend»?",
+          "options": [
+            "un amigo cercano",
+            "un amigo que cierra",
+            "un amigo lejano"
+          ],
+          "answer": 0,
+          "explain": "close = cercano.",
+          "id": "co-5-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Pasamos el rato en el parque",
+          "answer": "We hang out at the park",
+          "extra": [
+            "on"
+          ],
+          "explain": "hang out.",
+          "id": "co-5-8"
+        }
+      ]
+    },
+    {
+      "id": "co-6",
+      "title": "Pronombres reflexivos",
+      "goal": "Decir que alguien hace algo por sí mismo",
+      "teach": {
+        "zeidy": "Cuando la acción vuelve a la misma persona se usan los reflexivos: myself, yourself, himself, herself, ourselves, themselves. También para decir «solo, sin ayuda»: by myself.",
+        "points": [
+          "I taught myself English with apps.",
+          "Enjoy yourselves at the party! (plural)",
+          "She fixed the sink by herself. (sola)",
+          "We introduced ourselves to the neighbors."
+        ],
+        "vocab": [
+          [
+            "myself",
+            "yo mismo"
+          ],
+          [
+            "by herself",
+            "ella sola"
+          ],
+          [
+            "Help yourself!",
+            "¡Sírvase!"
+          ],
+          [
+            "themselves",
+            "ellos mismos"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: I taught ___ to cook.",
+          "options": [
+            "myself",
+            "me",
+            "mine"
+          ],
+          "answer": 0,
+          "explain": "I → myself.",
+          "id": "co-6-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: The kids made the cake by ___.",
+          "options": [
+            "themselves",
+            "theirselves",
+            "them"
+          ],
+          "answer": 0,
+          "explain": "They → themselves.",
+          "id": "co-6-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: We introduced ___ to the new neighbors.",
+          "options": [
+            "ourselves",
+            "ourself",
+            "us"
+          ],
+          "answer": 0,
+          "explain": "We → ourselves.",
+          "id": "co-6-3"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada pronombre con su reflexivo",
+          "pairs": [
+            [
+              "I",
+              "myself"
+            ],
+            [
+              "he",
+              "himself"
+            ],
+            [
+              "she",
+              "herself"
+            ],
+            [
+              "they",
+              "themselves"
+            ]
+          ],
+          "id": "co-6-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "He",
+            "cut",
+            "hisself",
+            "with",
+            "the",
+            "knife"
+          ],
+          "wrong": 2,
+          "fix": "himself",
+          "explain": "He → himself.",
+          "id": "co-6-5"
+        },
+        {
+          "type": "build",
+          "prompt": "Ella arregló el carro sola",
+          "answer": "She fixed the car by herself",
+          "extra": [
+            "alone"
+          ],
+          "explain": "Sola, sin ayuda → by herself.",
+          "id": "co-6-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué significa",
+          "say": "Help yourself to some food!",
+          "options": [
+            "¡Sírvase comida!",
+            "¡Ayúdeme con la comida!",
+            "¡Cocine algo!"
+          ],
+          "answer": 0,
+          "explain": "«Help yourself» = sírvase.",
+          "id": "co-6-7"
+        },
+        {
+          "type": "choice",
+          "prompt": "En una fiesta le decís al grupo que la pasen bien:",
+          "options": [
+            "Enjoy yourselves!",
+            "Enjoy yourself them!",
+            "Enjoy ourselves!"
+          ],
+          "answer": 0,
+          "explain": "Para varias personas → yourselves.",
+          "id": "co-6-8"
+        }
+      ]
+    },
+    {
+      "id": "co-7",
+      "title": "So y such",
+      "goal": "Exagerar y dar énfasis",
+      "teach": {
+        "zeidy": "Para dar énfasis: «so» va con adjetivos o adverbios, y «such (a)» con sustantivos. Y para consecuencia: «so… that».",
+        "points": [
+          "The party was so fun!",
+          "It was such a fun party!",
+          "They're such nice people.",
+          "It was so hot that we stayed inside."
+        ],
+        "vocab": [
+          [
+            "so + adjetivo",
+            "tan…"
+          ],
+          [
+            "such a + sustantivo",
+            "un… tan…"
+          ],
+          [
+            "so… that",
+            "tan… que"
+          ],
+          [
+            "such nice people",
+            "gente tan amable"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: Your neighbors are ___ friendly!",
+          "options": [
+            "so",
+            "such",
+            "such a"
+          ],
+          "answer": 0,
+          "explain": "Adjetivo solo → so.",
+          "id": "co-7-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: It was ___ beautiful day!",
+          "options": [
+            "such a",
+            "so",
+            "so a"
+          ],
+          "answer": 0,
+          "explain": "a + adjetivo + sustantivo → such a.",
+          "id": "co-7-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: They are ___ good cooks.",
+          "options": [
+            "such",
+            "such a",
+            "so"
+          ],
+          "answer": 0,
+          "explain": "Plural → such (sin a).",
+          "id": "co-7-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: It was so noisy ___ I couldn't sleep.",
+          "options": [
+            "that",
+            "than",
+            "so"
+          ],
+          "answer": 0,
+          "explain": "so… that.",
+          "id": "co-7-4"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "She",
+            "is",
+            "so",
+            "a",
+            "kind",
+            "person"
+          ],
+          "wrong": 2,
+          "fix": "such",
+          "explain": "a + sustantivo → such a kind person.",
+          "id": "co-7-5"
+        },
+        {
+          "type": "build",
+          "prompt": "Es una ciudad tan bonita",
+          "answer": "It's such a beautiful city",
+          "extra": [
+            "so"
+          ],
+          "explain": "such a + adjetivo + sustantivo.",
+          "id": "co-7-6"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué significa",
+          "say": "The food was so good that I ate three plates!",
+          "options": [
+            "La comida estaba tan buena que comió tres platos",
+            "Comió tres platos aunque no estaba buena",
+            "La comida era poca"
+          ],
+          "answer": 0,
+          "explain": "so good that…",
+          "id": "co-7-7"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada inicio con su final",
+          "pairs": [
+            [
+              "It was so cold",
+              "that we stayed home."
+            ],
+            [
+              "She's such a",
+              "good teacher."
+            ],
+            [
+              "They're such",
+              "nice people."
+            ],
+            [
+              "He was so tired",
+              "that he fell asleep."
+            ]
+          ],
+          "id": "co-7-8"
+        }
+      ]
+    },
+    {
+      "id": "co-8",
+      "title": "Voluntariado y medio ambiente",
+      "goal": "Participar en la comunidad",
+      "teach": {
+        "zeidy": "En tu barrio organizan una limpieza de playa. Es la oportunidad de usar todo lo aprendido para participar y proponer ideas.",
+        "points": [
+          "I'd like to volunteer at the beach cleanup.",
+          "We collected more than 200 pounds of trash.",
+          "If everyone helps, the beach will be clean.",
+          "In Costa Rica, we protect about a quarter of our land."
+        ],
+        "vocab": [
+          [
+            "volunteer",
+            "voluntario / ser voluntario"
+          ],
+          [
+            "cleanup",
+            "limpieza"
+          ],
+          [
+            "sign up",
+            "inscribirse"
+          ],
+          [
+            "donate",
+            "donar"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Completá: I want to ___ up for the cleanup.",
+          "options": [
+            "sign",
+            "write",
+            "put"
+          ],
+          "answer": 0,
+          "explain": "Inscribirse → sign up.",
+          "id": "co-8-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: If everyone ___, the park will be cleaner.",
+          "options": [
+            "helps",
+            "will help",
+            "help"
+          ],
+          "answer": 0,
+          "explain": "Primer condicional: if + presente.",
+          "id": "co-8-2"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "volunteer",
+              "voluntario"
+            ],
+            [
+              "donate",
+              "donar"
+            ],
+            [
+              "cleanup",
+              "limpieza"
+            ],
+            [
+              "sign up",
+              "inscribirse"
+            ]
+          ],
+          "id": "co-8-3"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "We",
+            "collected",
+            "a",
+            "lot",
+            "of",
+            "trashes"
+          ],
+          "wrong": 5,
+          "fix": "trash",
+          "explain": "«Trash» es incontable.",
+          "id": "co-8-4"
+        },
+        {
+          "type": "build",
+          "prompt": "Me gustaría ser voluntario",
+          "answer": "I'd like to volunteer",
+          "extra": [
+            "volunteering"
+          ],
+          "explain": "would like + to + verbo.",
+          "id": "co-8-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí los detalles",
+          "say": "The cleanup starts at eight. Bring gloves and water.",
+          "options": [
+            "Empieza a las 8; traer guantes y agua",
+            "Empieza a las 8; traer bolsas y agua",
+            "Empieza a las 9; traer guantes y comida"
+          ],
+          "answer": 0,
+          "explain": "«starts at eight… gloves and water».",
+          "id": "co-8-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo proponés una idea en una reunión?",
+          "options": [
+            "Why don't we organize a cleanup every month?",
+            "Why we don't organize a cleanup every month?",
+            "Why don't we organizing a cleanup?"
+          ],
+          "answer": 0,
+          "explain": "Why don't we + verbo base.",
+          "id": "co-8-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Juntamos más de doscientas libras de basura",
+          "answer": "We collected more than two hundred pounds of trash",
+          "extra": [],
+          "explain": "more than + cantidad.",
+          "id": "co-8-8"
+        }
+      ]
+    }
+  ],
+  "boss": {
+    "title": "Jefe final: explicar Costa Rica en la reunión del barrio",
+    "character": "Mrs. Thompson, presidenta del barrio",
+    "intro": "En la reunión del barrio te piden que hablés de Costa Rica. Todos te miran. ¡Pura vida!",
+    "turns": [
+      {
+        "say": "Welcome! Tell us, what was your life like in Costa Rica?",
+        "options": [
+          "I used to live in Cartago, and I used to work as a tourist guide.",
+          "I use to live in Cartago, and I used to working as a tourist guide.",
+          "I was used to live in Cartago and work guide."
+        ],
+        "answer": 0,
+        "explain": "used to + verbo base."
+      },
+      {
+        "say": "Is Costa Rica very different from Miami?",
+        "options": [
+          "Both places are warm, but neither of them is the same. The food is so different!",
+          "Both places is warm, but either of them is the same. The food is such different!",
+          "Both places are warm, but neither is same. The food is such a different!"
+        ],
+        "answer": 0,
+        "explain": "both + plural; neither of them; so + adjetivo."
+      },
+      {
+        "say": "What traditions do you miss the most?",
+        "options": [
+          "I miss the tamales at Christmas. It's a tradition to make them with the whole family.",
+          "I miss the tamales at Christmas. It's a tradition make them with the whole family.",
+          "I miss to eat tamales. Is tradition making them with family."
+        ],
+        "answer": 0,
+        "explain": "It's a tradition + to + verbo."
+      },
+      {
+        "say": "Someone told me that Costa Rica doesn't have an army. Is that true?",
+        "options": [
+          "Yes, it is. My grandmother told me that it was abolished in 1948.",
+          "Yes, it is. My grandmother said me that it is abolished in 1948.",
+          "Yes. My grandmother told that it abolished in 1948."
+        ],
+        "answer": 0,
+        "explain": "told me that + pasado; pasiva was abolished."
+      },
+      {
+        "say": "Do you have friends here already?",
+        "options": [
+          "Yes! My neighbors are such nice people. We hang out on weekends.",
+          "Yes! My neighbors are so nice people. We hang on on weekends.",
+          "Yes! My neighbors are such a nice people. We hang out in weekends."
+        ],
+        "answer": 0,
+        "explain": "such + plural; hang out."
+      },
+      {
+        "say": "Would you like to help us organize the beach cleanup?",
+        "options": [
+          "I'd love to! I'll sign up today. If everyone helps, it will be a great day.",
+          "I'd love! I sign up today. If everyone will help, it is a great day.",
+          "I'd love to! I'll sign today. If everyone help, it will be great."
+        ],
+        "answer": 0,
+        "explain": "I'd love to; sign up; if + presente, will."
+      }
+    ],
+    "id": "co-boss"
+  },
+  "stamp": {
+    "name": "NBR",
+    "label": "Comunidad",
+    "zeidy": "¡Ya sos parte del barrio! Explicaste Costa Rica con orgullo, en inglés. Pura vida y very good!"
+  }
+}
