@@ -123,6 +123,15 @@ def main():
                 pg.locator('.lesson-item.boss').click()
                 for i, turn in enumerate(zone['boss']['turns']):
                     pg.wait_for_selector('.footer .option', timeout=5000)
+                    if zone['id'] == zones[0]['id'] and i == 2:
+                        # Salir a mitad del jefe y volver: debe seguir en la respuesta 3
+                        pg.click('[aria-label="Volver"]')
+                        pg.wait_for_selector('text=Vas por 2 de')
+                        pg.locator('.lesson-item.boss').click()
+                        pg.wait_for_selector('text=Seguimos donde quedamos')
+                        assert pg.locator('.msg.me').count() == 2, 'Debe mostrar lo ya conversado'
+                        pg.wait_for_selector('.footer .option', timeout=5000)
+                        print('  jefe: salió y retomó en la respuesta 3')
                     if i == len(zone['boss']['turns']) - 1:
                         pg.locator('.footer .option', has_text=turn['options'][1]).click()
                         pg.wait_for_selector('.feedback')
@@ -158,6 +167,14 @@ def main():
                     pg.screenshot(path=f'{SHOTS}/repaso-ejercicio.png')
                 pg.click('.feedback button')
                 steps += 1
+                if steps == 2:
+                    # Salir a mitad del repaso y volver
+                    pg.wait_for_selector('.ex-prompt')
+                    pg.click('[aria-label^="Salir"]')
+                    pg.wait_for_selector('text=Repaso a medias')
+                    pg.locator('.review-card button').click()
+                    pg.click('text=Seguir el repaso')
+                    print('  repaso: salió y retomó')
                 assert steps < 30
             assert 'Repaso completado' in pg.inner_text('.result')
             boxes = pg.evaluate("Object.values(JSON.parse(localStorage.getItem('zeidy-english-v1')).review).map(r => r.box)")
@@ -187,10 +204,35 @@ def main():
             answer(pg, find_exercise(first, pg.inner_text('.ex-prompt'), pg.inner_text('.ex-body')))
             pg.wait_for_selector('.feedback')
             pg.click('.feedback button')
-            pg.click('[aria-label="Salir de la lección"]')
-            pg.wait_for_selector('.exit-ask')
-            pg.click('text=Sí, salir')
+            ex2 = find_any(pg.inner_text('.ex-prompt'), pg.inner_text('.ex-body'), pg.get_attribute('.ex-prompt', 'data-ex'))
+            answer(pg, ex2)
+            pg.wait_for_selector('.feedback')
+            pg.click('.feedback button')
+            assert 'null' not in pg.inner_text('#app'), 'No debe aparecer «null» en pantalla'
+            pg.click('[aria-label^="Salir"]')
+            pg.wait_for_selector('text=Vas por 2 de')
+            pg.screenshot(path=f'{SHOTS}/leccion-pausada.png', full_page=True)
+            pg.locator('.lesson-item').first.click()
+            pg.click('text=Seguir donde quedé')
+            pg.wait_for_selector('.ex-prompt')
+            width = pg.evaluate("document.querySelector('.progress > div').style.width")
+            assert width != '0%', f'La barra debe arrancar con avance: {width}'
+            steps = 0
+            while True:
+                pg.wait_for_selector('.ex-prompt, .result', timeout=5000)
+                if pg.query_selector('.result'):
+                    break
+                ex = find_any(pg.inner_text('.ex-prompt'), pg.inner_text('.ex-body'), pg.get_attribute('.ex-prompt', 'data-ex'))
+                answer(pg, ex)
+                pg.wait_for_selector('.feedback')
+                pg.click('.feedback button')
+                steps += 1
+                assert steps < 20
+            print(f'Lección retomada: terminó en {steps} pasos más (de {len(first["exercises"])})')
+            assert steps == len(first['exercises']) - 2, 'Debe seguir desde el tercer ejercicio'
+            pg.click('text=Seguir')
             pg.wait_for_selector('.lesson-item')
+            assert pg.locator('text=Vas por').count() == 0
             st = pg.evaluate("JSON.parse(localStorage.getItem('zeidy-english-v1'))")
             fb = st['feedback'][-1]; assert fb['plan'] == 'plus' and fb['period'] == '6' and fb['pay'] == 'si', fb
             print('XP', st['xp'], '· monedas', st['coins'], '· sellos', list(st['zones']), '· eventos', len(st['events']), '· opiniones', len(st['feedback']))

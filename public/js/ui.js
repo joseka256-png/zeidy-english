@@ -19,7 +19,7 @@ export function h(tag, attrs = {}, ...children) {
 
 export function mount(...nodes) {
   const app = document.getElementById('app');
-  app.replaceChildren(...nodes);
+  app.replaceChildren(...nodes.flat().filter(n => n !== null && n !== undefined && n !== false));
   window.scrollTo(0, 0);
   return app;
 }

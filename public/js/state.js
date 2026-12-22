@@ -25,6 +25,7 @@ function fresh() {
     mistakes: {},     // exerciseId -> veces fallado
     review: {},       // exerciseId -> { box: 1..5, due: AAAA-MM-DD } (repaso diario)
     reviewDays: [],   // días en que se completó el repaso
+    paused: {},       // práctica a medias: 'lesson:id' | 'review:AAAA-MM-DD' | 'boss:zona' -> avance
     feedback: [],     // respuestas a la encuesta del piloto
     events: []        // métricas del piloto (últimos 300)
   };
@@ -177,6 +178,33 @@ export function completeZone(zoneId) {
   logEvent('zone_complete', { zoneId, first });
   persist();
   return first;
+}
+
+// ---------- Práctica a medias: se guarda tras cada respuesta para seguir a ratitos ----------
+export function savePractice(key, snapshot) {
+  state.paused = state.paused || {};
+  state.paused[key] = { ...snapshot, at: new Date().toISOString() };
+  persist();
+}
+
+export function getPractice(key) {
+  return state.paused?.[key] || null;
+}
+
+export function clearPractice(key) {
+  if (!state.paused?.[key]) return;
+  delete state.paused[key];
+  persist();
+}
+
+// El repaso guardado de otro día ya no sirve: la misión cambia cada día.
+export function dropOldReviews() {
+  const keep = `review:${todayKey()}`;
+  let changed = false;
+  for (const key of Object.keys(state.paused || {})) {
+    if (key.startsWith('review:') && key !== keep) { delete state.paused[key]; changed = true; }
+  }
+  if (changed) persist();
 }
 
 export function isLessonDone(id) {

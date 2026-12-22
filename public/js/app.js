@@ -97,6 +97,7 @@ function zoneGate(zone) {
 
 function showMap() {
   S.touchDay();
+  S.dropOldReviews();
   const st = S.getState();
   const acts = world.acts.map(act =>
     h('section', { class: 'act' },
@@ -147,24 +148,28 @@ async function showZone(zoneMeta) {
     const done = S.isLessonDone(lesson.id);
     const open = creatorMode || unlocked;
     if (!done) unlocked = false;
+    const paused = S.getPractice(lessonKey(lesson));
     return h('button', {
       class: `lesson-item ${done ? 'done' : ''} ${open ? '' : 'locked'}`,
       disabled: !open,
       onclick: () => showTeach(zone, lesson)
     },
       h('span', { class: 'num' }, done ? '✓' : String(i + 1)),
-      h('span', { class: 'meta', style: { flex: '1' } }, h('b', {}, lesson.title), h('br'), h('small', { class: 'muted' }, lesson.goal)),
+      h('span', { class: 'meta', style: { flex: '1' } }, h('b', {}, lesson.title), h('br'),
+        paused ? h('small', { class: 'paused-note' }, `Vas por ${paused.doneCount} de ${paused.total} · tocá para seguir`) : h('small', { class: 'muted' }, lesson.goal)),
       h('span', {}, open ? '›' : '🔒')
     );
   });
   const bossOpen = creatorMode || unlocked;
+  const bossPaused = S.getPractice(`boss:${zone.id}`);
   items.push(h('button', {
     class: `lesson-item boss ${S.hasStamp(zone.id) ? 'done' : ''} ${bossOpen ? '' : 'locked'}`,
     disabled: !bossOpen,
     onclick: () => showBoss(zone)
   },
     h('span', { class: 'num' }, '★'),
-    h('span', { class: 'meta', style: { flex: '1' } }, h('b', {}, zone.boss.title), h('br'), h('small', { class: 'muted' }, 'Conversación con tu turista')),
+    h('span', { class: 'meta', style: { flex: '1' } }, h('b', {}, zone.boss.title), h('br'),
+      bossPaused ? h('small', { class: 'paused-note' }, `Vas por ${bossPaused.turn} de ${bossPaused.total} · tocá para seguir`) : h('small', { class: 'muted' }, 'Conversación con tu turista')),
     h('span', {}, bossOpen ? '›' : '🔒')
   ));
   mount(
@@ -178,6 +183,15 @@ async function showZone(zoneMeta) {
 }
 
 // ---------- Enseñanza ----------
+function practiceButtons(zone, lesson) {
+  const paused = S.getPractice(lessonKey(lesson));
+  if (!paused) return [h('button', { class: 'btn sun', onclick: () => runLesson(zone, lesson) }, 'Practicar')];
+  return [
+    h('button', { class: 'btn sun', onclick: () => runLesson(zone, lesson) }, `Seguir donde quedé (${paused.doneCount} de ${paused.total})`),
+    h('button', { class: 'btn ghost', onclick: () => { S.clearPractice(lessonKey(lesson)); runLesson(zone, lesson); } }, 'Empezar de nuevo')
+  ];
+}
+
 function showTeach(zone, lesson) {
   const t = lesson.teach;
   S.logEvent('lesson_start', { lessonId: lesson.id });
@@ -200,7 +214,7 @@ function showTeach(zone, lesson) {
           )
         )))
       ),
-      h('button', { class: 'btn sun', onclick: () => runLesson(zone, lesson) }, 'Practicar')
+      ...practiceButtons(zone, lesson)
     )
   );
 }
@@ -213,15 +227,25 @@ const builders = { choice: createChoice, listen: createChoice, build: createBuil
 
 // ---------- Sesión de ejercicios (lecciones y repaso) ----------
 // Lo que se falla vuelve al final de la sesión. onFirstTry recibe el resultado del primer intento de cada ejercicio.
-function runPractice({ exercises, kind, onExit, onFirstTry, onFinish }) {
-  const queue = [...exercises];
+// saveKey guarda el avance tras cada respuesta; si ya había avance guardado, se retoma desde ahí.
+function runPractice({ exercises, kind, saveKey, onExit, onFirstTry, onFinish }) {
+  const byId = new Map(exercises.map(e => [e.id, e]));
+  const saved = saveKey ? S.getPractice(saveKey) : null;
+  const queue = saved ? saved.queue.map(id => byId.get(id)).filter(Boolean) : [...exercises];
   const total = exercises.length;
-  const firstTry = new Map();
-  let doneCount = 0;
+  const firstTry = new Map(saved ? Object.entries(saved.firstTry || {}) : []);
+  let doneCount = saved ? Math.min(saved.doneCount || 0, total) : 0;
+  if (saved && !queue.length) queue.push(...exercises.filter(e => !firstTry.has(e.id)));
+
+  function snapshot() {
+    if (!saveKey) return;
+    S.savePractice(saveKey, { ...S.getPractice(saveKey), queue: queue.map(e => e.id), firstTry: Object.fromEntries(firstTry), doneCount, total });
+  }
 
   function next() {
     if (!queue.length) {
       const right = [...firstTry.values()].filter(Boolean).length;
+      if (saveKey) S.clearPractice(saveKey);
       return onFinish({ total, right, score: Math.round((right / total) * 100) });
     }
     renderExercise(queue.shift());
@@ -265,11 +289,12 @@ function runPractice({ exercises, kind, onExit, onFirstTry, onFinish }) {
       footer.replaceChildren(box);
       box.querySelector('button').focus();
       bar.firstChild.style.width = `${(doneCount / total) * 100}%`;
+      snapshot();
     }
 
     mount(
       h('div', { class: 'row' },
-        h('button', { class: 'icon-btn', 'aria-label': `Salir de ${kind}`, onclick: () => confirmExit() }, '✕'),
+        h('button', { class: 'icon-btn', 'aria-label': 'Salir (tu avance queda guardado)', onclick: onExit }, '✕'),
         bar),
       ex.context ? h('p', { class: 'muted small', style: { margin: '8px 0 0' } }, ex.context) : null,
       h('p', { class: 'ex-prompt', 'data-ex': ex.id }, ex.prompt),
@@ -278,26 +303,18 @@ function runPractice({ exercises, kind, onExit, onFirstTry, onFinish }) {
     );
   }
 
-  function confirmExit() {
-    if (doneCount === 0) return onExit();
-    const app = document.getElementById('app');
-    if (app.querySelector('.exit-ask')) return;
-    const ask = h('div', { class: 'feedback bad exit-ask', role: 'alertdialog' },
-      h('h3', {}, `¿Salir de ${kind}?`),
-      h('p', {}, 'Vas a perder el avance de esta práctica.'),
-      h('button', { class: 'btn coral', onclick: onExit }, 'Sí, salir'),
-      h('button', { class: 'btn ghost', onclick: () => ask.remove() }, 'Seguir practicando'));
-    app.prepend(ask);
-    ask.querySelector('.ghost').focus();
-  }
-
   next();
+}
+
+function lessonKey(lesson) {
+  return `lesson:${lesson.id}`;
 }
 
 function runLesson(zone, lesson) {
   runPractice({
     exercises: lesson.exercises,
     kind: 'la lección',
+    saveKey: lessonKey(lesson),
     onExit: () => showZone(zoneMetaOf(zone)),
     onFirstTry: (ex, correct) => {
       if (!correct) {
@@ -331,7 +348,13 @@ function runLesson(zone, lesson) {
 
 // ---------- Repaso diario ----------
 // Hasta 10 ejercicios que "tocan" hoy, más 2 de lecciones ya vistas para no olvidarlas.
+function reviewKey() {
+  return `review:${S.todayKey()}`;
+}
+
 function buildMission() {
+  const saved = S.getPractice(reviewKey());
+  if (saved?.ids) return saved.ids.map(id => exerciseIndex.get(id)).filter(Boolean);
   const due = S.dueReviews().filter(id => exerciseIndex.has(id)).slice(0, 10);
   const seen = new Set(due);
   const pool = [...exerciseIndex.values()].filter(e => S.isLessonDone(e.lessonId) && !seen.has(e.ex.id));
@@ -348,6 +371,15 @@ function reviewCard() {
       h('p', { class: 'muted small' }, 'Mañana Zeidy te tiene otra misión.'));
   }
   const due = S.dueReviews().filter(id => exerciseIndex.has(id)).length;
+  const paused = S.getPractice(reviewKey());
+  if (paused) {
+    return h('div', { class: 'card review-card' },
+      h('div', { class: 'row' },
+        h('div', { style: { flex: '1' } },
+          h('b', {}, '🔁 Repaso a medias'),
+          h('p', { class: 'muted small' }, `Vas por ${paused.doneCount} de ${paused.total}. Seguí cuando tengás un ratito.`)),
+        h('button', { class: 'btn sun', style: { width: 'auto' }, onclick: showReview }, 'Seguir')));
+  }
   return h('div', { class: 'card review-card' },
     h('div', { class: 'row' },
       h('div', { style: { flex: '1' } },
@@ -370,9 +402,15 @@ function showReview() {
       zeidySays(`Hoy repasamos ${topics}. Lo que fallás vuelve pronto; lo que acertás se espacia más. Así se queda en la memoria.`),
       h('button', {
         class: 'btn sun',
-        onclick: () => runPractice({
+        onclick: () => {
+          if (!S.getPractice(reviewKey())) {
+            const ids = mission.map(m => m.ex.id);
+            S.savePractice(reviewKey(), { ids, queue: ids, firstTry: {}, doneCount: 0, total: ids.length });
+          }
+          runPractice({
           exercises: mission.map(m => ({ ...m.ex, context: `${m.zoneName} · ${m.lessonTitle}` })),
           kind: 'el repaso',
+          saveKey: reviewKey(),
           onExit: showMap,
           onFirstTry: (ex, correct) => S.reviewResult(ex.id, correct),
           onFinish: ({ total, right, score }) => {
@@ -388,8 +426,9 @@ function showReview() {
               zeidySays(score >= 80 ? '¡Very good! Se nota que lo estás aprendiendo de verdad.' : 'Bien hecho. Lo que costó vuelve mañana; así es como se aprende.'),
               h('button', { class: 'btn', onclick: showMap }, 'Volver al mapa')));
           }
-        })
-      }, `Empezar (${mission.length} ejercicios)`)
+          });
+        }
+      }, S.getPractice(reviewKey()) ? 'Seguir el repaso' : `Empezar (${mission.length} ejercicios)`)
     )
   );
 }
@@ -399,14 +438,16 @@ function showBoss(zone) {
   const boss = zone.boss;
   const chat = h('div', { class: 'chat' });
   const footer = h('div', { class: 'footer' });
-  let turn = 0;
-  let mistakes = 0;
-  S.logEvent('boss_start', { zoneId: zone.id });
+  const bossKey = `boss:${zone.id}`;
+  const saved = S.getPractice(bossKey);
+  let turn = Math.min(saved?.turn || 0, boss.turns.length - 1);
+  let mistakes = saved?.mistakes || 0;
+  S.logEvent(saved ? 'boss_resume' : 'boss_start', { zoneId: zone.id, turn });
 
-  function them(text) {
+  function them(text, quiet = false) {
     chat.append(h('div', { class: 'msg them' }, h('span', { class: 'who' }, boss.character), text,
       ' ', h('button', { class: 'speak', 'aria-label': 'Escuchar', onclick: () => speak(text) }, '🔊')));
-    speak(text);
+    if (!quiet) speak(text);
   }
   function me(text) {
     chat.append(h('div', { class: 'msg me' }, h('span', { class: 'who' }, 'Vos'), text));
@@ -431,9 +472,11 @@ function showBoss(zone) {
       me(o.text);
       turn++;
       if (turn < boss.turns.length) {
+        S.savePractice(bossKey, { turn, mistakes, total: boss.turns.length });
         footer.replaceChildren();
         setTimeout(ask, 700);
       } else {
+        S.clearPractice(bossKey);
         footer.replaceChildren();
         setTimeout(() => zoneComplete(zone, mistakes), 900);
       }
@@ -448,9 +491,15 @@ function showBoss(zone) {
     }
   }
 
+  // Si volvés a mitad de la conversación, se muestra lo que ya se habló.
+  for (const t of boss.turns.slice(0, turn)) {
+    them(t.say, true);
+    me(t.options[t.answer]);
+  }
   mount(
     topbar({ back: () => showZone(zoneMetaOf(zone)) }),
-    h('div', { class: 'stack', style: { marginBottom: '12px' } }, h('h2', {}, boss.title), zeidySays(boss.intro)),
+    h('div', { class: 'stack', style: { marginBottom: '12px' } }, h('h2', {}, boss.title),
+      zeidySays(turn ? `¡Seguimos donde quedamos! Ya llevás ${turn} de ${boss.turns.length} respuestas.` : boss.intro)),
     chat,
     footer
   );
