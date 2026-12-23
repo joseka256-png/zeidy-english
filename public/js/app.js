@@ -523,6 +523,7 @@ function zoneComplete(zone, mistakes) {
   const first = S.completeZone(zone.id);
   S.logEvent('boss_complete', { zoneId: zone.id, mistakes });
   playStamp();
+  if (zoneMetaOf(zone)?.special) setTimeout(() => speak('very good'), 1200); // el «Very good!» de Doña Zeidy
   mount(
     h('section', { class: 'result' },
       h('h1', {}, '¡Zona completada!'),

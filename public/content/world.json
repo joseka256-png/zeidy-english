@@ -81,9 +81,10 @@
           "id": "viaje-dona-zeidy",
           "name": "El viaje de Doña Zeidy",
           "situation": "Coffee, sugar & dreams",
-          "available": false,
+          "available": true,
           "special": true,
-          "situationEn": "Doña Zeidy's trip"
+          "situationEn": "Doña Zeidy's trip",
+          "file": "content/zones/viaje-dona-zeidy.json"
         }
       ]
     },

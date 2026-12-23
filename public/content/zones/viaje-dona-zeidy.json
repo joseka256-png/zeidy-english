@@ -1,0 +1,881 @@
+{
+  "id": "viaje-dona-zeidy",
+  "name": "El viaje de Doña Zeidy",
+  "place": "Un viaje de paseo a Estados Unidos",
+  "level": "A1",
+  "intro": "Este nivel es un homenaje a Doña Zeidy, la mamá de José: amó el inglés toda la vida, lo impulsó a aprenderlo y viajó tres veces a Estados Unidos. Acompañala en un viaje y aprendé sus palabras, con su propia voz.",
+  "lessons": [
+    {
+      "id": "zd-1",
+      "title": "Sus palabras de siempre",
+      "goal": "Aprender las palabras favoritas de Doña Zeidy",
+      "teach": {
+        "zeidy": "Este nivel es de Doña Zeidy, la mamá de José. Ella siempre amó el inglés y, aunque no tuvo la oportunidad de estudiarlo, nunca dejó de decir sus palabras favoritas. ¡Hoy las aprendés con su voz!",
+        "points": [
+          "coffee · sugar · banana · papaya · apple",
+          "good · very good · bye bye",
+          "hello · thank you",
+          "En Costa Rica decimos «banano»; en inglés es banana."
+        ],
+        "vocab": [
+          [
+            "coffee",
+            "café"
+          ],
+          [
+            "sugar",
+            "azúcar"
+          ],
+          [
+            "apple",
+            "manzana"
+          ],
+          [
+            "very good",
+            "¡muy bien!"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "coffee",
+          "options": [
+            "coffee",
+            "copy",
+            "cookie"
+          ],
+          "answer": 0,
+          "explain": "Doña Zeidy dijo «coffee»: café.",
+          "id": "zd-1-1"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "sugar",
+          "options": [
+            "sugar",
+            "summer",
+            "super"
+          ],
+          "answer": 0,
+          "explain": "Doña Zeidy dijo «sugar»: azúcar.",
+          "id": "zd-1-2"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "coffee",
+              "café"
+            ],
+            [
+              "sugar",
+              "azúcar"
+            ],
+            [
+              "apple",
+              "manzana"
+            ],
+            [
+              "banana",
+              "banano"
+            ]
+          ],
+          "id": "zd-1-3"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "banana",
+          "options": [
+            "banana",
+            "bandana",
+            "papaya"
+          ],
+          "answer": 0,
+          "explain": "Doña Zeidy dijo «banana»: banano.",
+          "id": "zd-1-4"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Qué significa «very good»?",
+          "options": [
+            "¡Muy bien!",
+            "Muy bueno el café",
+            "Buenos días"
+          ],
+          "answer": 0,
+          "explain": "«Very good!» es su frase favorita para felicitar.",
+          "id": "zd-1-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "apple",
+          "options": [
+            "apple",
+            "April",
+            "papaya"
+          ],
+          "answer": 0,
+          "explain": "Doña Zeidy dijo «apple»: manzana.",
+          "id": "zd-1-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo se despide Doña Zeidy?",
+          "options": [
+            "Bye bye!",
+            "Hello!",
+            "Good morning!"
+          ],
+          "answer": 0,
+          "explain": "«Bye bye» es una forma cariñosa de decir adiós.",
+          "id": "zd-1-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Muy bien, gracias",
+          "answer": "Very good, thank you",
+          "extra": [
+            "please"
+          ],
+          "explain": "«Very good» + «thank you».",
+          "id": "zd-1-8"
+        }
+      ],
+      "goalEn": "Learn Doña Zeidy's favorite words"
+    },
+    {
+      "id": "zd-2",
+      "title": "En el aeropuerto",
+      "goal": "Moverse por el aeropuerto con frases cortas",
+      "teach": {
+        "zeidy": "¡Doña Zeidy va de paseo a Estados Unidos! En el aeropuerto alcanza con frases cortas y amables. «Excuse me» abre cualquier pregunta.",
+        "points": [
+          "Excuse me, where is gate 5?",
+          "Here is my passport.",
+          "Thank you very much!",
+          "ticket · passport · gate · bathroom"
+        ],
+        "vocab": [
+          [
+            "Excuse me",
+            "Disculpe"
+          ],
+          [
+            "Where is…?",
+            "¿Dónde está…?"
+          ],
+          [
+            "gate",
+            "puerta (de abordaje)"
+          ],
+          [
+            "bathroom",
+            "baño"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Uní cada palabra con su significado",
+          "pairs": [
+            [
+              "passport",
+              "pasaporte"
+            ],
+            [
+              "ticket",
+              "boleto"
+            ],
+            [
+              "gate",
+              "puerta de abordaje"
+            ],
+            [
+              "bathroom",
+              "baño"
+            ]
+          ],
+          "id": "zd-2-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "Para pedir ayuda con cortesía decís primero…",
+          "options": [
+            "Excuse me",
+            "Bye bye",
+            "Very good"
+          ],
+          "answer": 0,
+          "explain": "«Excuse me» = disculpe.",
+          "id": "zd-2-2"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Dónde está el baño?",
+          "answer": "Where is the bathroom?",
+          "extra": [
+            "are"
+          ],
+          "explain": "Where is + lugar.",
+          "id": "zd-2-3"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí la puerta",
+          "say": "Your gate is number five.",
+          "options": [
+            "Puerta 5",
+            "Puerta 9",
+            "Puerta 15"
+          ],
+          "answer": 0,
+          "explain": "Dijo «gate… number five».",
+          "id": "zd-2-4"
+        },
+        {
+          "type": "choice",
+          "prompt": "Te piden el pasaporte. ¿Qué decís?",
+          "options": [
+            "Here is my passport.",
+            "Here my passport is.",
+            "Passport here me."
+          ],
+          "answer": 0,
+          "explain": "Here is + lo que entregás.",
+          "id": "zd-2-5"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "Where",
+            "are",
+            "gate",
+            "five?"
+          ],
+          "wrong": 1,
+          "fix": "is",
+          "explain": "Una puerta → Where is gate five?",
+          "id": "zd-2-6"
+        },
+        {
+          "type": "build",
+          "prompt": "Muchas gracias",
+          "answer": "Thank you very much",
+          "extra": [
+            "many"
+          ],
+          "explain": "«Muchas gracias» → Thank you very much.",
+          "id": "zd-2-7"
+        }
+      ],
+      "goalEn": "Find your way at the airport"
+    },
+    {
+      "id": "zd-3",
+      "title": "Migración",
+      "goal": "Responder con calma al oficial de migración",
+      "teach": {
+        "zeidy": "Llega el momento más nervioso del viaje: migración. Pero las preguntas son siempre las mismas y las respuestas pueden ser cortitas.",
+        "points": [
+          "Where are you from? → I'm from Costa Rica.",
+          "Why are you here? → I'm on vacation.",
+          "How long will you stay? → Two weeks.",
+          "Sorry, again please? (cuando no entendés)"
+        ],
+        "vocab": [
+          [
+            "vacation",
+            "vacaciones"
+          ],
+          [
+            "family",
+            "familia"
+          ],
+          [
+            "two weeks",
+            "dos semanas"
+          ],
+          [
+            "Sorry, again please?",
+            "¿Perdón, otra vez?"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "«Where are you from?»",
+          "options": [
+            "I'm from Costa Rica.",
+            "I'm in Costa Rica.",
+            "I'm Costa Rica from."
+          ],
+          "answer": 0,
+          "explain": "Origen → I'm from…",
+          "id": "zd-3-1"
+        },
+        {
+          "type": "choice",
+          "prompt": "«Why are you here?»",
+          "options": [
+            "I'm on vacation.",
+            "I'm on Costa Rica.",
+            "I'm here vacation."
+          ],
+          "answer": 0,
+          "explain": "Vacaciones → on vacation.",
+          "id": "zd-3-2"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí qué te preguntó",
+          "say": "How long will you stay?",
+          "options": [
+            "¿Cuánto tiempo se queda?",
+            "¿De dónde es?",
+            "¿Viaja sola?"
+          ],
+          "answer": 0,
+          "explain": "«How long…?» pregunta cuánto tiempo.",
+          "id": "zd-3-3"
+        },
+        {
+          "type": "build",
+          "prompt": "Estoy de vacaciones",
+          "answer": "I'm on vacation",
+          "extra": [
+            "in"
+          ],
+          "explain": "on vacation.",
+          "id": "zd-3-4"
+        },
+        {
+          "type": "choice",
+          "prompt": "No entendiste al oficial. ¿Qué decís?",
+          "options": [
+            "Sorry, again please?",
+            "Very good!",
+            "Bye bye!"
+          ],
+          "answer": 0,
+          "explain": "Pedí que repita con amabilidad.",
+          "id": "zd-3-5"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "am",
+            "visit",
+            "my",
+            "family"
+          ],
+          "wrong": 2,
+          "fix": "visiting",
+          "explain": "I am + -ing: I am visiting my family.",
+          "id": "zd-3-6"
+        },
+        {
+          "type": "build",
+          "prompt": "Voy a visitar a mi familia",
+          "answer": "I'm visiting my family",
+          "extra": [
+            "visit"
+          ],
+          "explain": "Plan → I'm visiting…",
+          "id": "zd-3-7"
+        }
+      ],
+      "goalEn": "Answer the immigration officer"
+    },
+    {
+      "id": "zd-4",
+      "title": "El primer desayuno",
+      "goal": "Pedir el desayuno con café y azúcar",
+      "teach": {
+        "zeidy": "¡Primer desayuno en Estados Unidos! Aquí las palabras de Doña Zeidy son las protagonistas: coffee y sugar.",
+        "points": [
+          "A coffee, please. · With sugar, please.",
+          "Can I have some eggs?",
+          "How much is it?",
+          "milk · eggs · bread · juice"
+        ],
+        "vocab": [
+          [
+            "coffee with sugar",
+            "café con azúcar"
+          ],
+          [
+            "eggs",
+            "huevos"
+          ],
+          [
+            "milk",
+            "leche"
+          ],
+          [
+            "How much is it?",
+            "¿Cuánto cuesta?"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "coffee",
+          "options": [
+            "coffee",
+            "toffee",
+            "cookie"
+          ],
+          "answer": 0,
+          "explain": "Doña Zeidy dijo «coffee».",
+          "id": "zd-4-1"
+        },
+        {
+          "type": "build",
+          "prompt": "Un café con azúcar, por favor",
+          "answer": "A coffee with sugar, please",
+          "extra": [
+            "of"
+          ],
+          "explain": "coffee with sugar.",
+          "id": "zd-4-2"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "sugar",
+          "options": [
+            "sugar",
+            "shower",
+            "sure"
+          ],
+          "answer": 0,
+          "explain": "Doña Zeidy dijo «sugar».",
+          "id": "zd-4-3"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada desayuno con su significado",
+          "pairs": [
+            [
+              "eggs",
+              "huevos"
+            ],
+            [
+              "bread",
+              "pan"
+            ],
+            [
+              "milk",
+              "leche"
+            ],
+            [
+              "juice",
+              "jugo"
+            ]
+          ],
+          "id": "zd-4-4"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo pedís unos huevos?",
+          "options": [
+            "Can I have some eggs, please?",
+            "Can I has some eggs?",
+            "Eggs me, please."
+          ],
+          "answer": 0,
+          "explain": "Can I have…?",
+          "id": "zd-4-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí el precio",
+          "say": "That's eight dollars, please.",
+          "options": [
+            "$8",
+            "$18",
+            "$80"
+          ],
+          "answer": 0,
+          "explain": "Dijo «eight dollars».",
+          "id": "zd-4-6"
+        },
+        {
+          "type": "choice",
+          "prompt": "¿Cómo preguntás el precio?",
+          "options": [
+            "How much is it?",
+            "How many is it?",
+            "How much it is?"
+          ],
+          "answer": 0,
+          "explain": "Precio → How much is it?",
+          "id": "zd-4-7"
+        }
+      ],
+      "goalEn": "Order breakfast with coffee and sugar"
+    },
+    {
+      "id": "zd-5",
+      "title": "De compras",
+      "goal": "Comprar fruta y preguntar precios",
+      "teach": {
+        "zeidy": "En el supermercado Doña Zeidy busca sus frutas: banana, papaya y apple. ¡A practicar cantidades y precios!",
+        "points": [
+          "I'd like two bananas, please.",
+          "Do you have papaya?",
+          "How much are the apples?",
+          "one apple · two apples · three bananas"
+        ],
+        "vocab": [
+          [
+            "I'd like…",
+            "Me gustaría…"
+          ],
+          [
+            "Do you have…?",
+            "¿Tiene…?"
+          ],
+          [
+            "apples",
+            "manzanas"
+          ],
+          [
+            "bananas",
+            "bananos"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "banana",
+          "options": [
+            "banana",
+            "papaya",
+            "panama"
+          ],
+          "answer": 0,
+          "explain": "Doña Zeidy dijo «banana».",
+          "id": "zd-5-1"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "apple",
+          "options": [
+            "apple",
+            "able",
+            "maple"
+          ],
+          "answer": 0,
+          "explain": "Doña Zeidy dijo «apple».",
+          "id": "zd-5-2"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: I'd like two ___, please.",
+          "options": [
+            "bananas",
+            "banana",
+            "bananaes"
+          ],
+          "answer": 0,
+          "explain": "Dos → plural: bananas.",
+          "id": "zd-5-3"
+        },
+        {
+          "type": "build",
+          "prompt": "¿Tiene papaya?",
+          "answer": "Do you have papaya?",
+          "extra": [
+            "has"
+          ],
+          "explain": "Do you have…?",
+          "id": "zd-5-4"
+        },
+        {
+          "type": "choice",
+          "prompt": "Completá: How much ___ the apples?",
+          "options": [
+            "are",
+            "is",
+            "do"
+          ],
+          "answer": 0,
+          "explain": "Plural → are.",
+          "id": "zd-5-5"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí el precio",
+          "say": "The apples are one dollar each.",
+          "options": [
+            "Un dólar cada una",
+            "Un dólar todas",
+            "Diez dólares"
+          ],
+          "answer": 0,
+          "explain": "«one dollar each» → un dólar cada una.",
+          "id": "zd-5-6"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "I",
+            "want",
+            "three",
+            "apple"
+          ],
+          "wrong": 3,
+          "fix": "apples",
+          "explain": "Tres → plural: apples.",
+          "id": "zd-5-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Me gustaría una papaya grande",
+          "answer": "I'd like a big papaya",
+          "extra": [
+            "want"
+          ],
+          "explain": "Cortés: I'd like…",
+          "id": "zd-5-8"
+        }
+      ],
+      "goalEn": "Buy fruit and ask how much"
+    },
+    {
+      "id": "zd-6",
+      "title": "El regreso",
+      "goal": "Despedirse y contar cómo estuvo el viaje",
+      "teach": {
+        "zeidy": "Se acaba el viaje y toca despedirse. Doña Zeidy tiene sus palabras listas: bye bye y very good. ¡Y vos también!",
+        "points": [
+          "How was your trip? → It was very good!",
+          "Thank you for everything.",
+          "See you soon! · Bye bye!",
+          "I love… (me encanta)"
+        ],
+        "vocab": [
+          [
+            "How was your trip?",
+            "¿Cómo estuvo el viaje?"
+          ],
+          [
+            "It was very good!",
+            "¡Estuvo muy bien!"
+          ],
+          [
+            "See you soon",
+            "Nos vemos pronto"
+          ],
+          [
+            "for everything",
+            "por todo"
+          ]
+        ]
+      },
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "«How was your trip?»",
+          "options": [
+            "It was very good!",
+            "It is very good tomorrow.",
+            "Was very good it."
+          ],
+          "answer": 0,
+          "explain": "Pasado → It was…",
+          "id": "zd-6-1"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "very good",
+          "options": [
+            "very good",
+            "very wood",
+            "very cool"
+          ],
+          "answer": 0,
+          "explain": "Doña Zeidy dijo «very good!».",
+          "id": "zd-6-2"
+        },
+        {
+          "type": "build",
+          "prompt": "Gracias por todo",
+          "answer": "Thank you for everything",
+          "extra": [
+            "all"
+          ],
+          "explain": "for everything.",
+          "id": "zd-6-3"
+        },
+        {
+          "type": "choice",
+          "prompt": "Para despedirte con cariño decís…",
+          "options": [
+            "Bye bye! See you soon!",
+            "Hello! Nice to meet you!",
+            "Excuse me, where is gate 5?"
+          ],
+          "answer": 0,
+          "explain": "Despedida → Bye bye, see you soon.",
+          "id": "zd-6-4"
+        },
+        {
+          "type": "listen",
+          "prompt": "Escuchá y elegí lo que dice",
+          "say": "good",
+          "options": [
+            "good",
+            "food",
+            "wood"
+          ],
+          "answer": 0,
+          "explain": "Doña Zeidy dijo «good».",
+          "id": "zd-6-5"
+        },
+        {
+          "type": "match",
+          "prompt": "Uní cada frase con su significado",
+          "pairs": [
+            [
+              "See you soon",
+              "Nos vemos pronto"
+            ],
+            [
+              "It was very good",
+              "Estuvo muy bien"
+            ],
+            [
+              "Thank you for everything",
+              "Gracias por todo"
+            ],
+            [
+              "Have a nice trip",
+              "Buen viaje"
+            ]
+          ],
+          "id": "zd-6-6"
+        },
+        {
+          "type": "error",
+          "prompt": "Tocá la palabra que está mal",
+          "words": [
+            "The",
+            "trip",
+            "is",
+            "very",
+            "good",
+            "yesterday"
+          ],
+          "wrong": 2,
+          "fix": "was",
+          "explain": "Ayer → pasado: was.",
+          "id": "zd-6-7"
+        },
+        {
+          "type": "build",
+          "prompt": "Me encantó el viaje",
+          "answer": "I loved the trip",
+          "extra": [
+            "love"
+          ],
+          "explain": "Pasado → loved.",
+          "id": "zd-6-8"
+        }
+      ],
+      "goalEn": "Say goodbye and tell how the trip was"
+    }
+  ],
+  "boss": {
+    "title": "Jefe final: el desayuno de Doña Zeidy",
+    "character": "Linda, la mesera",
+    "intro": "Último desayuno antes de volver a Costa Rica. Ayudá a Doña Zeidy a pedir, pagar y despedirse con sus palabras.",
+    "turns": [
+      {
+        "say": "Good morning! What would you like to drink?",
+        "options": [
+          "A coffee with sugar, please.",
+          "A coffee of sugar, please.",
+          "Coffee sugar me, please."
+        ],
+        "answer": 0,
+        "explain": "coffee with sugar."
+      },
+      {
+        "say": "Sure! Anything to eat?",
+        "options": [
+          "Can I have some eggs and a banana, please?",
+          "Can I has some eggs and a banana?",
+          "Eggs and banana me, please."
+        ],
+        "answer": 0,
+        "explain": "Can I have…?"
+      },
+      {
+        "say": "Here you go. Where are you from?",
+        "options": [
+          "I'm from Costa Rica.",
+          "I'm in Costa Rica from.",
+          "I from Costa Rica."
+        ],
+        "answer": 0,
+        "explain": "I'm from…"
+      },
+      {
+        "say": "Costa Rica! How was your trip?",
+        "options": [
+          "It was very good, thank you!",
+          "It is very good yesterday!",
+          "Was very good it."
+        ],
+        "answer": 0,
+        "explain": "Pasado → It was very good."
+      },
+      {
+        "say": "That's twelve dollars, please.",
+        "options": [
+          "Here you are. Thank you very much!",
+          "Here you is. Thank you very many!",
+          "Here. Thanks you much."
+        ],
+        "answer": 0,
+        "explain": "Here you are; thank you very much."
+      },
+      {
+        "say": "Have a nice trip home!",
+        "options": [
+          "Thank you! Bye bye!",
+          "Thank you! Hello!",
+          "Thank you! Good morning!"
+        ],
+        "answer": 0,
+        "explain": "La despedida de Doña Zeidy: Bye bye!"
+      }
+    ],
+    "id": "zd-boss"
+  },
+  "stamp": {
+    "name": "ZEI",
+    "label": "Doña Zeidy",
+    "zeidy": "¡Acompañaste a Doña Zeidy en su viaje y aprendiste sus palabras con su propia voz! Very good!"
+  }
+}
