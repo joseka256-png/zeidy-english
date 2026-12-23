@@ -2,7 +2,13 @@
 
 let englishVoice = null;
 // Grabaciones de Doña Zeidy: texto → archivo. Si una frase está grabada, suena su voz en vez de la automática.
+// Por ahora su voz suena solo dentro del nivel especial «El viaje de Doña Zeidy».
 const recordings = new Map();
+let donaZeidyVoice = false;
+
+export function setDonaZeidyVoice(on) {
+  donaZeidyVoice = Boolean(on);
+}
 
 function pickVoice() {
   if (!('speechSynthesis' in window)) return;
@@ -34,6 +40,7 @@ export function hasRecording(text) {
 }
 
 function playRecording(text) {
+  if (!donaZeidyVoice) return false;
   const audio = recordings.get(keyOf(text));
   if (!audio) return false;
   try {
@@ -88,7 +95,7 @@ function chime(notes) {
 // En los juegos rápidos va sin voz ({ voice: false }) para que no se encimen.
 export function playCorrect({ voice = true } = {}) {
   chime([[660, 0, 0.12], [880, 0.1, 0.2]]);
-  if (!voice) return;
+  if (!voice || !donaZeidyVoice) return;
   const phrase = hasRecording('good') && Math.random() < 0.3 ? 'good' : 'very good';
   // Si la voz automática está leyendo la respuesta, Doña Zeidy espera a que termine (máximo 6 s).
   let waited = 0;

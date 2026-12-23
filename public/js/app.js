@@ -1,6 +1,6 @@
 // Zeidy English: pantallas y flujo del juego.
 import { h, mount, zeidySays, shuffle } from './ui.js';
-import { speak, playCorrect, playWrong, playStamp, setRecordings } from './audio.js';
+import { speak, playCorrect, playWrong, playStamp, setRecordings, setDonaZeidyVoice } from './audio.js';
 import * as S from './state.js';
 import { createChoice } from './games/choice.js';
 import { createBuild } from './games/build.js';
@@ -103,6 +103,7 @@ function zoneGate(zone) {
 }
 
 function showMap() {
+  setDonaZeidyVoice(false);
   S.touchDay();
   S.dropOldReviews();
   const st = S.getState();
@@ -151,6 +152,7 @@ function accountFooter() {
 
 // ---------- Zona ----------
 async function showZone(zoneMeta) {
+  setDonaZeidyVoice(Boolean(zoneMeta.special));
   const zone = await loadZone(zoneMeta);
   S.logEvent('zone_open', { zoneId: zone.id });
   let unlocked = true;
