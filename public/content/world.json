@@ -1,6 +1,5 @@
 {
   "title": "Zeidy English",
-  "veryGoodAudio": null,
   "acts": [
     {
       "id": "acto-1",
@@ -143,5 +142,13 @@
         }
       ]
     }
-  ]
+  ],
+  "recordings": {
+    "very good": "audio/zeidy/very-good.mp3",
+    "good": "audio/zeidy/good.mp3",
+    "sugar": "audio/zeidy/sugar.mp3",
+    "banana": "audio/zeidy/banana.mp3",
+    "apple": "audio/zeidy/apple.mp3",
+    "coffee": "audio/zeidy/coffee.mp3"
+  }
 }

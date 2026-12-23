@@ -1,6 +1,6 @@
 // Zeidy English: pantallas y flujo del juego.
 import { h, mount, zeidySays, shuffle } from './ui.js';
-import { speak, playCorrect, playWrong, playStamp, setVeryGoodAudio } from './audio.js';
+import { speak, playCorrect, playWrong, playStamp, setRecordings } from './audio.js';
 import * as S from './state.js';
 import { createChoice } from './games/choice.js';
 import { createBuild } from './games/build.js';
@@ -479,7 +479,7 @@ function showBoss(zone) {
 
   function answer(t, o) {
     if (o.i === t.answer) {
-      playCorrect();
+      playCorrect({ voice: false });
       me(o.text);
       turn++;
       if (turn < boss.turns.length) {
@@ -717,7 +717,7 @@ initPulperia({
 async function boot() {
   try {
     world = await loadJSON('content/world.json');
-    if (world.veryGoodAudio) setVeryGoodAudio(world.veryGoodAudio);
+    setRecordings(world.recordings);
     for (const z of allZones().filter(z => z.available && z.file)) {
       const zone = await loadZone(z);
       for (const lesson of zone.lessons) {

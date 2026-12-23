@@ -175,7 +175,7 @@ function playRain(game) {
             scoreEl.textContent = `⭐ ${score}`;
             duration = Math.max(2800, duration * 0.94);
             drop.classList.add('caught');
-            playCorrect();
+            playCorrect({ voice: false });
             speak(word.en);
             setTimeout(next, 450);
           } else {
@@ -269,7 +269,7 @@ function playClock(game) {
             scoreEl.textContent = `⭐ ${score}`;
             flash.textContent = streak >= 5 ? `🔥 ¡Racha de ${streak}! Valen doble` : '✓';
             e.currentTarget.classList.add('right');
-            playCorrect();
+            playCorrect({ voice: false });
             setTimeout(next, 250);
           } else {
             streak = 0;

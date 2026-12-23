@@ -1,7 +1,8 @@
 // Voz en inglés (síntesis del navegador) y sonidos de acierto.
 
-let veryGoodSrc = null;
 let englishVoice = null;
+// Grabaciones de Doña Zeidy: texto → archivo. Si una frase está grabada, suena su voz en vez de la automática.
+const recordings = new Map();
 
 function pickVoice() {
   if (!('speechSynthesis' in window)) return;
@@ -18,8 +19,30 @@ if ('speechSynthesis' in window) {
   speechSynthesis.addEventListener?.('voiceschanged', pickVoice);
 }
 
-export function setVeryGoodAudio(src) {
-  veryGoodSrc = src;
+const keyOf = text => String(text).toLowerCase().replace(/[^a-z ]/g, '').replace(/\s+/g, ' ').trim();
+
+export function setRecordings(map) {
+  for (const [text, src] of Object.entries(map || {})) {
+    const audio = new Audio(src);
+    audio.preload = 'auto';
+    recordings.set(keyOf(text), audio);
+  }
+}
+
+export function hasRecording(text) {
+  return recordings.has(keyOf(text));
+}
+
+function playRecording(text) {
+  const audio = recordings.get(keyOf(text));
+  if (!audio) return false;
+  try {
+    audio.currentTime = 0;
+    audio.play().catch(() => {});
+  } catch {
+    return false;
+  }
+  return true;
 }
 
 export function canSpeak() {
@@ -27,8 +50,9 @@ export function canSpeak() {
 }
 
 export function speak(text, rate = 0.9) {
+  if (canSpeak()) speechSynthesis.cancel();
+  if (playRecording(text)) return;
   if (!canSpeak()) return;
-  speechSynthesis.cancel();
   const utterance = new SpeechSynthesisUtterance(text);
   utterance.lang = 'en-US';
   utterance.rate = rate;
@@ -60,14 +84,22 @@ function chime(notes) {
   }
 }
 
-// Acierto: si existe la grabación de Doña Zeidy diciendo "Very good!", se usa; si no, un sonido alegre.
-export function playCorrect() {
-  if (veryGoodSrc) {
-    const audio = new Audio(veryGoodSrc);
-    audio.play().catch(() => chime([[660, 0, 0.15], [880, 0.12, 0.25]]));
-    return;
-  }
-  chime([[660, 0, 0.15], [880, 0.12, 0.25]]);
+// Acierto: un sonido alegre y, si está grabada, la voz de Doña Zeidy («Very good!» y a veces «Good!»).
+// En los juegos rápidos va sin voz ({ voice: false }) para que no se encimen.
+export function playCorrect({ voice = true } = {}) {
+  chime([[660, 0, 0.12], [880, 0.1, 0.2]]);
+  if (!voice) return;
+  const phrase = hasRecording('good') && Math.random() < 0.3 ? 'good' : 'very good';
+  // Si la voz automática está leyendo la respuesta, Doña Zeidy espera a que termine (máximo 6 s).
+  let waited = 0;
+  const tryPlay = () => {
+    if (canSpeak() && (speechSynthesis.speaking || speechSynthesis.pending) && waited < 6000) {
+      waited += 150;
+      return setTimeout(tryPlay, 150);
+    }
+    playRecording(phrase);
+  };
+  setTimeout(tryPlay, 300);
 }
 
 export function playWrong() {

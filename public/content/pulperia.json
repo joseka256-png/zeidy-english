@@ -3932,9 +3932,206 @@
    "id": "vocabulario",
    "icon": "🧺",
    "name": "Vocabulario por temas",
-   "desc": "16 temas: familia, comida, ropa, clima, viajes, salud, compras y más.",
+   "desc": "Las palabras de Doña Zeidy y 16 temas: familia, comida, ropa, clima, viajes, salud, compras y más.",
    "free": true,
    "batches": [
+    {
+     "id": "pu-voc-dona-zeidy",
+     "title": "Las palabras de Doña Zeidy",
+     "subtitle": "Nivel A1 · sugar, banana, apple, coffee…",
+     "cards": [
+      {
+       "es": "azúcar",
+       "en": "sugar",
+       "say": "sugar",
+       "note": "🎙️ Con la voz de Doña Zeidy"
+      },
+      {
+       "es": "banano",
+       "en": "banana",
+       "say": "banana",
+       "note": "🎙️ Con la voz de Doña Zeidy"
+      },
+      {
+       "es": "manzana",
+       "en": "apple",
+       "say": "apple",
+       "note": "🎙️ Con la voz de Doña Zeidy"
+      },
+      {
+       "es": "café",
+       "en": "coffee",
+       "say": "coffee",
+       "note": "🎙️ Con la voz de Doña Zeidy"
+      },
+      {
+       "es": "bien, bueno",
+       "en": "good",
+       "say": "good",
+       "note": "🎙️ Con la voz de Doña Zeidy"
+      },
+      {
+       "es": "papaya",
+       "en": "papaya",
+       "say": "papaya",
+       "note": null
+      },
+      {
+       "es": "¡muy bien!",
+       "en": "very good",
+       "say": "very good",
+       "note": "🎙️ Con la voz de Doña Zeidy"
+      },
+      {
+       "es": "adiós",
+       "en": "bye bye",
+       "say": "bye bye",
+       "note": null
+      },
+      {
+       "es": "hola",
+       "en": "hello",
+       "say": "hello",
+       "note": null
+      },
+      {
+       "es": "gracias",
+       "en": "thank you",
+       "say": "thank you",
+       "note": null
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «azúcar» en inglés?",
+       "options": [
+        "sugar",
+        "banana",
+        "coffee"
+       ],
+       "answer": 0,
+       "explain": "«azúcar» es «sugar».",
+       "id": "pu-voc-dona-zeidy-1"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «banano» en inglés?",
+       "options": [
+        "coffee",
+        "banana",
+        "papaya"
+       ],
+       "answer": 1,
+       "explain": "«banano» es «banana».",
+       "id": "pu-voc-dona-zeidy-2"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Cómo se dice «manzana» en inglés?",
+       "options": [
+        "apple",
+        "banana",
+        "sugar"
+       ],
+       "answer": 0,
+       "explain": "«manzana» es «apple».",
+       "id": "pu-voc-dona-zeidy-3"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «coffee»?",
+       "options": [
+        "azúcar",
+        "café",
+        "adiós"
+       ],
+       "answer": 1,
+       "explain": "«coffee» es «café».",
+       "id": "pu-voc-dona-zeidy-4"
+      },
+      {
+       "type": "choice",
+       "prompt": "¿Qué significa «good»?",
+       "options": [
+        "adiós",
+        "bien, bueno",
+        "banano"
+       ],
+       "answer": 1,
+       "explain": "«good» es «bien, bueno».",
+       "id": "pu-voc-dona-zeidy-5"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "apple",
+        "papaya",
+        "banana"
+       ],
+       "answer": 1,
+       "explain": "Dijo «papaya» (papaya).",
+       "say": "papaya",
+       "id": "pu-voc-dona-zeidy-6"
+      },
+      {
+       "type": "listen",
+       "prompt": "Escuchá y elegí lo que dice",
+       "options": [
+        "thank you",
+        "very good",
+        "apple"
+       ],
+       "answer": 1,
+       "explain": "Dijo «very good» (¡muy bien!).",
+       "say": "very good",
+       "id": "pu-voc-dona-zeidy-7"
+      },
+      {
+       "type": "match",
+       "prompt": "Uní cada palabra con su significado",
+       "pairs": [
+        [
+         "very good",
+         "¡muy bien!"
+        ],
+        [
+         "bye bye",
+         "adiós"
+        ],
+        [
+         "hello",
+         "hola"
+        ],
+        [
+         "thank you",
+         "gracias"
+        ]
+       ],
+       "id": "pu-voc-dona-zeidy-8"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "bye bye",
+       "answer": "bye bye",
+       "hint": "Pista: significa «adiós».",
+       "explain": "«adiós» = bye bye.",
+       "id": "pu-voc-dona-zeidy-9"
+      },
+      {
+       "type": "write",
+       "prompt": "Escuchá y escribí lo que oís",
+       "say": "hello",
+       "answer": "hello",
+       "hint": "Pista: significa «hola».",
+       "explain": "«hola» = hello.",
+       "id": "pu-voc-dona-zeidy-10"
+      }
+     ],
+     "level": "A1"
+    },
     {
      "id": "pu-voc-familia",
      "title": "La familia",
@@ -3943,52 +4140,62 @@
       {
        "es": "madre",
        "en": "mother",
-       "say": "mother"
+       "say": "mother",
+       "note": null
       },
       {
        "es": "padre",
        "en": "father",
-       "say": "father"
+       "say": "father",
+       "note": null
       },
       {
        "es": "hermana",
        "en": "sister",
-       "say": "sister"
+       "say": "sister",
+       "note": null
       },
       {
        "es": "hermano",
        "en": "brother",
-       "say": "brother"
+       "say": "brother",
+       "note": null
       },
       {
        "es": "abuela",
        "en": "grandmother",
-       "say": "grandmother"
+       "say": "grandmother",
+       "note": null
       },
       {
        "es": "abuelo",
        "en": "grandfather",
-       "say": "grandfather"
+       "say": "grandfather",
+       "note": null
       },
       {
        "es": "tía",
        "en": "aunt",
-       "say": "aunt"
+       "say": "aunt",
+       "note": null
       },
       {
        "es": "tío",
        "en": "uncle",
-       "say": "uncle"
+       "say": "uncle",
+       "note": null
       },
       {
        "es": "primo, prima",
        "en": "cousin",
-       "say": "cousin"
+       "say": "cousin",
+       "note": null
       },
       {
        "es": "hija",
        "en": "daughter",
-       "say": "daughter"
+       "say": "daughter",
+       "note": null
       }
      ],
      "exercises": [
@@ -4130,52 +4337,62 @@
       {
        "es": "rojo",
        "en": "red",
-       "say": "red"
+       "say": "red",
+       "note": null
       },
       {
        "es": "azul",
        "en": "blue",
-       "say": "blue"
+       "say": "blue",
+       "note": null
       },
       {
        "es": "verde",
        "en": "green",
-       "say": "green"
+       "say": "green",
+       "note": null
       },
       {
        "es": "amarillo",
        "en": "yellow",
-       "say": "yellow"
+       "say": "yellow",
+       "note": null
       },
       {
        "es": "negro",
        "en": "black",
-       "say": "black"
+       "say": "black",
+       "note": null
       },
       {
        "es": "blanco",
        "en": "white",
-       "say": "white"
+       "say": "white",
+       "note": null
       },
       {
        "es": "anaranjado",
        "en": "orange",
-       "say": "orange"
+       "say": "orange",
+       "note": null
       },
       {
        "es": "morado",
        "en": "purple",
-       "say": "purple"
+       "say": "purple",
+       "note": null
       },
       {
        "es": "rosado",
        "en": "pink",
-       "say": "pink"
+       "say": "pink",
+       "note": null
       },
       {
        "es": "café (color)",
        "en": "brown",
-       "say": "brown"
+       "say": "brown",
+       "note": null
       }
      ],
      "exercises": [
@@ -4317,52 +4534,62 @@
       {
        "es": "pan",
        "en": "bread",
-       "say": "bread"
+       "say": "bread",
+       "note": null
       },
       {
        "es": "arroz",
        "en": "rice",
-       "say": "rice"
+       "say": "rice",
+       "note": null
       },
       {
        "es": "frijoles",
        "en": "beans",
-       "say": "beans"
+       "say": "beans",
+       "note": null
       },
       {
        "es": "pollo",
        "en": "chicken",
-       "say": "chicken"
+       "say": "chicken",
+       "note": null
       },
       {
        "es": "huevo",
        "en": "egg",
-       "say": "egg"
+       "say": "egg",
+       "note": null
       },
       {
        "es": "queso",
        "en": "cheese",
-       "say": "cheese"
+       "say": "cheese",
+       "note": null
       },
       {
        "es": "agua",
        "en": "water",
-       "say": "water"
+       "say": "water",
+       "note": null
       },
       {
        "es": "jugo",
        "en": "juice",
-       "say": "juice"
+       "say": "juice",
+       "note": null
       },
       {
        "es": "leche",
        "en": "milk",
-       "say": "milk"
+       "say": "milk",
+       "note": null
       },
       {
        "es": "azúcar",
        "en": "sugar",
-       "say": "sugar"
+       "say": "sugar",
+       "note": "🎙️ Con la voz de Doña Zeidy"
       }
      ],
      "exercises": [
@@ -4504,52 +4731,62 @@
       {
        "es": "cabeza",
        "en": "head",
-       "say": "head"
+       "say": "head",
+       "note": null
       },
       {
        "es": "mano",
        "en": "hand",
-       "say": "hand"
+       "say": "hand",
+       "note": null
       },
       {
        "es": "pie",
        "en": "foot",
-       "say": "foot"
+       "say": "foot",
+       "note": null
       },
       {
        "es": "ojo",
        "en": "eye",
-       "say": "eye"
+       "say": "eye",
+       "note": null
       },
       {
        "es": "boca",
        "en": "mouth",
-       "say": "mouth"
+       "say": "mouth",
+       "note": null
       },
       {
        "es": "oreja",
        "en": "ear",
-       "say": "ear"
+       "say": "ear",
+       "note": null
       },
       {
        "es": "nariz",
        "en": "nose",
-       "say": "nose"
+       "say": "nose",
+       "note": null
       },
       {
        "es": "brazo",
        "en": "arm",
-       "say": "arm"
+       "say": "arm",
+       "note": null
       },
       {
        "es": "pierna",
        "en": "leg",
-       "say": "leg"
+       "say": "leg",
+       "note": null
       },
       {
        "es": "espalda",
        "en": "back",
-       "say": "back"
+       "say": "back",
+       "note": null
       }
      ],
      "exercises": [
@@ -4691,52 +4928,62 @@
       {
        "es": "camisa",
        "en": "shirt",
-       "say": "shirt"
+       "say": "shirt",
+       "note": null
       },
       {
        "es": "pantalón",
        "en": "pants",
-       "say": "pants"
+       "say": "pants",
+       "note": null
       },
       {
        "es": "vestido",
        "en": "dress",
-       "say": "dress"
+       "say": "dress",
+       "note": null
       },
       {
        "es": "zapatos",
        "en": "shoes",
-       "say": "shoes"
+       "say": "shoes",
+       "note": null
       },
       {
        "es": "sombrero, gorra",
        "en": "hat",
-       "say": "hat"
+       "say": "hat",
+       "note": null
       },
       {
        "es": "chaqueta",
        "en": "jacket",
-       "say": "jacket"
+       "say": "jacket",
+       "note": null
       },
       {
        "es": "medias",
        "en": "socks",
-       "say": "socks"
+       "say": "socks",
+       "note": null
       },
       {
        "es": "enagua, falda",
        "en": "skirt",
-       "say": "skirt"
+       "say": "skirt",
+       "note": null
       },
       {
        "es": "suéter",
        "en": "sweater",
-       "say": "sweater"
+       "say": "sweater",
+       "note": null
       },
       {
        "es": "faja, cinturón",
        "en": "belt",
-       "say": "belt"
+       "say": "belt",
+       "note": null
       }
      ],
      "exercises": [
@@ -4878,52 +5125,62 @@
       {
        "es": "cocina",
        "en": "kitchen",
-       "say": "kitchen"
+       "say": "kitchen",
+       "note": null
       },
       {
        "es": "cuarto",
        "en": "bedroom",
-       "say": "bedroom"
+       "say": "bedroom",
+       "note": null
       },
       {
        "es": "baño",
        "en": "bathroom",
-       "say": "bathroom"
+       "say": "bathroom",
+       "note": null
       },
       {
        "es": "sala",
        "en": "living room",
-       "say": "living room"
+       "say": "living room",
+       "note": null
       },
       {
        "es": "puerta",
        "en": "door",
-       "say": "door"
+       "say": "door",
+       "note": null
       },
       {
        "es": "ventana",
        "en": "window",
-       "say": "window"
+       "say": "window",
+       "note": null
       },
       {
        "es": "mesa",
        "en": "table",
-       "say": "table"
+       "say": "table",
+       "note": null
       },
       {
        "es": "silla",
        "en": "chair",
-       "say": "chair"
+       "say": "chair",
+       "note": null
       },
       {
        "es": "cama",
        "en": "bed",
-       "say": "bed"
+       "say": "bed",
+       "note": null
       },
       {
        "es": "techo",
        "en": "roof",
-       "say": "roof"
+       "say": "roof",
+       "note": null
       }
      ],
      "exercises": [
@@ -5065,52 +5322,62 @@
       {
        "es": "soleado",
        "en": "sunny",
-       "say": "sunny"
+       "say": "sunny",
+       "note": null
       },
       {
        "es": "lluvioso",
        "en": "rainy",
-       "say": "rainy"
+       "say": "rainy",
+       "note": null
       },
       {
        "es": "nublado",
        "en": "cloudy",
-       "say": "cloudy"
+       "say": "cloudy",
+       "note": null
       },
       {
        "es": "ventoso",
        "en": "windy",
-       "say": "windy"
+       "say": "windy",
+       "note": null
       },
       {
        "es": "caliente, caluroso",
        "en": "hot",
-       "say": "hot"
+       "say": "hot",
+       "note": null
       },
       {
        "es": "frío",
        "en": "cold",
-       "say": "cold"
+       "say": "cold",
+       "note": null
       },
       {
        "es": "tormenta",
        "en": "storm",
-       "say": "storm"
+       "say": "storm",
+       "note": null
       },
       {
        "es": "lluvia",
        "en": "rain",
-       "say": "rain"
+       "say": "rain",
+       "note": null
       },
       {
        "es": "neblina",
        "en": "fog",
-       "say": "fog"
+       "say": "fog",
+       "note": null
       },
       {
        "es": "arcoíris",
        "en": "rainbow",
-       "say": "rainbow"
+       "say": "rainbow",
+       "note": null
       }
      ],
      "exercises": [
@@ -5252,52 +5519,62 @@
       {
        "es": "perro",
        "en": "dog",
-       "say": "dog"
+       "say": "dog",
+       "note": null
       },
       {
        "es": "gato",
        "en": "cat",
-       "say": "cat"
+       "say": "cat",
+       "note": null
       },
       {
        "es": "pájaro",
        "en": "bird",
-       "say": "bird"
+       "say": "bird",
+       "note": null
       },
       {
        "es": "caballo",
        "en": "horse",
-       "say": "horse"
+       "say": "horse",
+       "note": null
       },
       {
        "es": "vaca",
        "en": "cow",
-       "say": "cow"
+       "say": "cow",
+       "note": null
       },
       {
        "es": "mono",
        "en": "monkey",
-       "say": "monkey"
+       "say": "monkey",
+       "note": null
       },
       {
        "es": "tortuga",
        "en": "turtle",
-       "say": "turtle"
+       "say": "turtle",
+       "note": null
       },
       {
        "es": "serpiente",
        "en": "snake",
-       "say": "snake"
+       "say": "snake",
+       "note": null
       },
       {
        "es": "mariposa",
        "en": "butterfly",
-       "say": "butterfly"
+       "say": "butterfly",
+       "note": null
       },
       {
        "es": "pez",
        "en": "fish",
-       "say": "fish"
+       "say": "fish",
+       "note": null
       }
      ],
      "exercises": [
@@ -5439,52 +5716,62 @@
       {
        "es": "maestro, maestra",
        "en": "teacher",
-       "say": "teacher"
+       "say": "teacher",
+       "note": null
       },
       {
        "es": "doctor, doctora",
        "en": "doctor",
-       "say": "doctor"
+       "say": "doctor",
+       "note": null
       },
       {
        "es": "enfermero, enfermera",
        "en": "nurse",
-       "say": "nurse"
+       "say": "nurse",
+       "note": null
       },
       {
        "es": "chofer",
        "en": "driver",
-       "say": "driver"
+       "say": "driver",
+       "note": null
       },
       {
        "es": "cocinero, cocinera",
        "en": "cook",
-       "say": "cook"
+       "say": "cook",
+       "note": null
       },
       {
        "es": "agricultor",
        "en": "farmer",
-       "say": "farmer"
+       "say": "farmer",
+       "note": null
       },
       {
        "es": "salonero, mesero",
        "en": "waiter",
-       "say": "waiter"
+       "say": "waiter",
+       "note": null
       },
       {
        "es": "policía",
        "en": "police officer",
-       "say": "police officer"
+       "say": "police officer",
+       "note": null
       },
       {
        "es": "ingeniero",
        "en": "engineer",
-       "say": "engineer"
+       "say": "engineer",
+       "note": null
       },
       {
        "es": "abogado",
        "en": "lawyer",
-       "say": "lawyer"
+       "say": "lawyer",
+       "note": null
       }
      ],
      "exercises": [
@@ -5626,52 +5913,62 @@
       {
        "es": "lunes",
        "en": "Monday",
-       "say": "Monday"
+       "say": "Monday",
+       "note": null
       },
       {
        "es": "martes",
        "en": "Tuesday",
-       "say": "Tuesday"
+       "say": "Tuesday",
+       "note": null
       },
       {
        "es": "miércoles",
        "en": "Wednesday",
-       "say": "Wednesday"
+       "say": "Wednesday",
+       "note": null
       },
       {
        "es": "jueves",
        "en": "Thursday",
-       "say": "Thursday"
+       "say": "Thursday",
+       "note": null
       },
       {
        "es": "viernes",
        "en": "Friday",
-       "say": "Friday"
+       "say": "Friday",
+       "note": null
       },
       {
        "es": "sábado",
        "en": "Saturday",
-       "say": "Saturday"
+       "say": "Saturday",
+       "note": null
       },
       {
        "es": "domingo",
        "en": "Sunday",
-       "say": "Sunday"
+       "say": "Sunday",
+       "note": null
       },
       {
        "es": "enero",
        "en": "January",
-       "say": "January"
+       "say": "January",
+       "note": null
       },
       {
        "es": "julio",
        "en": "July",
-       "say": "July"
+       "say": "July",
+       "note": null
       },
       {
        "es": "diciembre",
        "en": "December",
-       "say": "December"
+       "say": "December",
+       "note": null
       }
      ],
      "exercises": [
@@ -5813,52 +6110,62 @@
       {
        "es": "boleto, tiquete",
        "en": "ticket",
-       "say": "ticket"
+       "say": "ticket",
+       "note": null
       },
       {
        "es": "pasaporte",
        "en": "passport",
-       "say": "passport"
+       "say": "passport",
+       "note": null
       },
       {
        "es": "equipaje",
        "en": "luggage",
-       "say": "luggage"
+       "say": "luggage",
+       "note": null
       },
       {
        "es": "vuelo",
        "en": "flight",
-       "say": "flight"
+       "say": "flight",
+       "note": null
       },
       {
        "es": "atraso",
        "en": "delay",
-       "say": "delay"
+       "say": "delay",
+       "note": null
       },
       {
        "es": "mapa",
        "en": "map",
-       "say": "map"
+       "say": "map",
+       "note": null
       },
       {
        "es": "guía turístico",
        "en": "tour guide",
-       "say": "tour guide"
+       "say": "tour guide",
+       "note": null
       },
       {
        "es": "reservación",
        "en": "reservation",
-       "say": "reservation"
+       "say": "reservation",
+       "note": null
       },
       {
        "es": "recuerdo",
        "en": "souvenir",
-       "say": "souvenir"
+       "say": "souvenir",
+       "note": null
       },
       {
        "es": "frontera",
        "en": "border",
-       "say": "border"
+       "say": "border",
+       "note": null
       }
      ],
      "exercises": [
@@ -6000,52 +6307,62 @@
       {
        "es": "dolor de cabeza",
        "en": "headache",
-       "say": "headache"
+       "say": "headache",
+       "note": null
       },
       {
        "es": "fiebre",
        "en": "fever",
-       "say": "fever"
+       "say": "fever",
+       "note": null
       },
       {
        "es": "tos",
        "en": "cough",
-       "say": "cough"
+       "say": "cough",
+       "note": null
       },
       {
        "es": "medicina",
        "en": "medicine",
-       "say": "medicine"
+       "say": "medicine",
+       "note": null
       },
       {
        "es": "farmacia",
        "en": "pharmacy",
-       "say": "pharmacy"
+       "say": "pharmacy",
+       "note": null
       },
       {
        "es": "cita",
        "en": "appointment",
-       "say": "appointment"
+       "say": "appointment",
+       "note": null
       },
       {
        "es": "dolor",
        "en": "pain",
-       "say": "pain"
+       "say": "pain",
+       "note": null
       },
       {
        "es": "resfrío",
        "en": "cold (illness)",
-       "say": "cold"
+       "say": "cold",
+       "note": null
       },
       {
        "es": "saludable",
        "en": "healthy",
-       "say": "healthy"
+       "say": "healthy",
+       "note": null
       },
       {
        "es": "descansar",
        "en": "rest",
-       "say": "rest"
+       "say": "rest",
+       "note": null
       }
      ],
      "exercises": [
@@ -6187,52 +6504,62 @@
       {
        "es": "barato",
        "en": "cheap",
-       "say": "cheap"
+       "say": "cheap",
+       "note": null
       },
       {
        "es": "caro",
        "en": "expensive",
-       "say": "expensive"
+       "say": "expensive",
+       "note": null
       },
       {
        "es": "descuento",
        "en": "discount",
-       "say": "discount"
+       "say": "discount",
+       "note": null
       },
       {
        "es": "recibo, factura",
        "en": "receipt",
-       "say": "receipt"
+       "say": "receipt",
+       "note": null
       },
       {
        "es": "efectivo",
        "en": "cash",
-       "say": "cash"
+       "say": "cash",
+       "note": null
       },
       {
        "es": "vuelto",
        "en": "change",
-       "say": "change"
+       "say": "change",
+       "note": null
       },
       {
        "es": "talla",
        "en": "size",
-       "say": "size"
+       "say": "size",
+       "note": null
       },
       {
        "es": "precio",
        "en": "price",
-       "say": "price"
+       "say": "price",
+       "note": null
       },
       {
        "es": "oferta",
        "en": "sale",
-       "say": "sale"
+       "say": "sale",
+       "note": null
       },
       {
        "es": "probador",
        "en": "fitting room",
-       "say": "fitting room"
+       "say": "fitting room",
+       "note": null
       }
      ],
      "exercises": [
@@ -6374,52 +6701,62 @@
       {
        "es": "calle",
        "en": "street",
-       "say": "street"
+       "say": "street",
+       "note": null
       },
       {
        "es": "esquina",
        "en": "corner",
-       "say": "corner"
+       "say": "corner",
+       "note": null
       },
       {
        "es": "banco",
        "en": "bank",
-       "say": "bank"
+       "say": "bank",
+       "note": null
       },
       {
        "es": "hospital",
        "en": "hospital",
-       "say": "hospital"
+       "say": "hospital",
+       "note": null
       },
       {
        "es": "iglesia",
        "en": "church",
-       "say": "church"
+       "say": "church",
+       "note": null
       },
       {
        "es": "parque",
        "en": "park",
-       "say": "park"
+       "say": "park",
+       "note": null
       },
       {
        "es": "parada de bus",
        "en": "bus stop",
-       "say": "bus stop"
+       "say": "bus stop",
+       "note": null
       },
       {
        "es": "semáforo",
        "en": "traffic light",
-       "say": "traffic light"
+       "say": "traffic light",
+       "note": null
       },
       {
        "es": "puente",
        "en": "bridge",
-       "say": "bridge"
+       "say": "bridge",
+       "note": null
       },
       {
        "es": "plaza",
        "en": "square",
-       "say": "square"
+       "say": "square",
+       "note": null
       }
      ],
      "exercises": [
@@ -6561,52 +6898,62 @@
       {
        "es": "feliz",
        "en": "happy",
-       "say": "happy"
+       "say": "happy",
+       "note": null
       },
       {
        "es": "triste",
        "en": "sad",
-       "say": "sad"
+       "say": "sad",
+       "note": null
       },
       {
        "es": "enojado",
        "en": "angry",
-       "say": "angry"
+       "say": "angry",
+       "note": null
       },
       {
        "es": "cansado",
        "en": "tired",
-       "say": "tired"
+       "say": "tired",
+       "note": null
       },
       {
        "es": "preocupado",
        "en": "worried",
-       "say": "worried"
+       "say": "worried",
+       "note": null
       },
       {
        "es": "emocionado",
        "en": "excited",
-       "say": "excited"
+       "say": "excited",
+       "note": null
       },
       {
        "es": "asustado",
        "en": "scared",
-       "say": "scared"
+       "say": "scared",
+       "note": null
       },
       {
        "es": "orgulloso",
        "en": "proud",
-       "say": "proud"
+       "say": "proud",
+       "note": null
       },
       {
        "es": "aburrido",
        "en": "bored",
-       "say": "bored"
+       "say": "bored",
+       "note": null
       },
       {
        "es": "nervioso",
        "en": "nervous",
-       "say": "nervous"
+       "say": "nervous",
+       "note": null
       }
      ],
      "exercises": [
@@ -6748,52 +7095,62 @@
       {
        "es": "teléfono, celular",
        "en": "phone",
-       "say": "phone"
+       "say": "phone",
+       "note": null
       },
       {
        "es": "cargador",
        "en": "charger",
-       "say": "charger"
+       "say": "charger",
+       "note": null
       },
       {
        "es": "contraseña",
        "en": "password",
-       "say": "password"
+       "say": "password",
+       "note": null
       },
       {
        "es": "pantalla",
        "en": "screen",
-       "say": "screen"
+       "say": "screen",
+       "note": null
       },
       {
        "es": "descargar",
        "en": "download",
-       "say": "download"
+       "say": "download",
+       "note": null
       },
       {
        "es": "batería",
        "en": "battery",
-       "say": "battery"
+       "say": "battery",
+       "note": null
       },
       {
        "es": "teclado",
        "en": "keyboard",
-       "say": "keyboard"
+       "say": "keyboard",
+       "note": null
       },
       {
        "es": "aplicación",
        "en": "app",
-       "say": "app"
+       "say": "app",
+       "note": null
       },
       {
        "es": "mensaje",
        "en": "message",
-       "say": "message"
+       "say": "message",
+       "note": null
       },
       {
        "es": "sitio web",
        "en": "website",
-       "say": "website"
+       "say": "website",
+       "note": null
       }
      ],
      "exercises": [
