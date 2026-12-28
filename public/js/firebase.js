@@ -141,3 +141,102 @@ export async function loadPilotData() {
   const [users, feedback, usage, invited] = await Promise.all([all('users'), all('feedback'), all('usage'), all('pilotAllowlist')]);
   return { users, feedback, usage, invited };
 }
+
+// ---------- Planes: miembros, solicitudes y datos de pago ----------
+// members/{correo}: { plan, hasta: 'AAAA-MM-DD' } lo escribe solo el administrador al confirmar un pago.
+// solicitudes/{id}: lo que la persona llena al escoger un plan; el administrador lo activa o lo descarta.
+// config/pago: número de SINPE, cuenta, etc. Lo escribe el administrador desde su panel; lo leen los usuarios con sesión.
+
+const todayKey = () => new Date().toLocaleDateString('en-CA');
+
+export async function getMembership(user) {
+  const { store, db } = await init();
+  try {
+    const snap = await store.getDoc(store.doc(db, 'members', user.email.toLowerCase()));
+    return snap.exists() ? snap.data() : null;
+  } catch {
+    return null;
+  }
+}
+
+export function membershipActive(member) {
+  return Boolean(member?.hasta && member.hasta >= todayKey());
+}
+
+export async function getPaymentInfo() {
+  const { store, db } = await init();
+  try {
+    const snap = await store.getDoc(store.doc(db, 'config', 'pago'));
+    return snap.exists() ? snap.data() : null;
+  } catch {
+    return null;
+  }
+}
+
+export async function createRequest(data) {
+  const { store, db } = await init();
+  const user = activeUser;
+  const ref = await store.addDoc(store.collection(db, 'solicitudes'), {
+    ...data,
+    uid: user.uid,
+    email: user.email.toLowerCase(),
+    status: 'pendiente',
+    createdAt: store.serverTimestamp()
+  });
+  return ref.id;
+}
+
+export async function myRequests() {
+  const { store, db } = await init();
+  const user = activeUser;
+  try {
+    const q = store.query(store.collection(db, 'solicitudes'), store.where('uid', '==', user.uid));
+    const docs = (await store.getDocs(q)).docs.map(d => ({ id: d.id, ...d.data() }));
+    return docs.sort((a, b) => (b.createdAt?.seconds || 0) - (a.createdAt?.seconds || 0));
+  } catch {
+    return [];
+  }
+}
+
+// ----- Solo administrador -----
+export async function loadMembershipData() {
+  const { store, db } = await init();
+  const all = async name => (await store.getDocs(store.collection(db, name))).docs.map(d => ({ id: d.id, ...d.data() }));
+  const [requests, members, pago] = await Promise.all([all('solicitudes'), all('members'), getPaymentInfo()]);
+  requests.sort((a, b) => (b.createdAt?.seconds || 0) - (a.createdAt?.seconds || 0));
+  return { requests, members, pago };
+}
+
+function addMonths(key, months) {
+  const [y, m, d] = key.split('-').map(Number);
+  const date = new Date(y, m - 1 + months, d);
+  return date.toLocaleDateString('en-CA');
+}
+
+// Activa (o extiende) el plan: si todavía tenía días, se suman a partir de su vencimiento.
+export async function activateRequest(request, plan) {
+  const { store, db } = await init();
+  const ref = store.doc(db, 'members', request.email);
+  const snap = await store.getDoc(ref);
+  const current = snap.exists() ? snap.data() : null;
+  const start = membershipActive(current) ? current.hasta : todayKey();
+  const hasta = addMonths(start, plan.months);
+  await store.setDoc(ref, {
+    email: request.email, name: request.name || '', plan: plan.id, hasta,
+    lastRequest: request.id, updatedAt: store.serverTimestamp()
+  }, { merge: true });
+  await store.setDoc(store.doc(db, 'solicitudes', request.id), {
+    status: 'activada', hasta, activatedAt: store.serverTimestamp()
+  }, { merge: true });
+  return hasta;
+}
+
+export async function setRequestStatus(id, status) {
+  const { store, db } = await init();
+  await store.setDoc(store.doc(db, 'solicitudes', id), { status, updatedAt: store.serverTimestamp() }, { merge: true });
+}
+
+export async function savePaymentInfo(data) {
+  const { store, db } = await init();
+  await store.setDoc(store.doc(db, 'config', 'pago'), { ...data, updatedAt: store.serverTimestamp() });
+}

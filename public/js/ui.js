@@ -44,3 +44,8 @@ export function shuffle(list) {
 export function normalize(text) {
   return text.toLowerCase().replace(/[’‘`´]/g, "'").replace(/[.,!?¿¡]/g, '').replace(/\s+/g, ' ').trim();
 }
+
+// Montos como se escriben en Costa Rica: ₡46.800
+export function colones(n) {
+  return `₡${String(Math.round(Number(n) || 0)).replace(/\B(?=(\d{3})+(?!\d))/g, '.')}`;
+}

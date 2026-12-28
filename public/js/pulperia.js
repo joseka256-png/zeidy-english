@@ -47,17 +47,19 @@ export function showPulperia() {
   const shelves = data.shelves.map(shelf => {
     const open = shelfOpen(shelf);
     const done = doneCount(shelf);
+    const paid = open && shelf.batches.every((_, i) => deps.locked(shelf, i));
     return h('button', {
-      class: `lesson-item shelf ${open ? '' : 'locked'}`,
+      class: `lesson-item shelf ${open && !paid ? '' : 'locked'}`,
       disabled: !open,
-      onclick: () => showShelf(shelf)
+      onclick: () => (paid ? deps.showPlans() : showShelf(shelf))
     },
       h('span', { class: 'num', 'aria-hidden': 'true' }, shelf.icon),
       h('span', { class: 'meta', style: { flex: '1' } },
         h('b', {}, shelf.name), h('br'),
         h('small', { class: 'muted' }, open ? shelf.desc : shelf.lockedText), h('br'),
-        open ? h('small', { class: done === shelf.batches.length ? 'done-note' : 'small' }, `${done} de ${shelf.batches.length} tandas`) : null),
-      h('span', {}, open ? '›' : '🔒'));
+        paid ? h('small', { class: 'gate-note' }, '💎 Con un plan')
+          : open ? h('small', { class: done === shelf.batches.length ? 'done-note' : 'small' }, `${done} de ${shelf.batches.length} tandas`) : null),
+      h('span', {}, paid ? '💎' : open ? '›' : '🔒'));
   });
 
   const words = deps.zoneWords();
@@ -89,20 +91,21 @@ export function showPulperia() {
 function showShelf(shelf) {
   const items = shelf.batches.map((batch, i) => {
     const done = S.isLessonDone(batch.id);
-    const open = batchOpen(shelf, i);
+    const paid = deps.locked(shelf, i);
+    const open = batchOpen(shelf, i) && !paid;
     const paused = S.getPractice(key(batch));
     return h('button', {
       class: `lesson-item ${done ? 'done' : ''} ${open ? '' : 'locked'}`,
-      disabled: !open,
-      onclick: () => showBatch(shelf, batch)
+      disabled: !open && !paid,
+      onclick: () => (paid ? deps.showPlans() : showBatch(shelf, batch))
     },
       h('span', { class: 'num' }, done ? '✓' : String(i + 1)),
       h('span', { class: 'meta', style: { flex: '1' } },
         h('b', {}, batch.title), h('br'),
         paused
           ? h('small', { class: 'paused-note' }, `Vas por ${paused.doneCount} de ${paused.total} · tocá para seguir`)
-          : h('small', { class: 'muted' }, batch.subtitle)),
-      h('span', {}, open ? '›' : '🔒'));
+          : h('small', { class: 'muted' }, paid ? `💎 Con un plan · ${batch.subtitle}` : batch.subtitle)),
+      h('span', {}, open ? '›' : paid ? '💎' : '🔒'));
   });
   mount(
     deps.topbar({ back: showPulperia }),

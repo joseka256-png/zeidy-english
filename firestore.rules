@@ -31,15 +31,15 @@ service cloud.firestore {
       allow write: if false;
     }
 
-    // Progreso de cada jugador: solo el dueño, y solo si está invitado.
+    // Progreso de cada jugador: cualquier persona con cuenta guarda solo el suyo.
     match /users/{uid} {
-      allow read, write: if invited() && request.auth.uid == uid;
+      allow read, write: if signedIn() && request.auth.uid == uid;
       allow read: if isAdmin();
     }
 
-    // Encuesta del piloto: cada invitado puede crear respuestas propias; solo el administrador las lee.
+    // Encuesta: cada persona con cuenta puede crear respuestas propias; solo el administrador las lee.
     match /feedback/{id} {
-      allow create: if invited()
+      allow create: if signedIn()
         && request.resource.data.uid == request.auth.uid
         && request.resource.data.comment is string
         && request.resource.data.comment.size() <= 1000;
@@ -49,8 +49,34 @@ service cloud.firestore {
 
     // Contadores de uso del tutor IA: solo los escribe el servidor (Cloud Functions).
     match /usage/{uid} {
-      allow read: if (invited() && request.auth.uid == uid) || isAdmin();
+      allow read: if (signedIn() && request.auth.uid == uid) || isAdmin();
       allow write: if false;
+    }
+
+    // Planes pagados: members/{correo} = { plan, hasta }. Solo el administrador los escribe al confirmar el pago.
+    match /members/{email} {
+      allow read: if (signedIn() && email == request.auth.token.email.lower()) || isAdmin();
+      allow write: if isAdmin();
+    }
+
+    // Solicitudes de plan: cada persona crea las suyas (pendientes) y las ve; el administrador las activa o descarta.
+    match /solicitudes/{id} {
+      allow create: if signedIn()
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.email == request.auth.token.email.lower()
+        && request.resource.data.status == 'pendiente'
+        && request.resource.data.name is string && request.resource.data.name.size() <= 120
+        && request.resource.data.phone is string && request.resource.data.phone.size() == 8
+        && request.resource.data.planId in ['mensual', '3-meses', '6-meses', 'anual']
+        && request.resource.data.total is int;
+      allow read: if (signedIn() && resource.data.uid == request.auth.uid) || isAdmin();
+      allow update, delete: if isAdmin();
+    }
+
+    // Datos de pago (SINPE, cuenta): los escribe el administrador; los leen las personas con sesión.
+    match /config/{doc} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
     }
 
     match /{document=**} {

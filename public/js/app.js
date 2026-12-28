@@ -1,5 +1,5 @@
 // Zeidy English: pantallas y flujo del juego.
-import { h, mount, zeidySays, shuffle } from './ui.js';
+import { h, mount, zeidySays, shuffle, colones } from './ui.js';
 import { speak, playCorrect, playWrong, playStamp, setRecordings, setDonaZeidyVoice } from './audio.js';
 import * as S from './state.js';
 import { createChoice } from './games/choice.js';
@@ -9,11 +9,32 @@ import { createMatch } from './games/match.js';
 import { initArcade, showArcade } from './arcade.js';
 import { createWrite } from './games/write.js';
 import { initPulperia, pulperiaCard } from './pulperia.js';
-import { firebaseEnabled, loginRequired, currentUser, signInWithGoogle, signOut, isInvited, isCreator, startSync, sendFeedback } from './firebase.js';
+import { firebaseEnabled, loginRequired, currentUser, signInWithGoogle, signOut, isInvited, isCreator, startSync, sendFeedback, getMembership, membershipActive } from './firebase.js';
+import { initPlans, showPlans, plansCard } from './plans.js';
 
 let world = null;
 // Modo creador: las cuentas en la colección "admins" ven todas las zonas y lecciones desbloqueadas.
 let creatorMode = false;
+// Acceso: 'full' = invitados del piloto, administradores y planes activos (y el modo local); 'free' = lo gratis.
+let access = 'full';
+let membership = null;
+let account = null;
+let plansData = null;
+
+// Lo gratis: las zonas que dice content/planes.json (nivel de Doña Zeidy y la primera zona).
+function lockedByPlan(zoneMeta) {
+  if (access === 'full' || !plansData) return false;
+  return !zoneMeta.special && !plansData.gratis.zonas.includes(zoneMeta.id);
+}
+
+function pulperiaLocked(shelf, index) {
+  if (access === 'full' || !plansData) return false;
+  const rule = plansData.gratis.pulperia[shelf.id];
+  if (rule === 'todo') return false;
+  if (typeof rule === 'number') return index >= rule;
+  if (typeof rule === 'string') return shelf.batches[index]?.level !== rule;
+  return true;
+}
 const zoneCache = new Map();
 // Todos los ejercicios de las zonas disponibles: id -> { ex, zoneName, lessonTitle, lessonId }.
 const exerciseIndex = new Map();
@@ -113,20 +134,21 @@ function showMap() {
       h('div', { class: 'zone-list' }, act.zones.map((z, i) => {
         const done = S.hasStamp(z.id);
         const gate = zoneGate(z);
-        const open = z.available && !gate;
-        const cls = ['zone', done && 'done', !open && 'locked', z.special && 'special'].filter(Boolean).join(' ');
-        const note = !z.available ? (creatorMode ? 'En construcción: todavía sin lecciones' : 'Próximamente') : gate ? `Completá ${gate.name} primero` : null;
+        const paid = z.available && lockedByPlan(z);
+        const open = z.available && !gate && !paid;
+        const cls = ['zone', done && 'done', !open && 'locked', z.special && 'special', paid && 'paid'].filter(Boolean).join(' ');
+        const note = !z.available ? (creatorMode ? 'En construcción: todavía sin lecciones' : 'Próximamente') : paid ? '💎 Con un plan' : gate ? `Completá ${gate.name} primero` : null;
         return h('button', {
           class: cls,
-          disabled: !open,
-          onclick: () => open && showZone(z)
+          disabled: !open && !paid,
+          onclick: () => (paid ? showPlans() : open && showZone(z))
         },
           h('span', { class: 'badge' }, done ? '✓' : z.special ? '♥' : String(i + 1)),
           h('span', { class: 'meta' }, h('b', {}, z.name),
             h('small', {}, z.situation),
             z.situationEn ? h('small', { class: 'en-sub', lang: 'en' }, z.situationEn) : null,
             note ? h('small', { class: 'gate-note' }, note) : null),
-          h('span', { 'aria-hidden': 'true' }, open ? '›' : !z.available && creatorMode ? '🚧' : '🔒')
+          h('span', { 'aria-hidden': 'true' }, open ? '›' : paid ? '💎' : !z.available && creatorMode ? '🚧' : '🔒')
         );
       }))
     )
@@ -134,7 +156,7 @@ function showMap() {
   const greet = st.xp === 0
     ? `¡Hola, ${st.name}! Tu primer trabajo es en el aeropuerto. Tocá «Aeropuerto SJO» para empezar.`
     : `¡Hola de nuevo, ${st.name}! Little by little se llega lejos.`;
-  mount(topbar(), zeidySays(greet), reviewCard(), pulperiaCard(), ...acts, tabbar('map'), accountFooter());
+  mount(topbar(), zeidySays(greet), plansCard(), reviewCard(), pulperiaCard(), ...acts, tabbar('map'), accountFooter());
 }
 
 function privacyNote() {
@@ -146,6 +168,7 @@ function accountFooter() {
   if (!firebaseEnabled()) return h('p', { class: 'muted small', style: { textAlign: 'center', marginTop: '16px' } }, 'Modo local: tu progreso se guarda en este dispositivo.');
   return h('p', { class: 'muted small', style: { textAlign: 'center', marginTop: '16px' } },
     creatorMode ? h('b', {}, '🛠️ Modo creador: todo desbloqueado · ') : null,
+    membershipActive(membership) ? h('span', {}, `💎 Plan activo hasta el ${membership.hasta.split('-').reverse().join('/')} · `) : null,
     'Progreso respaldado en la nube · ',
     h('button', { class: 'icon-btn small', onclick: async () => { await signOut(); location.reload(); } }, 'Cerrar sesión'));
 }
@@ -564,9 +587,6 @@ function showFeedbackForm(context) {
   const answers = { rating: null, recommend: null, plan: null, period: null };
   const send = h('button', { class: 'btn sun', disabled: true }, 'Enviar mi opinión');
   const comment = h('textarea', { class: 'input', id: 'fb-comment', rows: '4', maxlength: '1000', placeholder: 'Lo que te gustó, lo que te costó, lo que cambiarías…' });
-  const periodCard = h('div', { class: 'card stack', hidden: true },
-    h('h3', {}, '¿Por cuánto tiempo lo pagarías?'),
-    h('p', { class: 'muted small' }, 'Se paga por adelantado; mientras más largo, más barato sale cada mes.'));
 
   function group(key, values, labels) {
     const buttons = values.map((v, i) => {
@@ -575,9 +595,7 @@ function showFeedbackForm(context) {
         onclick: () => {
           answers[key] = v;
           buttons.forEach(x => { x.classList.toggle('picked', x === b); x.setAttribute('aria-pressed', String(x === b)); });
-          const needsPeriod = answers.plan && answers.plan !== 'ninguno';
-          periodCard.hidden = !needsPeriod;
-          send.disabled = answers.rating === null || answers.recommend === null || answers.plan === null || (needsPeriod && answers.period === null);
+          send.disabled = answers.rating === null || answers.recommend === null || answers.plan === null;
         }
       }, labels ? labels[i] : String(v));
       return b;
@@ -585,14 +603,15 @@ function showFeedbackForm(context) {
     return h('div', { class: 'bank', style: { justifyContent: 'flex-start' } }, buttons);
   }
 
-  periodCard.append(group('period', ['3', '6', '12'], ['3 meses', '6 meses', '1 año']));
+  const planes = plansData?.planes || [];
+  const planLabel = p => (p.months === 1 ? `Mensual · ${colones(p.perMonth)}` : `${p.name} · ${colones(p.perMonth)} al mes`);
 
   send.addEventListener('click', async () => {
     send.disabled = true;
     send.textContent = 'Enviando…';
     const entry = {
       ...answers,
-      period: answers.plan === 'ninguno' ? null : answers.period,
+      period: answers.plan === 'ninguno' ? null : String(planes.find(p => p.id === answers.plan)?.months ?? ''),
       pay: answers.plan && answers.plan !== 'ninguno' ? 'si' : 'no',
       comment: comment.value.trim().slice(0, 1000),
       context
@@ -619,9 +638,8 @@ function showFeedbackForm(context) {
         group('recommend', [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10])),
       h('div', { class: 'card stack' },
         h('h3', {}, 'Si el juego completo fuera de pago, ¿cuál plan escogerías?'),
-        h('p', { class: 'muted small' }, 'Viajero: todas las zonas, la Pulpería y las temporadas. Plus: todo eso más el tutor con IA para conversar libremente.'),
-        group('plan', ['viajero', 'plus', 'ninguno'], ['Viajero', 'Plus (con tutor IA)', 'Ninguno'])),
-      periodCard,
+        h('p', { class: 'muted small' }, 'Todas las zonas de Costa Rica y Estados Unidos, La Pulpería completa y los juegos. Precios con IVA incluido.'),
+        group('plan', [...planes.map(p => p.id), 'ninguno'], [...planes.map(planLabel), 'Ninguno'])),
       h('div', { class: 'card stack' },
         h('h3', {}, '¿Qué mejorarías o qué te gustó? (opcional)'),
         comment),
@@ -657,12 +675,11 @@ function showLogin(message) {
 }
 
 async function enter(user) {
-  if (!(await isInvited(user))) {
-    await signOut();
-    showLogin(`La cuenta ${user.email} todavía no está invitada al piloto. Escribinos para agregarte.`);
-    return;
-  }
-  creatorMode = await isCreator(user);
+  account = user;
+  const [invited, creator, member] = await Promise.all([isInvited(user), isCreator(user), getMembership(user)]);
+  creatorMode = creator;
+  membership = member;
+  access = invited || creator || membershipActive(member) ? 'full' : 'free';
   await startSync(user);
   if (!S.getState().name) S.setName((user.displayName || '').split(' ')[0] || 'Viajero');
   showMap();
@@ -706,6 +723,15 @@ function zoneWords() {
   return cards;
 }
 
+initPlans({
+  topbar: opts => topbar(opts),
+  showMap: () => showMap(),
+  data: () => plansData,
+  user: () => account,
+  membership: () => membership,
+  access: () => access
+});
+
 initPulperia({
   topbar: opts => topbar(opts),
   runPractice: opts => runPractice(opts),
@@ -713,7 +739,9 @@ initPulperia({
   data: () => pulperiaData,
   creator: () => creatorMode,
   exercise: id => exerciseIndex.get(id),
-  zoneWords
+  zoneWords,
+  locked: pulperiaLocked,
+  showPlans: () => showPlans()
 });
 
 // ---------- Arranque ----------
@@ -732,6 +760,7 @@ async function boot() {
       }
     }
     pulperiaData = await loadJSON('content/pulperia.json');
+    plansData = await loadJSON('content/planes.json');
     for (const shelf of pulperiaData.shelves) {
       for (const batch of shelf.batches) {
         for (const ex of batch.exercises) exerciseIndex.set(ex.id, { ex, zoneName: 'La Pulpería', lessonTitle: `${shelf.name} · ${batch.title}`, lessonId: batch.id });
